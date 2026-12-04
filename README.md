@@ -1,2 +1,21 @@
-# ai-security-atlas
-AI安全治理图谱 · AI Security Governance Atlas
+# AI安全治理图谱
+
+AI Security Governance Atlas
+
+## 在线访问
+
+**[进入 AI安全治理图谱](https://miaowume.github.io/ai-security-atlas/)**
+
+## 平台简介
+
+覆盖AI安全治理七大专题，提供知识图谱、分类检索、研究资料及前沿动态，支持每周自动更新。
+
+- 国内外政策与执法
+- 标准规范
+- 学术论文
+- 技术解决方案
+- 开源项目与工具
+- 安全事件与威胁情报
+- 产业与研究组织
+
+公开研究资料及AI辅助研判仅供研究参考，请以原文为准。
