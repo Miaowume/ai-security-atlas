@@ -1,0 +1,1206 @@
+[
+  {
+    "id": "sta-ae69b03931b73b0e",
+    "title": "IETF互联网草案：AI Agent跨域通信的IPv6网络考量",
+    "source": "IETF Datatracker",
+    "date": "2026-12-04",
+    "subCategory": "国际标准(ISO/ITU/3GPP/ETSI)",
+    "summary": "IETF Datatracker公开的draft-yu-ai-agent-ipv6-networking-considerations-01互联网草案，聚焦AI Agent跨平台、跨组织、跨云与边缘环境通信时的网络层问题，涵盖网络层身份可见性、路径控制、审计连续性、发现与寻址及授权分离、高自治代理的隐私与权限风险，明确仅描述问题空间而非协议方案。",
+    "analysis": "该草案处于个人互联网草案阶段，非正式标准，未定义新发现协议、应用层协作协议、认证授权机制或IPv6扩展头，仅提出Agent6问题空间。建议将其作为候选情报跟踪，关注是否进入IETF工作组采纳、修订方向及与现有AI Agent身份、授权工作的衔接；不宜视为已发布标准或既定技术路线。",
+    "sourceUrl": "https://datatracker.ietf.org/doc/draft-yu-ai-agent-ipv6-networking-considerations-01/",
+    "sourceUrls": [
+      "https://datatracker.ietf.org/doc/draft-yu-ai-agent-ipv6-networking-considerations-01/"
+    ],
+    "meta": {
+      "org": "IETF",
+      "level": "国际标准/互联网草案",
+      "status": "Internet-Draft（非正式标准）",
+      "standardId": "draft-yu-ai-agent-ipv6-networking-considerations"
+    },
+    "research": {
+      "standardId": "draft-yu-ai-agent-ipv6-networking-considerations-01",
+      "workingGroup": "IETF（具体工作组未在输入中说明）",
+      "stage": "Internet-Draft（非正式标准），修订版01",
+      "technicalScope": "AI Agent跨域通信中的IPv6网络层问题：网络层身份可见性、路径控制、审计连续性、发现与寻址及授权分离、高自治代理的隐私与权限风险；不定义协议方案",
+      "position": "文档定位为问题描述，不提出协议解决方案，不定义新发现协议、应用层协作协议、认证授权机制或IPv6扩展头",
+      "nextStep": "输入未说明后续节点",
+      "alignment": "为AI Agent网络层支撑提供问题空间梳理，可作为跟踪IETF相关标准化布局的候选材料"
+    },
+    "priority": "候选情报",
+    "tags": [
+      "智能体安全",
+      "隐私保护"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "thr-11b3fe56d04ec796",
+      "pap-3dc917ad25dbe2d7",
+      "thr-915931d51cc0caa3"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sta-371e0b2c73fe33cd",
+    "title": "IETF WIMSE 硬件与网络绑定智能体身份草案（HNBAI）",
+    "source": "IETF Datatracker",
+    "date": "2026-12-04",
+    "subCategory": "国际标准(ISO/ITU/3GPP/ETSI)",
+    "summary": "IETF Datatracker 发布 draft-urien-wimse-hnbai-00 互联网草案，提出硬件与网络绑定智能体身份（HNBAI）架构，将不可导出私钥置于安全元件，并结合外部强制访问隔离，考虑本地 USB 与网络连接安全元件，并可用递归 TLS 1.3 认证分离认证基础设施与私钥托管基础设施，以防凭证泄露导致身份被冒用。",
+    "analysis": "该草案处于个人提交的 -00 互联网草案阶段，非正式标准，尚无工作组采纳或参与单位公开立场，不能视为 WIMSE 工作组正式项目。技术范围聚焦 AI 智能体身份认证与密钥保护，涉及安全元件、访问隔离和 TLS 1.3 递归认证，与 WIMSE 智能体身份议题方向相关。建议持续跟踪是否被工作组采纳、修订版本及征求意见情况，评估在智能体身份与硬件信任根结合方向的标准布局机会，暂不将其作为既定标准引用。",
+    "sourceUrl": "https://datatracker.ietf.org/doc/draft-urien-wimse-hnbai-00/",
+    "sourceUrls": [
+      "https://datatracker.ietf.org/doc/draft-urien-wimse-hnbai-00/"
+    ],
+    "meta": {
+      "org": "IETF",
+      "level": "国际标准/互联网草案",
+      "status": "Internet-Draft（非正式标准）",
+      "standardId": "draft-urien-wimse-hnbai"
+    },
+    "research": {
+      "standardId": "draft-urien-wimse-hnbai-00",
+      "workingGroup": "IETF（Datatracker 记录，草案名称含 wimse，尚未确认工作组采纳）",
+      "stage": "互联网草案 -00（非正式标准）",
+      "technicalScope": "面向自主 AI 智能体的硬件与网络绑定身份架构：安全元件内不可导出私钥、外部强制访问隔离、本地 USB 与网络连接安全元件、基于递归 TLS 1.3 认证分离认证基础设施与私钥托管基础设施",
+      "alignment": "与 IETF WIMSE 智能体身份议题方向相关，可作为智能体身份与硬件信任根结合的标准布局观察点"
+    },
+    "priority": "候选情报",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "thr-92e228549558e9f5",
+      "thr-11b3fe56d04ec796",
+      "pap-861ac7b16a7ef8b8"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sta-2b004b1fb80e4df9",
+    "title": "IETF OPSAWG 发布 MCP for AIOps 问题陈述与差距分析草案",
+    "source": "IETF Datatracker",
+    "date": "2026-12-03",
+    "subCategory": "国际标准(ISO/ITU/3GPP/ETSI)",
+    "summary": "IETF OPSAWG 收到互联网草案 draft-zhang-opsawg-mcp-aiops-gap-00，分析 AI 代理接入现有管理面（NETCONF/YANG、RESTCONF、gNMI、SNMP、CLI）时在能力发现、语义自描述、变更感知、授权审计方面的不足，并从协议机制、信息模型、能力发现与互操作、安全与可观测性四个维度梳理与 MCP 的差距。范围限于诊断与巡检流程，不提出解决方案或协议扩展。",
+    "analysis": "该草案处于个人提交的 00 版互联网草案阶段，非正式标准，尚无工作组采纳或参与单位公开立场，不能视为 MCP 进入 IETF 标准化轨道的信号。技术范围明确限定于诊断巡检类工作流，原子配置与保护倒换仍归既有协议栈，说明作者采取保守切口。布局价值在于：若后续被 OPSAWG 采纳，可能形成 AI 代理管理接口的问题域基线，影响能力发现、授权审计等安全要求的表述方向。建议持续跟踪版本演进与工作组讨论，关注是否出现安全与可观测性维度的具体需求条目，暂不投入标准预研资源。",
+    "sourceUrl": "https://datatracker.ietf.org/doc/draft-zhang-opsawg-mcp-aiops-gap-00/",
+    "sourceUrls": [
+      "https://datatracker.ietf.org/doc/draft-zhang-opsawg-mcp-aiops-gap-00/"
+    ],
+    "meta": {
+      "org": "IETF",
+      "level": "国际标准/互联网草案",
+      "status": "Internet-Draft（非正式标准）",
+      "standardId": "draft-zhang-opsawg-mcp-aiops-gap"
+    },
+    "research": {
+      "standardId": "draft-zhang-opsawg-mcp-aiops-gap-00",
+      "workingGroup": "IETF OPSAWG",
+      "stage": "互联网草案（00版，非正式标准）",
+      "technicalScope": "AI代理在现有网络管理面上的问题陈述与MCP差距分析，覆盖协议机制、信息模型、能力发现与互操作、安全与可观测性四维度，限于诊断与巡检流程",
+      "alignment": "处于问题陈述阶段，未提出解决方案或协议扩展；若被工作组采纳，可能成为AI代理管理接口问题域基线，影响能力发现与授权审计等安全要求方向"
+    },
+    "priority": "候选情报",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "thr-92e228549558e9f5",
+      "thr-11b3fe56d04ec796",
+      "pap-861ac7b16a7ef8b8"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sta-74804a7042f3c3be",
+    "title": "IETF草案：将MCP映射至网络管理域用于意图驱动故障排查",
+    "source": "IETF Datatracker",
+    "date": "2026-12-03",
+    "subCategory": "国际标准(ISO/ITU/3GPP/ETSI)",
+    "summary": "IETF发布互联网草案draft-yyz-rtgwg-mcp-troubleshooting-00，将MCP的角色、原语与安全模型映射到网络管理域，使网络设备充当MCP服务器、控制器充当客户端，并扩展设备间协作以支持控制器不可达时的分布式故障关联，目标是以会话式、意图驱动方式实现自动化排障与闭环修复。",
+    "analysis": "该草案处于个人提交的00版互联网草案阶段，非正式标准，尚无工作组采纳或参与单位公开信息，不能视为已立项标准。技术范围覆盖MCP与网络管理映射、D2D故障关联及安全模型，属AI运维与网络自治交叉方向，具备标准布局观察价值。建议持续跟踪是否被RTGWG采纳、版本演进及安全与互操作条款变化，暂不作为合规依据。",
+    "sourceUrl": "https://datatracker.ietf.org/doc/draft-yyz-rtgwg-mcp-troubleshooting-00/",
+    "sourceUrls": [
+      "https://datatracker.ietf.org/doc/draft-yyz-rtgwg-mcp-troubleshooting-00/"
+    ],
+    "meta": {
+      "org": "IETF",
+      "level": "国际标准/互联网草案",
+      "status": "Internet-Draft（非正式标准）",
+      "standardId": "draft-yyz-rtgwg-mcp-troubleshooting"
+    },
+    "research": {
+      "standardId": "draft-yyz-rtgwg-mcp-troubleshooting",
+      "workingGroup": "IETF RTGWG（草案文件名指向，尚未确认工作组采纳）",
+      "stage": "Internet-Draft 00版，非正式标准",
+      "technicalScope": "MCP角色、原语与安全模型向网络管理域映射；设备作MCP服务器、控制器作客户端；扩展设备间协作实现分布式故障关联；意图驱动会话式排障、配置校验与闭环修复",
+      "alignment": "涉及AI大模型与网络运维自动化结合，可作为MCP网络管理标准化动向的观察对象，布局价值待工作组采纳情况确认"
+    },
+    "priority": "候选情报",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "thr-92e228549558e9f5",
+      "thr-11b3fe56d04ec796",
+      "pap-861ac7b16a7ef8b8"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sta-b7a9275f45c153c7",
+    "title": "IETF WIMSE 分区容忍凭证续期草案（-01）",
+    "source": "IETF Datatracker",
+    "date": "2026-12-02",
+    "subCategory": "国际标准(ISO/ITU/3GPP/ETSI)",
+    "summary": "IETF Datatracker 更新 draft-chandra-wimse-partition-tolerant-renewal-01，属互联网草案而非正式标准。草案提出在网络分区期间，由签发方预先授权指定对等集合，以法定人数签名证明在有限时间内延长既有凭证权限，依赖方验证链并执行原始范围与生命周期上限，另设轮次、健康观测与撤销源时效控制。",
+    "analysis": "该草案处于个人/工作组草案早期阶段，尚未进入正式标准流程，技术范围聚焦工作负载身份凭证在分区场景下的授权续期与撤销可见性，与 WIMSE 工作负载身份方向相关。建议持续跟踪其是否被 WIMSE 工作组采纳、版本演进及是否形成工作组草案；当前不宜作为合规依据，可关注其对零信任与分布式身份架构的潜在影响及国内标准布局的对照价值。",
+    "sourceUrl": "https://datatracker.ietf.org/doc/draft-chandra-wimse-partition-tolerant-renewal-01/",
+    "sourceUrls": [
+      "https://datatracker.ietf.org/doc/draft-chandra-wimse-partition-tolerant-renewal-01/"
+    ],
+    "meta": {
+      "org": "IETF",
+      "level": "国际标准/互联网草案",
+      "status": "Internet-Draft（非正式标准）",
+      "standardId": "draft-chandra-wimse-partition-tolerant-renewal"
+    },
+    "research": {
+      "standardId": "draft-chandra-wimse-partition-tolerant-renewal-01",
+      "workingGroup": "IETF（WIMSE 相关，具体工作组归属未在输入中确认）",
+      "stage": "Internet-Draft 第01版，非正式标准",
+      "technicalScope": "网络分区下工作负载凭证的预授权对等集合续期、法定人数签名证明、依赖方链验证与范围/生命周期上限、撤销源时效控制",
+      "nextStep": "跟踪草案后续版本及是否被工作组采纳",
+      "alignment": "与工作负载身份及零信任凭证管理相关，可作为国际动态观察点，尚不构成标准布局依据"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sta-58ee486b4102dd47",
+    "title": "IETF WIMSE 草案提出机器间委托级联的深度与扇出限制",
+    "source": "IETF Datatracker",
+    "date": "2026-12-02",
+    "subCategory": "国际标准(ISO/ITU/3GPP/ETSI)",
+    "summary": "IETF Datatracker 发布 draft-das-wimse-fanout-00 互联网草案，针对 AI 代理间委托授权在深度（跳数链）与扇出（并行子委托数量）两个方向的扩散问题，提出在授权对象中同时携带深度上限与扇出预算，并在执行点原子化强制，以构造性方式约束失控或被攻破的委托级联。草案基于已公开的 PCT 专利申请，属非正式标准。",
+    "analysis": "该草案处于互联网草案 00 版阶段，尚未进入正式标准流程，技术范围聚焦代理委托授权的级联边界控制，涉及令牌计数器、原子预算存储、衰减式令牌格式与网关限流等实现路径。其价值在于填补现有草案与厂商指南中扇出限制的空白，并与 WIMSE 工作组代理授权议题形成关联布局。建议持续跟踪版本演进与工作组采纳情况，注意其与专利申明的绑定关系，不宜将其视为已发布标准或既定技术方案。",
+    "sourceUrl": "https://datatracker.ietf.org/doc/draft-das-wimse-fanout-00/",
+    "sourceUrls": [
+      "https://datatracker.ietf.org/doc/draft-das-wimse-fanout-00/"
+    ],
+    "meta": {
+      "org": "IETF",
+      "level": "国际标准/互联网草案",
+      "status": "Internet-Draft（非正式标准）",
+      "standardId": "draft-das-wimse-fanout"
+    },
+    "research": {
+      "standardId": "draft-das-wimse-fanout-00",
+      "workingGroup": "IETF（草案标注 wimse，具体工作组归属未在输入中明确）",
+      "stage": "Internet-Draft 第 00 版，非正式标准",
+      "technicalScope": "AI 代理机器间委托级联的深度上限与扇出预算，授权对象携带限制并在执行点原子化强制，涉及令牌计数器、原子预算存储、衰减式令牌格式与网关限流",
+      "alignment": "与 IETF 代理授权及衰减式令牌相关议题形成关联，扇出限制为现有草案与指南未覆盖的补充方向；基于待审 PCT 专利申请，标准与专利布局存在绑定关系"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sta-1c3af68e1a336238",
+    "title": "IETF互联网草案：零信任Fabric层多智能体链式信任（Connected Flight）",
+    "source": "IETF Datatracker",
+    "date": "2026-11-30",
+    "subCategory": "国际标准(ISO/ITU/3GPP/ETSI)",
+    "summary": "IETF Datatracker发布draft-seymour-wimse-connected-flight-09互联网草案，提出在零信任Fabric层上扩展多智能体链式授权模型，以护照、机票、登机牌、签证类比实现全链可追溯与租户边界管控，并声称可结构性抵御提示注入引发的中链重定向。该文件为个人草案，非正式标准。",
+    "analysis": "建议将其作为候选情报跟踪：该草案处于个人互联网草案阶段，尚未进入IETF工作组正式立项，技术范围聚焦AI智能体委托链的授权与边界控制，与WIMSE等身份安全方向存在潜在关联。当前不宜视为标准布局信号，需持续观察是否被工作组采纳、是否有参与单位公开表态及修订演进；引用其安全结论时应注明为作者自述、未经标准程序验证。",
+    "sourceUrl": "https://datatracker.ietf.org/doc/draft-seymour-wimse-connected-flight-09/",
+    "sourceUrls": [
+      "https://datatracker.ietf.org/doc/draft-seymour-wimse-connected-flight-09/"
+    ],
+    "meta": {
+      "org": "IETF",
+      "level": "国际标准/互联网草案",
+      "status": "Internet-Draft（非正式标准）",
+      "standardId": "draft-seymour-wimse-connected-flight"
+    },
+    "research": {
+      "standardId": "draft-seymour-wimse-connected-flight",
+      "workingGroup": "IETF（Datatracker记录，具体工作组未在输入中明确）",
+      "stage": "Internet-Draft第09版，非正式标准",
+      "technicalScope": "零信任Fabric层多智能体链式授权：不可变身份、任务级条件临时凭证、逐跳子令牌、跨租户边界显式授权，及重放与中链重定向边界",
+      "alignment": "涉及AI智能体身份与委托授权安全，与WIMSE身份安全方向存在潜在关联，但尚未见正式立项信息"
+    },
+    "priority": "候选情报",
+    "tags": [
+      "智能体安全",
+      "提示注入"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "pap-861ac7b16a7ef8b8",
+      "pap-85a7fa7a4d389c08",
+      "pap-91ede68be822d02d"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sta-2c4ff07d9b638f01",
+    "title": "IETF WIMSE 工作负载证明令牌消息绑定草案（第01版）",
+    "source": "IETF Datatracker",
+    "date": "2026-11-30",
+    "subCategory": "国际标准(ISO/ITU/3GPP/ETSI)",
+    "summary": "IETF WIMSE工作组发布draft-nandakumar-wimse-wpt-message-binding-01互联网草案，扩展工作负载证明令牌（WPT）适用范围：针对发布订阅、WebSocket等非HTTP消息及终止TLS的中间转发场景，定义WPT在消息中的携带方式、绑定消息内容的声明、回显验证方nonce的声明，并建立消息规范化配置注册表（含JSON配置），同时允许在SD-JWT密钥绑定JWT中复用相同声明。",
+    "analysis": "该草案属IETF互联网草案，非正式标准，处于早期技术方案阶段，尚无公开参与单位与立场信息。技术范围聚焦WPT从HTTP请求向异步消息与中间转发场景的扩展，涉及消息规范化与nonce回显机制，与WIMSE工作负载身份体系形成配套。建议持续跟踪版本演进及是否进入工作组采纳流程，评估其与SD-JWT、消息中间件安全认证的关联布局价值，暂不宜作为合规依据。",
+    "sourceUrl": "https://datatracker.ietf.org/doc/draft-nandakumar-wimse-wpt-message-binding-01/",
+    "sourceUrls": [
+      "https://datatracker.ietf.org/doc/draft-nandakumar-wimse-wpt-message-binding-01/"
+    ],
+    "meta": {
+      "org": "IETF",
+      "level": "国际标准/互联网草案",
+      "status": "Internet-Draft（非正式标准）",
+      "standardId": "draft-nandakumar-wimse-wpt-message-binding"
+    },
+    "research": {
+      "standardId": "draft-nandakumar-wimse-wpt-message-binding-01",
+      "workingGroup": "IETF WIMSE工作组",
+      "stage": "互联网草案（第01版），非正式标准",
+      "technicalScope": "定义WPT在非HTTP消息中的携带方式、绑定消息内容的声明、回显验证方nonce的声明，建立消息规范化配置注册表（含JSON配置），并允许在SD-JWT密钥绑定JWT中复用相同声明",
+      "alignment": "扩展WIMSE工作负载证明令牌至发布订阅、WebSocket及中间转发场景，与SD-JWT密钥绑定机制关联，具备工作负载身份与消息安全认证的标准布局参考价值"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sta-aa34d49f55cac4e1",
+    "title": "IETF MCP工具表面名称IANA注册表草案（第04版）",
+    "source": "IETF Datatracker",
+    "date": "2026-11-25",
+    "subCategory": "国际标准(ISO/ITU/3GPP/ETSI)",
+    "summary": "IETF发布互联网草案draft-morrison-mcp-tool-surface-names-registry-04，针对MCP服务器同名工具参数模式不同、客户端缺乏机器可读区分信号的问题，提出工具表面名称注册表，规定条目字段、名称语法及需规范与指定专家的注册程序。文件为信息性草案，仅作者一名潜在注册人，本版未向IANA提出请求。",
+    "analysis": "该草案属IETF互联网草案，非正式标准，且明确为信息性文档，尚未进入标准立项或批准流程。技术范围聚焦MCP工具名称命名空间与注册治理，涉及AI代理工具互操作与安全标识。当前仅作者单一参与方，MCP规范由其他机构维护，注册表落地取决于规范维护方或第三方运营者意愿，标准布局价值有限但可作为MCP生态治理观察点。建议持续跟踪修订与IANA请求动向，不将其视为已发布标准。",
+    "sourceUrl": "https://datatracker.ietf.org/doc/draft-morrison-mcp-tool-surface-names-registry-04/",
+    "sourceUrls": [
+      "https://datatracker.ietf.org/doc/draft-morrison-mcp-tool-surface-names-registry-04/"
+    ],
+    "meta": {
+      "org": "IETF",
+      "level": "国际标准/互联网草案",
+      "status": "Internet-Draft（非正式标准）",
+      "standardId": "draft-morrison-mcp-tool-surface-names-registry"
+    },
+    "research": {
+      "standardId": "draft-morrison-mcp-tool-surface-names-registry-04",
+      "workingGroup": "IETF",
+      "stage": "Internet-Draft（信息性草案，第04版，非正式标准）",
+      "technicalScope": "MCP工具表面名称注册表，含条目字段、名称语法及Specification Required加指定专家的注册程序",
+      "lead": "作者（唯一潜在注册人）",
+      "position": "文件为信息性，本版未向IANA提出请求，仅在规范维护方或非作者运营者需要时申请注册表",
+      "nextStep": "待后续修订及是否向IANA提出注册表请求",
+      "alignment": "关联MCP规范由其他机构维护，标准布局价值取决于维护方采纳意愿"
+    },
+    "priority": "候选情报",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "thr-92e228549558e9f5",
+      "thr-11b3fe56d04ec796",
+      "pap-861ac7b16a7ef8b8"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sta-c8b7fc26f88eb3f9",
+    "title": "一、总体格局",
+    "source": "标准化动态报告",
+    "date": "",
+    "subCategory": "国际标准(ISO/ITU/3GPP/ETSI)",
+    "summary": "阶段特征：智能体安全标准整体处于“研究课题 → 立项/起草”早期。已发布的多为上游 AI 安全标准（生成式 AI、AI 系统安全基线），智能体专项标准绝大多数处于立项、征求意见或草案阶段；中国信通院牵头的 6 项智能体系列行业标准（YD/T 6925/7360-7364-2026）已发布并于 2026 年内实施，是当前少数已落地的智能体标准，但以能力要求为主…",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "org": "一、总体格局",
+      "level": "国际标准(ISO/ITU/3GPP/ETSI)",
+      "status": "原报告记载"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "sol-6b537a5457175bac",
+      "sol-82f9a43164b2fe9b",
+      "sol-dd599f6006277ed4"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sta-8d0eee1cdd427a47",
+    "title": "（一）ITU（国际电信联盟）",
+    "source": "标准化动态报告",
+    "date": "",
+    "subCategory": "国际标准(ISO/ITU/3GPP/ETSI)",
+    "summary": "1．焦点组 FG-TIDA（新成立，2026 年 7 月）。2026 年 7 月 9 日，国际电联在“人工智能向善”全球峰会上宣布成立“人类和代理式人工智能信任与身份焦点组（FG-TIDA，Focus Group on Trust and Identity for Humans and Agentic AI）”，制定确保人类与自主 AI 代理在各类数字系统中…",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "org": "（一）ITU（国际电信联盟）",
+      "level": "国际标准(ISO/ITU/3GPP/ETSI)",
+      "status": "原报告记载"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "sol-6b537a5457175bac",
+      "sol-82f9a43164b2fe9b",
+      "sol-dd599f6006277ed4"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sta-f9c236919c6df697",
+    "title": "（二）ISO/IEC（JTC 1 SC 27 / SC 42）",
+    "source": "标准化动态报告",
+    "date": "",
+    "subCategory": "国际标准(ISO/ITU/3GPP/ETSI)",
+    "summary": "1．SC 27（信息安全、网络安全与隐私保护）。ISO/IEC 27090《网络安全—人工智能—应对 AI 系统的安全威胁与攻陷》：阶段 60.00，出版中，Edition 1，预计 2026 年 10 月出版；项目 2022 年 9 月立项，2026 年 8 月 19 日通过 FDIS 投票。覆盖数据投毒、模型窃取、训练数据与模型保护等 AI 特有威胁，与…",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "org": "（二）ISO/IEC（JTC 1 SC 27 / SC 42）",
+      "level": "国际标准(ISO/ITU/3GPP/ETSI)",
+      "status": "原报告记载"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "隐私保护",
+      "数据投毒"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "pol-eecd3f6f82f4f654",
+      "thr-82e15300ad567f52",
+      "thr-f25c422f1e908e1b"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sta-cd3f53239ea9708a",
+    "title": "（三）IETF（互联网工程任务组）",
+    "source": "标准化动态报告",
+    "date": "",
+    "subCategory": "国际标准(ISO/ITU/3GPP/ETSI)",
+    "summary": "IETF 的智能体安全工作以“协议工程”为主线，组织形态分三层。\n1．拟议新工作组 agentproto（智能体通信协议）。2026 年 9 月发布 WG 审查公告（ART 领域），评论截止 2026-09-27；截至检索日页面状态仍为“Proposed WG”（拟议工作组）。范围：定义智能体对话管理协议（dialog identifiers、生命周期语义、…",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "org": "（三）IETF（互联网工程任务组）",
+      "level": "国际标准(ISO/ITU/3GPP/ETSI)",
+      "status": "原报告记载"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "sol-6b537a5457175bac",
+      "sol-82f9a43164b2fe9b",
+      "sol-dd599f6006277ed4"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sta-41d2a8d9bb5fe65c",
+    "title": "（五）NIST（美国国家标准与技术研究院）",
+    "source": "标准化动态报告",
+    "date": "",
+    "subCategory": "国际标准(ISO/ITU/3GPP/ETSI)",
+    "summary": "AI Agent Standards Initiative（2026 年 2 月 17 日启动）。三大支柱：① 推动产业主导标准并在国际标准组织（含 ISO/IEC JTC 1/SC 42）保持领导力；② 培育社区主导的开源协议生态（NSF 投资 AI 代理协议开源生态）；③ 投资智能体认证与身份基础设施、安全评估研究。\nCAISI《AI 代理安全 RFI》…",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "org": "（五）NIST（美国国家标准与技术研究院）",
+      "level": "国际标准(ISO/ITU/3GPP/ETSI)",
+      "status": "原报告记载"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "sol-6b537a5457175bac",
+      "sol-82f9a43164b2fe9b",
+      "sol-dd599f6006277ed4"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sta-bc7d45ed68207759",
+    "title": "（二）CCSA（中国通信标准化协会）与中国信通院",
+    "source": "标准化动态报告",
+    "date": "",
+    "subCategory": "行业标准(CCSA/MIIT)",
+    "summary": "1．已发布：智能体系列行业标准。工信部 2026 年第 22 号公告发布智能体系列行业标准，中国信通院牵头：\n2．在研与立项。据 TAF《终端智能体协同发展标准体系框架》附件清单（截至 2025 年 7 月）：CCSA 在研行业标准包括生成式人工智能终端安全技术要求（H-202403188945）、生成式 AI 终端智能体技术要求和测评方法（H-202403…",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "org": "（二）CCSA（中国通信标准化协会）与中国信通院",
+      "level": "行业标准(CCSA/MIIT)",
+      "status": "原报告记载"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "sol-6b537a5457175bac",
+      "sol-82f9a43164b2fe9b",
+      "sol-dd599f6006277ed4"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sta-cd783943b51c84e5",
+    "title": "（三）其他国内机构",
+    "source": "标准化动态报告",
+    "date": "",
+    "subCategory": "行业标准(CCSA/MIIT)",
+    "summary": "工业和信息化部人工智能标准化技术委员会（MIIT/TC1）。2025 年 9 月 23 日发布《工业和信息化领域人工智能安全治理标准体系建设指南（2025）》与《2025 年标准制定指南》，凝练十大重点标准方向。\n电信终端产业协会（TAF）。《终端智能体协同发展标准体系框架》（2025 年 9 月）将安全治理标准分为基础安全、交互安全、端云协同安全、供应链安…",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "org": "（三）其他国内机构",
+      "level": "行业标准(CCSA/MIIT)",
+      "status": "原报告记载"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全",
+      "供应链安全"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-b92c61bf45feb4dc",
+      "thr-e682c0e06b2d1539",
+      "thr-ec092d330ba37b89"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sta-5e097c39e85911bf",
+    "title": "X.aaia-sec｜Security framework and technical requirements for autonomous AI agents",
+    "source": "X.aaia-sec",
+    "date": "",
+    "subCategory": "国际标准(ISO/ITU/3GPP/ETSI)",
+    "summary": "标准编号：X.aaia-sec\n英文名称：Security framework and technical requirements for autonomous AI agents\n中文名称：自主 AI 代理安全框架与技术要求",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "org": "X.aaia-sec",
+      "level": "国际标准(ISO/ITU/3GPP/ETSI)",
+      "status": "见原报告"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "sol-6b537a5457175bac",
+      "sol-82f9a43164b2fe9b",
+      "sol-dd599f6006277ed4"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sta-51b2b1dc000d0012",
+    "title": "X.id-AA-dis｜Identity management framework for AI agents using decentralized identity systems",
+    "source": "X.id-AA-dis",
+    "date": "",
+    "subCategory": "国际标准(ISO/ITU/3GPP/ETSI)",
+    "summary": "标准编号：X.id-AA-dis\n英文名称：Identity management framework for AI agents using decentralized identity systems\n中文名称：基于去中心化身份系统的 AI 代理身份管理框架",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "org": "X.id-AA-dis",
+      "level": "国际标准(ISO/ITU/3GPP/ETSI)",
+      "status": "见原报告"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "sol-6b537a5457175bac",
+      "sol-82f9a43164b2fe9b",
+      "sol-dd599f6006277ed4"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sta-6579de2b60a91eaf",
+    "title": "X.AIA-dii-req｜Security requirements of decentralized identity interoperability across artificial intelligence agen",
+    "source": "X.AIA-dii-req",
+    "date": "",
+    "subCategory": "国际标准(ISO/ITU/3GPP/ETSI)",
+    "summary": "标准编号：X.AIA-dii-req\n英文名称：Security requirements of decentralized identity interoperability across artificial intelligence agents\n中文名称：跨 AI 代理的去中心化身份互操作安全要求",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "org": "X.AIA-dii-req",
+      "level": "国际标准(ISO/ITU/3GPP/ETSI)",
+      "status": "见原报告"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "sol-6b537a5457175bac",
+      "sol-82f9a43164b2fe9b",
+      "sol-dd599f6006277ed4"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sta-b9825e70838e4da7",
+    "title": "X.sr-AIapi｜Security Requirements for AI Service APIs",
+    "source": "X.sr-AIapi",
+    "date": "",
+    "subCategory": "国际标准(ISO/ITU/3GPP/ETSI)",
+    "summary": "标准编号：X.sr-AIapi\n英文名称：Security Requirements for AI Service APIs\n中文名称：AI 服务 API 安全要求（API 层可控、非确定性输出、多步操作等风险）",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "org": "X.sr-AIapi",
+      "level": "国际标准(ISO/ITU/3GPP/ETSI)",
+      "status": "见原报告"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sta-881e2c10bf600ad9",
+    "title": "XSTR.atcp｜Cryptographic primitives for enhancing AI agent trustworthiness",
+    "source": "XSTR.atcp",
+    "date": "",
+    "subCategory": "国际标准(ISO/ITU/3GPP/ETSI)",
+    "summary": "标准编号：XSTR.atcp\n英文名称：Cryptographic primitives for enhancing AI agent trustworthiness\n中文名称：增强 AI 代理可信性的密码原语（技术报告）",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "org": "XSTR.atcp",
+      "level": "国际标准(ISO/ITU/3GPP/ETSI)",
+      "status": "见原报告"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "sol-6b537a5457175bac",
+      "sol-82f9a43164b2fe9b",
+      "sol-dd599f6006277ed4"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sta-1559d3b29ed1bcba",
+    "title": "XSTR.aam｜AI accountability manifest",
+    "source": "XSTR.aam",
+    "date": "",
+    "subCategory": "国际标准(ISO/ITU/3GPP/ETSI)",
+    "summary": "标准编号：XSTR.aam\n英文名称：AI accountability manifest\n中文名称：AI 问责清单（技术报告）",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "org": "XSTR.aam",
+      "level": "国际标准(ISO/ITU/3GPP/ETSI)",
+      "status": "见原报告"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sta-23ee9be16d6c11d4",
+    "title": "X.AIssc-sm｜Guidelines on AI system supply chain security management for telecommunications organizations",
+    "source": "X.AIssc-sm",
+    "date": "",
+    "subCategory": "国际标准(ISO/ITU/3GPP/ETSI)",
+    "summary": "标准编号：X.AIssc-sm\n英文名称：Guidelines on AI system supply chain security management for telecommunications organizations\n中文名称：电信组织 AI 系统供应链安全管理指南",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "org": "X.AIssc-sm",
+      "level": "国际标准(ISO/ITU/3GPP/ETSI)",
+      "status": "见原报告"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "供应链安全"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-82e15300ad567f52",
+      "thr-be84a5689304c7bc",
+      "thr-bc471b5aafadb91f"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sta-8f4bebcb1934327d",
+    "title": "YD/T 6925-2026｜人工智能 关键基础技术 智能体基础技术能力要求",
+    "source": "YD/T 6925-2026",
+    "date": "",
+    "subCategory": "行业标准(CCSA/MIIT)",
+    "summary": "标准编号：YD/T 6925-2026\n名称：人工智能 关键基础技术 智能体基础技术能力要求\n实施日期：2026-09-01\n安全相关内容：基础/规划/记忆/工具调用/执行 5 维能力",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "org": "YD/T 6925-2026",
+      "level": "行业标准(CCSA/MIIT)",
+      "status": "见原报告"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "sol-6b537a5457175bac",
+      "sol-82f9a43164b2fe9b",
+      "sol-dd599f6006277ed4"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sta-0052f46dabfd05d5",
+    "title": "YD/T 7362-2026｜智能体开发平台技术要求",
+    "source": "YD/T 7362-2026",
+    "date": "",
+    "subCategory": "行业标准(CCSA/MIIT)",
+    "summary": "标准编号：YD/T 7362-2026\n名称：智能体开发平台技术要求\n实施日期：2026-12-01\n安全相关内容：含安全保障内容",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "org": "YD/T 7362-2026",
+      "level": "行业标准(CCSA/MIIT)",
+      "status": "见原报告"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "sol-6b537a5457175bac",
+      "sol-82f9a43164b2fe9b",
+      "sol-dd599f6006277ed4"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sta-79234834afd0880c",
+    "title": "YD/T 7360-2026｜多智能体协同技术要求",
+    "source": "YD/T 7360-2026",
+    "date": "",
+    "subCategory": "行业标准(CCSA/MIIT)",
+    "summary": "标准编号：YD/T 7360-2026\n名称：多智能体协同技术要求\n实施日期：2026-12-01\n安全相关内容：含安全防护环节",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "org": "YD/T 7360-2026",
+      "level": "行业标准(CCSA/MIIT)",
+      "status": "见原报告"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "sol-6b537a5457175bac",
+      "sol-82f9a43164b2fe9b",
+      "sol-dd599f6006277ed4"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sta-8a41fd915e351f11",
+    "title": "YD/T 7364-2026｜代理型人工智能系统技术要求",
+    "source": "YD/T 7364-2026",
+    "date": "",
+    "subCategory": "行业标准(CCSA/MIIT)",
+    "summary": "标准编号：YD/T 7364-2026\n名称：代理型人工智能系统技术要求\n实施日期：2026-12-01\n安全相关内容：自主决策、人机协同等保障能力",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "org": "YD/T 7364-2026",
+      "level": "行业标准(CCSA/MIIT)",
+      "status": "见原报告"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sta-e6efe19e3eb1bfe6",
+    "title": "YD/T 7363-2026｜智能体服务应用技术要求",
+    "source": "YD/T 7363-2026",
+    "date": "",
+    "subCategory": "行业标准(CCSA/MIIT)",
+    "summary": "标准编号：YD/T 7363-2026\n名称：智能体服务应用技术要求\n实施日期：2026-12-01\n安全相关内容：服务保障",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "org": "YD/T 7363-2026",
+      "level": "行业标准(CCSA/MIIT)",
+      "status": "见原报告"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "sol-6b537a5457175bac",
+      "sol-82f9a43164b2fe9b",
+      "sol-dd599f6006277ed4"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sta-c8b369f97e9c20d1",
+    "title": "YD/T 7361-2026｜数据分析智能体技术要求",
+    "source": "YD/T 7361-2026",
+    "date": "",
+    "subCategory": "行业标准(CCSA/MIIT)",
+    "summary": "标准编号：YD/T 7361-2026\n名称：数据分析智能体技术要求\n实施日期：2026-12-01\n安全相关内容：含数据安全",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "org": "YD/T 7361-2026",
+      "level": "行业标准(CCSA/MIIT)",
+      "status": "见原报告"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "sol-6b537a5457175bac",
+      "sol-82f9a43164b2fe9b",
+      "sol-dd599f6006277ed4"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sta-6886039f7eb25823",
+    "title": "ITU-T｜标准项目汇总",
+    "source": "ITU-T",
+    "date": "",
+    "subCategory": "国际标准(ISO/ITU/3GPP/ETSI)",
+    "summary": "组织：ITU-T\n已发布（含出版中）：XSTR.AI-GSB 技术报告（基础模型安全基准，2026-06）；X.2211/X.2212/X.2213 已确定待出版\n立项/在研（近期）：FG-TIDA 焦点组（2026-07 成立）；X.aaia-sec、X.id-AA-dis、X.AIA-dii-req、X.sr-AIapi、XSTR.atcp、XSTR.a…",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "org": "ITU-T",
+      "level": "国际标准(ISO/ITU/3GPP/ETSI)",
+      "status": "见原报告"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sta-ca3d4b1454cc8aba",
+    "title": "ISO/IEC SC 27｜标准项目汇总",
+    "source": "ISO/IEC SC 27",
+    "date": "",
+    "subCategory": "国际标准(ISO/ITU/3GPP/ETSI)",
+    "summary": "组织：ISO/IEC SC 27\n已发布（含出版中）：ISO/IEC 27090（出版中，预计 2026-10）；27091 FDIS\n立项/在研（近期）：—",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "org": "ISO/IEC SC 27",
+      "level": "国际标准(ISO/ITU/3GPP/ETSI)",
+      "status": "见原报告"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sta-1d94c9eb4d84d70d",
+    "title": "ISO/IEC SC 42｜标准项目汇总",
+    "source": "ISO/IEC SC 42",
+    "date": "",
+    "subCategory": "国际标准(ISO/ITU/3GPP/ETSI)",
+    "summary": "组织：ISO/IEC SC 42\n已发布（含出版中）：42001:2023、23894:2023、TS 8200:2024、TR 5469:2024 等（上游）\n立项/在研（近期）：DTS 25568（生成式 AI 风险，FDIS）、CD TS 22440-1/2/3、AWI 25870 等；智能体专项标准未见",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "org": "ISO/IEC SC 42",
+      "level": "国际标准(ISO/ITU/3GPP/ETSI)",
+      "status": "见原报告"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "sol-6b537a5457175bac",
+      "sol-82f9a43164b2fe9b",
+      "sol-dd599f6006277ed4"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sta-1021a87ed40d1d3f",
+    "title": "IETF｜标准项目汇总",
+    "source": "IETF",
+    "date": "",
+    "subCategory": "国际标准(ISO/ITU/3GPP/ETSI)",
+    "summary": "组织：IETF\n已发布（含出版中）：无智能体安全 RFC；OAuth identity-chaining 等工作组文档\n立项/在研（近期）：agentproto 拟议 WG（2026-09 审查）；WIMSE AI 代理身份草案；多份个人 I-D",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "org": "IETF",
+      "level": "国际标准(ISO/ITU/3GPP/ETSI)",
+      "status": "见原报告"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "sol-6b537a5457175bac",
+      "sol-82f9a43164b2fe9b",
+      "sol-dd599f6006277ed4"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sta-fdeb4fec1fc6c825",
+    "title": "ETSI｜标准项目汇总",
+    "source": "ETSI",
+    "date": "",
+    "subCategory": "国际标准(ISO/ITU/3GPP/ETSI)",
+    "summary": "组织：ETSI\n已发布（含出版中）：EN 304 223（AI 安全基线，2026-01）\n立项/在研（近期）：TR 104 159（生成式 AI 域应用，规划）",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "org": "ETSI",
+      "level": "国际标准(ISO/ITU/3GPP/ETSI)",
+      "status": "见原报告"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sta-e65f353a11750510",
+    "title": "NIST（参考）｜标准项目汇总",
+    "source": "NIST（参考）",
+    "date": "",
+    "subCategory": "国际标准(ISO/ITU/3GPP/ETSI)",
+    "summary": "组织：NIST（参考）\n已发布（含出版中）：AI RMF 体系；AI Agent Standards Initiative（2026-02）\n立项/在研（近期）：CAISI RFI（2026-01）、NCCoE 身份与授权概念论文（2026-02）、AI 800-4、IR 8596",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "org": "NIST（参考）",
+      "level": "国际标准(ISO/ITU/3GPP/ETSI)",
+      "status": "见原报告"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "sol-6b537a5457175bac",
+      "sol-82f9a43164b2fe9b",
+      "sol-dd599f6006277ed4"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sta-b9dde01a7f415110",
+    "title": "TC260（中国）｜标准项目汇总",
+    "source": "TC260（中国）",
+    "date": "",
+    "subCategory": "国家标准(TC260/TC28)",
+    "summary": "组织：TC260（中国）\n已发布（含出版中）：智能体部署使用安全指引（2026-07）；智能体安全标准化研究报告（2026-03）；GB/T 45654-2025（上游）\n立项/在研（近期）：《智能体应用安全基本要求》强制性国标（2026-06 立项）；智能体系统开发安全指南（2026-09 征求意见）；智能体交互安全要求（2026-07 征求意见）",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "org": "TC260（中国）",
+      "level": "国家标准(TC260/TC28)",
+      "status": "见原报告"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "sol-6b537a5457175bac",
+      "sol-82f9a43164b2fe9b",
+      "sol-dd599f6006277ed4"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sta-50cb0fd4c3081925",
+    "title": "CCSA/信通院（中国）｜标准项目汇总",
+    "source": "CCSA/信通院（中国）",
+    "date": "",
+    "subCategory": "国际标准(ISO/ITU/3GPP/ETSI)",
+    "summary": "组织：CCSA/信通院（中国）\n已发布（含出版中）：YD/T 6925-2026 等 6 项智能体系列行标（2026）\n立项/在研（近期）：生成式 AI 终端安全技术要求、智能体开发平台、智能体应用服务能力要求等在研；云上智能体自律公约（2026-05）",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "org": "CCSA/信通院（中国）",
+      "level": "国际标准(ISO/ITU/3GPP/ETSI)",
+      "status": "见原报告"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "sol-6b537a5457175bac",
+      "sol-82f9a43164b2fe9b",
+      "sol-dd599f6006277ed4"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sta-e7065b2d68d01df6",
+    "title": "MIIT/TC1、TAF、网安协会（中国）｜标准项目汇总",
+    "source": "MIIT/TC1、TAF、网安协会（中国）",
+    "date": "",
+    "subCategory": "国际标准(ISO/ITU/3GPP/ETSI)",
+    "summary": "组织：MIIT/TC1、TAF、网安协会（中国）\n已发布（含出版中）：工信领域 AI 安全治理标准体系建设指南（2025）\n立项/在研（近期）：端侧智能体安全技术要求、MCP Server 安全等推进计划；智能体身份鉴别与授权、运行时安全两项团标（2026-09 启动）",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "org": "MIIT/TC1、TAF、网安协会（中国）",
+      "level": "国际标准(ISO/ITU/3GPP/ETSI)",
+      "status": "见原报告"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "sol-6b537a5457175bac",
+      "sol-82f9a43164b2fe9b",
+      "sol-dd599f6006277ed4"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sta-15aaf9ae20cff92c",
+    "title": "全国网络安全标准化技术委员会标准周及全体委员会议动态",
+    "source": "www.tc260.org.cn",
+    "date": "",
+    "subCategory": "国家标准(TC260/TC28)",
+    "summary": "公开摘要显示全国网络安全标准化技术委员会（TC260）2026年第二次“标准周”活动收官，并列出2026年第一次、2025年第一次及2024年第一次全体委员会议信息，但未提供具体标准编号、技术议题、参与单位与阶段结论。",
+    "analysis": "该信息属标准组织工作动态，可作为跟踪TC260标准布局的线索，但摘要缺乏立项、草案、征求意见或批准等实质节点，无法判断具体技术范围与项目阶段。建议补充查阅会议纪要、标准周议程及在研标准清单，核实是否有新立项或征求意见稿，避免将会议召开推断为已发布标准。",
+    "sourceUrl": "https://www.tc260.org.cn/",
+    "sourceUrls": [
+      "https://www.tc260.org.cn/"
+    ],
+    "meta": {},
+    "research": {
+      "workingGroup": "全国网络安全标准化技术委员会（TC260）",
+      "stage": "工作动态（标准周及全体委员会议）",
+      "nextStep": "需查阅会议纪要与标准周议程，确认在研标准及征求意见节点",
+      "alignment": "可作为跟踪TC260标准布局与工作组动态的入口，但当前信息不足以评估具体标准机会"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  }
+]

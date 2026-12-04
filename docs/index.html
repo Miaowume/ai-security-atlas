@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI安全治理图谱 | AI Security Governance Atlas</title>
+<meta name="robots" content="noindex,nofollow">
+  <!-- Tailwind CSS -->
+  
+  <!-- ECharts 5 (原始图谱引擎，不使用替代绘图) -->
+  <script src="./assets/vendor/echarts/echarts.min.js"></script>
+  
+  <!-- Fonts -->
+
+
+
+  <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- ===================================================================== -->
+  <!-- 1. 顶部导航与 3D 流光粒子波浪科技 Hero 区 -->
+  <!-- ===================================================================== -->
+  <header id="hero-header" class="hero-gradient relative overflow-hidden text-white border-b border-sky-400/20">
+    <!-- 实时 3D 粒子波浪 + 流光丝绸光带 Canvas 背景 -->
+    <canvas id="hero-tech-canvas" class="absolute inset-0 w-full h-full pointer-events-none"></canvas>
+
+    <!-- 柔和体积光晕遮罩（保证左侧文字高对比可读性，右侧透出璀璨科技光效） -->
+    <div class="absolute inset-0 pointer-events-none bg-gradient-to-r from-[#020817]/80 via-[#04112B]/35 to-transparent"></div>
+    <div class="absolute bottom-0 inset-x-0 h-16 pointer-events-none bg-gradient-to-t from-[#030D22]/60 to-transparent"></div>
+    <!-- 顶部极细折射光边 -->
+    <div class="absolute top-0 inset-x-0 h-[1px] bg-gradient-to-r from-transparent via-sky-300/60 to-transparent pointer-events-none"></div>
+
+    <div class="relative z-10 max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-8">
+      <!-- 顶栏：品牌 + 自动同步状态胶囊 -->
+      <div class="flex flex-wrap items-center justify-between gap-4 pb-6 border-b border-white/10">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-blue-400/25 to-blue-600/20 border border-white/25 flex items-center justify-center backdrop-blur-md shadow-inner">
+            <svg class="w-5 h-5 text-[#7DD3FC]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <circle cx="12" cy="12" r="9" />
+              <circle cx="12" cy="12" r="3.5" />
+              <line x1="12" y1="3" x2="12" y2="8.5" />
+              <line x1="19.8" y1="16.5" x2="15" y2="13.8" />
+              <line x1="4.2" y1="16.5" x2="9" y2="13.8" />
+            </svg>
+          </div>
+          <div>
+            <div class="text-[11px] font-mono tracking-[0.22em] text-sky-200/85 uppercase">AI SECURITY GOVERNANCE ATLAS</div>
+            <h1 id="atlas-brand-title" class="text-xl sm:text-2xl font-bold tracking-tight text-white">AI安全治理图谱</h1>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-3">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/[0.1] border border-white/20 backdrop-blur-md text-xs text-blue-100 shadow-sm">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-soft-pulse"></span>
+            <span class="font-medium"><span id="sync-status">载入本地资料…</span></span>
+            <span class="hidden sm:inline text-blue-200/70 font-mono"><span id="sync-time"></span></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 主标题副标题 + 4个玻璃拟态 KPI 指标卡 -->
+      <div class="pt-6 grid grid-cols-1 lg:grid-cols-12 gap-6 items-end">
+        <div class="lg:col-span-5">
+          <h2 id="atlas-hero-subtitle" class="text-xl sm:text-2xl font-bold tracking-tight text-white leading-snug mb-2.5">
+            全景洞察 &nbsp;持续跟踪
+          </h2>
+          <p class="text-sm text-blue-100/85 leading-relaxed">
+            围绕国内外政策执法、技术标准、前沿论文、解决方案、开源工具、威胁情报与产业组织七大核心维度，构建可交互、可下钻、持续演进的 AI 安全治理知识库。
+          </p>
+        </div>
+
+        <div class="lg:col-span-7 grid grid-cols-2 sm:grid-cols-4 gap-3">
+          <div class="kpi-glass-card rounded-xl border border-white/[0.12] backdrop-blur-xl px-4 py-3.5 transition-all duration-200 hover:border-sky-300/40 hover:-translate-y-0.5">
+            <div class="flex items-center justify-between mb-1.5">
+              <span class="text-[11px] text-blue-100/85">监测维度与信源</span>
+              <svg class="w-3.5 h-3.5 text-sky-300/90" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8M12 3a14 14 0 0 0 0 18M12 3a14 14 0 0 1 0 18"/></svg>
+            </div>
+            <div class="flex items-baseline gap-1.5">
+              <span class="font-mono text-2xl font-bold text-white tracking-tight" id="kpi-dimensionCount">—</span>
+              <span class="text-xs text-sky-200 font-medium">大维度</span>
+            </div>
+            <div class="mt-2 h-1 w-full rounded-full bg-white/10 overflow-hidden">
+              <div class="h-full w-full rounded-full bg-gradient-to-r from-sky-400 to-blue-500"></div>
+            </div>
+            <div class="text-[10px] text-blue-200/75 mt-1.5 truncate" title="配置中的候选信源"><span id="source-count">—</span></div>
+          </div>
+
+          <div class="kpi-glass-card rounded-xl border border-white/[0.12] backdrop-blur-xl px-4 py-3.5 transition-all duration-200 hover:border-sky-300/40 hover:-translate-y-0.5">
+            <div class="flex items-center justify-between mb-1.5">
+              <span class="text-[11px] text-blue-100/85">收录治理资产</span>
+              <svg class="w-3.5 h-3.5 text-blue-300/90" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M4 7v10c0 2 3.6 3 8 3s8-1 8-3V7"/><ellipse cx="12" cy="7" rx="8" ry="3"/><path d="M4 12c0 2 3.6 3 8 3s8-1 8-3"/></svg>
+            </div>
+            <div class="flex items-baseline gap-1.5">
+              <span class="font-mono text-2xl font-bold text-white tracking-tight" id="kpi-totalAssets">—</span>
+              <span class="text-xs text-blue-200 font-medium">条</span>
+            </div>
+            
+            <div class="text-[10px] text-blue-200/75 mt-1.5 truncate" title="政策 / 标准 / 论文 / 工具 / 情报全量归档">政策/标准/论文/工具全量归档</div>
+          </div>
+
+          <div class="kpi-glass-card rounded-xl border border-white/[0.12] backdrop-blur-xl px-4 py-3.5 transition-all duration-200 hover:border-emerald-300/40 hover:-translate-y-0.5">
+            <div class="flex items-center justify-between mb-1.5">
+              <span class="text-[11px] text-blue-100/85">近 30 日新增</span>
+              <svg class="w-3.5 h-3.5 text-emerald-300/90" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+            </div>
+            <div class="flex items-baseline gap-1.5">
+              <span class="font-mono text-2xl font-bold text-emerald-300 tracking-tight" id="kpi-recent30Days">—</span>
+              <span class="text-xs text-emerald-200 font-medium">条</span>
+            </div>
+            
+            <div class="text-[10px] text-blue-200/75 mt-1 font-mono truncate"><span id="sync-caption">历史数据导入</span></div>
+          </div>
+
+          <div class="kpi-glass-card rounded-xl border border-white/[0.12] backdrop-blur-xl px-4 py-3.5 transition-all duration-200 hover:border-amber-300/45 hover:-translate-y-0.5">
+            <div class="flex items-center justify-between mb-1.5">
+              <span class="text-[11px] text-blue-100/85">重点关注项</span>
+              <svg class="w-3.5 h-3.5 text-amber-300/95" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <div class="flex items-baseline gap-1.5">
+              <span class="font-mono text-2xl font-bold text-amber-300 tracking-tight" id="kpi-focusItems">—</span>
+              <span class="text-xs text-amber-200 font-medium">项</span>
+            </div>
+            <div class="mt-2 h-1 w-full rounded-full bg-white/10 overflow-hidden">
+              <div class="h-full w-[68%] rounded-full bg-gradient-to-r from-amber-400 to-orange-400"></div>
+            </div>
+            <div class="text-[10px] text-amber-200/85 mt-1.5 truncate" title="按已标记重点条目统计">按已标记重点条目统计</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- 2. 主体内容区 -->
+  <!-- ===================================================================== -->
+  <main class="flex-1 max-w-[1440px] w-full mx-auto px-4 sm:px-6 lg:px-8 py-7 space-y-8">
+
+    <!-- 2.1 核心全景图谱区 (8列) + 前沿速递 (4列) -->
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+
+      <!-- 左侧 8 列：多视图交互式全景图谱 (ECharts 5) -->
+      <div class="lg:col-span-8 bg-white rounded-2xl border border-lineblue shadow-card flex flex-col overflow-hidden">
+        <!-- 图谱卡片顶栏 + 分段视图切换器 -->
+        <div class="px-5 py-4 border-b border-lineblue flex flex-wrap items-center justify-between gap-3 bg-gradient-to-r from-white to-[#F8FBFF]">
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="w-1.5 h-4 rounded-full bg-cobalt"></span>
+              <h2 class="text-base font-bold text-navy">AI安全治理全景图谱</h2>
+            </div>
+            <p class="text-xs text-slate-500 mt-0.5">悬停节点高亮关联分支 · 支持滚轮缩放与拖拽 · 点击节点直达专题详情</p>
+          </div>
+
+          <!-- 三视图分段切换器 -->
+          <div class="inline-flex items-center p-1 rounded-xl bg-icebg border border-lineblue text-xs font-medium" role="tablist">
+            <button id="btn-view-graph" onclick="switchAtlasView('graph')" class="atlas-tab px-3 py-1.5 rounded-lg transition-all cursor-pointer bg-white text-cobalt shadow-sm font-semibold">
+              全景知识图谱
+            </button>
+            <button id="btn-view-sunburst" onclick="switchAtlasView('sunburst')" class="atlas-tab px-3 py-1.5 rounded-lg transition-all cursor-pointer text-slate-600 hover:text-navy">
+              多层旭日全景
+            </button>
+            <button id="btn-view-radar" onclick="switchAtlasView('radar')" class="atlas-tab px-3 py-1.5 rounded-lg transition-all cursor-pointer text-slate-600 hover:text-navy">
+              动态更新态势
+            </button>
+          </div>
+        </div>
+
+        <!-- ECharts 图表画布 -->
+        <div class="relative flex-1 min-h-[460px] sm:min-h-[520px] w-full atlas-canvas-bg overflow-hidden">
+          <!-- 精密七扇区星盘与动态扫描背景层（置于 ECharts 下方，不阻挡鼠标交互） -->
+          <svg class="absolute inset-0 w-full h-full pointer-events-none" viewBox="0 0 900 500" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+            <defs>
+              <radialGradient id="atlas-center-mist" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#1D5BFF" stop-opacity="0.14" />
+                <stop offset="48%" stop-color="#38BDF8" stop-opacity="0.05" />
+                <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+              </radialGradient>
+            </defs>
+
+            <!-- 中心柔光晕染 -->
+            <circle cx="450" cy="250" r="255" fill="url(#atlas-center-mist)" />
+
+            <!-- 七扇区径向微弱辅助线（与7大治理维度对齐） -->
+            <g stroke="#94A3B8" stroke-width="0.6" stroke-dasharray="3 6" opacity="0.24">
+              <line x1="450" y1="250" x2="450" y2="-20" />
+              <line x1="450" y1="250" x2="661" y2="82" />
+              <line x1="450" y1="250" x2="713" y2="310" />
+              <line x1="450" y1="250" x2="567" y2="493" />
+              <line x1="450" y1="250" x2="333" y2="493" />
+              <line x1="450" y1="250" x2="187" y2="310" />
+              <line x1="450" y1="250" x2="239" y2="82" />
+            </g>
+
+            <!-- 同心精密刻度环 -->
+            <g stroke="#1D5BFF" fill="none">
+              <circle cx="450" cy="250" r="88" stroke-width="0.9" stroke-dasharray="3 5" opacity="0.25" />
+              <circle cx="450" cy="250" r="160" stroke-width="1" opacity="0.15" />
+              <circle cx="450" cy="250" r="232" stroke-width="0.9" stroke-dasharray="5 7" opacity="0.18" />
+              <circle cx="450" cy="250" r="306" stroke-width="0.7" opacity="0.10" />
+            </g>
+
+            <!-- 缓慢正向旋转的外圈星盘扫描弧 -->
+            <g class="animate-atlas-orbit" opacity="0.45">
+              <path d="M 450 18 A 232 232 0 0 1 651 134" stroke="#38BDF8" stroke-width="1.6" stroke-linecap="round" />
+              <path d="M 450 482 A 232 232 0 0 1 249 366" stroke="#1D5BFF" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="6 8" />
+              <circle cx="651" cy="134" r="2.8" fill="#0284C7" />
+            </g>
+
+            <!-- 缓慢反向旋转的内圈精密环 -->
+            <g class="animate-atlas-orbit-rev" opacity="0.42">
+              <path d="M 450 162 A 88 88 0 0 0 374 294" stroke="#1D5BFF" stroke-width="1.5" stroke-linecap="round" />
+              <circle cx="374" cy="294" r="2.2" fill="#1D5BFF" />
+            </g>
+
+            <!-- 四角建筑感蓝图定位框 -->
+            <g stroke="#1D5BFF" stroke-width="1.3" opacity="0.28">
+              <path d="M18 32 V18 H32" />
+              <path d="M882 32 V18 H868" />
+              <path d="M18 468 V482 H32" />
+              <path d="M882 468 V482 H868" />
+            </g>
+          </svg>
+
+          <!-- 顶部微距态势标尺浮层 -->
+          <div class="absolute top-3 left-4 z-20 pointer-events-none hidden sm:flex items-center gap-2 text-[10px] font-mono text-slate-400">
+            <span class="px-2 py-0.5 rounded bg-white/90 border border-lineblue text-navy/80 font-semibold shadow-sm">TOPOLOGY // 07-DIM</span>
+            <span class="px-2 py-0.5 rounded bg-white/75 border border-lineblue/70 text-slate-500">跨维度协同关系网络</span>
+          </div>
+
+          <div id="atlas-chart" class="relative z-10 w-full h-[460px] sm:h-[520px]"></div>
+
+          <!-- 左下角图例提示浮层 -->
+          <div id="chart-hint" class="absolute bottom-3 left-4 z-20 pointer-events-none hidden sm:flex items-center gap-3.5 px-3 py-1.5 rounded-lg bg-white/92 border border-lineblue text-[11px] text-slate-500 backdrop-blur-sm shadow-sm">
+            <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-[#0B1F3A] ring-2 ring-sky-300/70"></span>核心枢纽</span>
+            <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-[#1D5BFF]"></span>7大治理维度</span>
+            <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-[#E0F2FE] border border-[#0284C7]"></span>28个细分方向</span>
+            <span class="flex items-center gap-1.5"><span class="w-4 border-t border-dashed border-[#60A5FA]"></span>跨维关联</span>
+          </div>
+
+          <!-- 右下角快捷缩放与重置控制坞 -->
+          <div class="absolute bottom-3 right-4 z-20 inline-flex items-center rounded-xl bg-white/92 border border-lineblue backdrop-blur-sm shadow-sm overflow-hidden divide-x divide-lineblue">
+            <button
+              onclick="zoomAtlas(1.18)"
+              title="放大图谱"
+              class="px-2.5 py-1.5 hover:bg-icetint text-slate-600 hover:text-cobalt transition-colors cursor-pointer text-xs font-mono font-bold"
+            >+</button>
+            <button
+              onclick="zoomAtlas(0.84)"
+              title="缩小图谱"
+              class="px-2.5 py-1.5 hover:bg-icetint text-slate-600 hover:text-cobalt transition-colors cursor-pointer text-xs font-mono font-bold"
+            >−</button>
+            <button
+              onclick="resetAtlasView()"
+              title="重置图谱视角"
+              class="inline-flex items-center gap-1 px-2.5 py-1.5 hover:bg-icetint text-[11px] font-medium text-slate-600 hover:text-cobalt transition-colors cursor-pointer"
+            >
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+              重置
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 右侧 4 列：前沿速递 -->
+      <div class="lg:col-span-4 bg-white rounded-2xl border border-lineblue shadow-card flex flex-col overflow-hidden">
+        <div class="px-5 py-4 border-b border-lineblue flex items-center justify-between bg-gradient-to-r from-white to-[#F8FBFF]">
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="w-1.5 h-4 rounded-full bg-cerulean"></span>
+              <h2 class="text-base font-bold text-navy">前沿速递</h2>
+            </div>
+            <p class="text-xs text-slate-500 mt-0.5">自动聚合各维度高价值动态 · 点击直达深度研判</p>
+          </div>
+          <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-icetint text-cobalt text-[11px] font-mono font-semibold">
+            <span class="w-1.5 h-1.5 rounded-full bg-cobalt animate-soft-pulse"></span>
+            历史速递
+          </span>
+        </div>
+
+        <div id="live-feed-list" class="flex-1 overflow-y-auto px-4 py-2 divide-y divide-slate-100 max-h-[460px] sm:max-h-[520px]">
+          <!-- JS 动态渲染 -->
+        </div>
+
+        <div class="px-5 py-3 border-t border-lineblue bg-[#F8FBFF] flex items-center justify-between text-[11px] text-slate-500">
+          <span>数据源：arXiv · GitHub · OSV · 官媒</span>
+          <span id="feed-sync-status" class="font-mono text-cobalt">每周更新 · 待运行</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2.2 七大核心治理专题导航区 -->
+    <section class="space-y-4">
+      <div class="flex flex-wrap items-end justify-between gap-3">
+        <div>
+          <div class="flex items-center gap-2">
+            <span class="w-1.5 h-4 rounded-full bg-cobalt"></span>
+            <h2 class="text-lg font-bold text-navy">七大核心治理专题</h2>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-500 mt-0.5">点击任意专题卡片展开二级列表抽屉，支持按细分方向过滤与关键词检索</p>
+        </div>
+        <div class="text-xs font-mono text-slate-400">
+          7 DIMENSIONS // STRUCTURED KNOWLEDGE BASE
+        </div>
+      </div>
+
+      <div id="dimension-cards-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
+        <!-- JS 动态渲染 -->
+      </div>
+    </section>
+  <section class="rounded-xl bg-white border border-lineblue p-4 text-xs text-slate-500" id="data-notice">公开行业研究资料 · 资料及AI辅助研判仅供研究参考，请以原文为准。<span id="health-info"></span></section></main>
+
+  <!-- 页脚 -->
+  <footer class="mt-8 border-t border-lineblue bg-white/80 backdrop-blur-sm">
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 py-5 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-500">
+      <div class="flex items-center gap-2">
+        <span class="font-semibold text-navy">AI安全治理图谱</span>
+        <span class="text-slate-300">|</span>
+        <span>AI Security Governance Atlas</span>
+      </div>
+      <div class="font-mono text-[11px] text-slate-400">
+        自动化监测架构 · 支持 JSON / 数据库无缝接入
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- 3. 第二级：右侧滑出专题详情抽屉 -->
+  <!-- ===================================================================== -->
+  <div id="drawer-overlay" class="fixed inset-0 z-50 hidden" aria-modal="true" role="dialog">
+    <!-- 背景遮罩 -->
+    <div id="drawer-backdrop" onclick="closeDrawer()" class="drawer-backdrop absolute inset-0 bg-[#07162B]/45 backdrop-blur-[2px] opacity-0"></div>
+
+    <!-- 右侧抽屉面板 -->
+    <aside id="drawer-panel" class="drawer-panel absolute top-0 right-0 h-full w-full max-w-2xl bg-white shadow-2xl border-l border-lineblue flex flex-col translate-x-full">
+      <!-- 抽屉顶部专题横幅 -->
+      <div class="relative h-32 shrink-0 overflow-hidden bg-navy text-white border-b border-lineblue">
+        <div id="drawer-banner-svg" class="absolute inset-0 w-full h-full opacity-90"></div>
+        <div class="absolute inset-0 bg-gradient-to-r from-[#07162B]/90 via-[#07162B]/70 to-transparent"></div>
+        <div class="relative z-10 h-full px-6 py-4 flex flex-col justify-between">
+          <div class="flex items-center justify-between gap-3">
+            <span id="drawer-code" class="font-mono text-[11px] font-semibold px-2.5 py-0.5 rounded-md bg-white/15 border border-white/25 text-sky-200 backdrop-blur-sm"></span>
+            <button onclick="closeDrawer()" class="px-2.5 py-1 rounded-lg bg-white/10 hover:bg-white/20 border border-white/20 text-xs font-mono text-white transition-colors cursor-pointer">
+              ESC / 关闭
+            </button>
+          </div>
+          <div>
+            <h3 id="drawer-title" class="text-xl font-bold text-white tracking-tight"></h3>
+            <p id="drawer-desc" class="text-xs text-blue-100/85 line-clamp-1 mt-1"></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 搜索与子类筛选工具栏 -->
+      <div class="px-6 py-4 bg-[#F8FBFF] border-b border-lineblue space-y-3 shrink-0">
+        <!-- 搜索框 -->
+        <div class="relative">
+          <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="M21 21l-4.35-4.35"></path>
+          </svg>
+          <input
+            id="drawer-search"
+            type="text"
+            oninput="handleDrawerSearch(this.value)"
+            placeholder="在当前专题中搜索标题、机构、标准号或关键词..."
+            class="w-full pl-10 pr-4 py-2 text-sm bg-white border border-lineblue rounded-xl focus:outline-none focus:border-cobalt focus:ring-2 focus:ring-cobalt/15 transition-all"
+          />
+        </div>
+
+        <!-- 子分类筛选胶囊 -->
+        <div id="drawer-filters" class="flex flex-wrap gap-2">
+          <!-- JS 动态渲染 -->
+        </div>
+      </div>
+
+      <!-- 详情列表内容区 -->
+      <div id="drawer-items" class="flex-1 overflow-y-auto px-6 py-5 space-y-3.5 bg-[#FCFDFE]">
+        <!-- JS 动态渲染 -->
+      </div>
+
+      <!-- 抽屉底部采集状态 -->
+      <div id="drawer-footer" class="px-6 py-3 border-t border-lineblue bg-white text-xs text-slate-500 flex flex-wrap items-center justify-between gap-2 shrink-0">
+        <!-- JS 动态渲染 -->
+      </div>
+    </aside>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 3.5 第三级：宽屏深度详情阅读页（研报视图 + 关联图谱节点） -->
+  <!-- ===================================================================== -->
+  <div id="detail-modal-overlay" class="fixed inset-0 z-[55] hidden flex items-center justify-center p-2 sm:p-5 lg:p-8" aria-modal="true" role="dialog">
+    <!-- 遮罩 -->
+    <div id="detail-modal-backdrop" onclick="closeDetailModal()" class="drawer-backdrop absolute inset-0 bg-[#07162B]/55 backdrop-blur-sm opacity-0"></div>
+
+    <!-- 宽屏研报模态容器 -->
+    <div id="detail-modal-panel" class="relative z-10 w-full max-w-6xl max-h-[92vh] bg-white rounded-2xl shadow-2xl border border-lineblue flex flex-col overflow-hidden transition-all duration-200 scale-95 opacity-0">
+      <!-- 顶部面包屑导航栏 -->
+      <div class="px-5 sm:px-7 py-3.5 bg-[#F8FBFF] border-b border-lineblue flex flex-wrap items-center justify-between gap-3 shrink-0">
+        <nav class="flex items-center gap-2 text-xs text-slate-500">
+          <button onclick="closeAllOverlays()" class="hover:text-cobalt transition-colors cursor-pointer">全景图谱</button>
+          <span class="text-slate-300">/</span>
+          <button id="detail-breadcrumb-dim" onclick="backToDrawerFromDetail()" class="hover:text-cobalt font-medium text-navy transition-colors cursor-pointer"></button>
+          <span class="text-slate-300">/</span>
+          <span class="text-cobalt font-semibold">深度研判</span>
+        </nav>
+
+        <div class="flex items-center gap-2">
+          <button onclick="backToDrawerFromDetail()" class="px-3 py-1.5 rounded-lg bg-white hover:bg-icetint border border-lineblue text-xs font-medium text-slate-600 hover:text-cobalt transition-colors cursor-pointer">
+            ← 返回专题列表
+          </button>
+          <button onclick="closeDetailModal()" class="px-3 py-1.5 rounded-lg bg-navy hover:bg-cobalt text-xs font-mono text-white transition-colors cursor-pointer">
+            ESC / 关闭
+          </button>
+        </div>
+      </div>
+
+      <!-- 滚动阅读主体（左 70% 主文研报 + 右 30% 结构化属性卡 + 底部关联图谱节点） -->
+      <div id="detail-modal-scroll" class="flex-1 overflow-y-auto px-5 sm:px-7 py-6 bg-[#FCFDFE] space-y-8">
+        <!-- 标题与标签头 -->
+        <div id="detail-header" class="pb-5 border-b border-lineblue"></div>
+
+        <!-- 左 70% + 右 30% 研报双栏 -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+          <div id="detail-left-content" class="lg:col-span-8 space-y-6"></div>
+          <aside id="detail-right-meta" class="lg:col-span-4 space-y-4 lg:sticky lg:top-0"></aside>
+        </div>
+
+        <!-- 底部：关联图谱节点（跨维度网状穿透） -->
+        <div id="detail-related-section" class="pt-6 border-t border-lineblue"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 轻量级提示 Toast（用于“查看原文/附件”交互，严禁使用 alert） -->
+  <div id="toast-box" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-[60] hidden">
+    <div class="px-4 py-2.5 rounded-xl bg-navy text-white text-xs sm:text-sm shadow-lg border border-white/15 flex items-center gap-2.5">
+      <span class="w-2 h-2 rounded-full bg-sky-400"></span>
+      <span id="toast-msg"></span>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 4. 核心数据与交互脚本 -->
+  <!-- ===================================================================== -->
+  <script type="module" src="./assets/js/app.js"></script>
+</body>
+</html>

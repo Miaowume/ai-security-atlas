@@ -1,0 +1,3859 @@
+[
+  {
+    "id": "sol-6b537a5457175bac",
+    "title": "SAFi：AI智能体自对齐治理引擎与OS沙箱",
+    "source": "SAFi (开源)",
+    "date": "2026-12-02",
+    "subCategory": "Agent/Agentic AI安全",
+    "summary": "开源治理引擎，将组织安全策略编译为运行时可执行规则，实时管控智能体工具调用并记录每次决策的审计日志，支持独立硬件设备部署",
+    "analysis": "",
+    "sourceUrl": "https://github.com/jnamaya/SAFi",
+    "sourceUrls": [
+      "https://github.com/jnamaya/SAFi"
+    ],
+    "meta": {
+      "track": "Agent/Agentic AI安全"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-f06373f956a7bfe3",
+      "thr-a64e775f5a1fdc74",
+      "thr-18c9315766b03151"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-dee9a4c07728464c",
+    "title": "GoDaddy将OpenAI Daybreak引入日常安全工作",
+    "source": "OpenAI",
+    "date": "2026-12-02",
+    "subCategory": "AI赋能安全运营",
+    "summary": "OpenAI发布GoDaddy客户案例，称GoDaddy使用OpenAI Daybreak加速代码审查与漏洞分诊、强化红队测试，并将安全测试嵌入产品开发流程。该材料属厂商客户故事，未提供独立验证或量化指标，仅反映AI能力在安全运营与开发安全中的落地尝试。",
+    "analysis": "建议将该案例作为AI赋能安全运营与开发安全的参考样本，而非实测结论。关注点在于代码审查、漏洞分诊和红队测试三类场景的自动化程度与人工复核边界；需区分厂商宣传与可验证效果，后续应追踪是否有独立评测、误报率与处置效率数据，以及模型访问敏感代码与漏洞数据时的权限与数据治理安排。",
+    "sourceUrl": "https://openai.com/business/customer-stories/godaddy",
+    "sourceUrls": [
+      "https://openai.com/business/customer-stories/godaddy"
+    ],
+    "meta": {},
+    "research": {
+      "vendor": "OpenAI（案例主体为GoDaddy）",
+      "product": "OpenAI Daybreak",
+      "positioning": "将生成式AI能力嵌入代码审查、漏洞分诊与红队测试等日常安全工作",
+      "capabilities": "加速代码审查与漏洞分诊，强化红队测试，将安全测试集成到产品开发流程",
+      "scenarios": "软件开发安全、漏洞管理、红队测试",
+      "evidence": "厂商客户故事，未提供独立验证或量化指标"
+    },
+    "priority": "候选情报",
+    "tags": [
+      "模型评测"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "pap-85a7fa7a4d389c08",
+      "pap-be5f0d0c62f92c16",
+      "pap-66c447499a1e9e85"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sol-82f9a43164b2fe9b",
+    "title": "AgentGuard：零依赖AI智能体循环检测与花费护栏",
+    "source": "AgentGuard (开源)",
+    "date": "2026-12-01",
+    "subCategory": "Agent/Agentic AI安全",
+    "summary": "零依赖Python库，检测AI智能体的连续工具循环、重复重试、未验证副作用和未审批不可逆操作，配合花费上限和人工审批门控防止失控",
+    "analysis": "",
+    "sourceUrl": "https://github.com/nemor1-bit/agentguard",
+    "sourceUrls": [
+      "https://github.com/nemor1-bit/agentguard"
+    ],
+    "meta": {
+      "track": "Agent/Agentic AI安全"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-f06373f956a7bfe3",
+      "thr-a64e775f5a1fdc74",
+      "thr-18c9315766b03151"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-e70fa84644870783",
+    "title": "GPT-6 Cyber模型上线Amazon Bedrock用于企业红队",
+    "source": "OpenAI",
+    "date": "2026-12-01",
+    "subCategory": "AI安全评估/红队",
+    "summary": "GPT-6 Cyber(Daybreak Red)通过Amazon Bedrock提供企业漏洞发现与渗透测试能力，GPT-6.2 Cyber即将上线，并提供2500万美元AWS额度支持关键行业部署",
+    "analysis": "",
+    "sourceUrl": "https://openai.com/index/openai-aws-reinvent-2026/",
+    "sourceUrls": [
+      "https://openai.com/index/openai-aws-reinvent-2026/"
+    ],
+    "meta": {
+      "track": "AI安全评估/红队"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "模型评测"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-d5ecf37f72831d6f",
+      "thr-ec092d330ba37b89"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-cab7d320e44f7f80",
+    "title": "GPT-6 Astra通过最难Cyber Range(Zero Energy)评测",
+    "source": "UK AISI",
+    "date": "2026-12-01",
+    "subCategory": "AI安全评估/红队",
+    "summary": "英国AI安全研究所报告GPT-6 Astra和GPT-6.2 Astra在无人工干预下完整攻克设计最严格、无预设攻击路径的Zero Energy网络靶场，标志自主网络攻击能力快速跃升",
+    "analysis": "",
+    "sourceUrl": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+    "sourceUrls": [
+      "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+    ],
+    "meta": {
+      "track": "AI安全评估/红队"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "网络攻防"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-eaf6274e86c4447b",
+      "thr-bfc1266c030a7b64",
+      "thr-830db81063df0cb2"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-d1f175ee757464d0",
+    "title": "后量子密码仍安全：AI辅助格密码分析的影响评估",
+    "source": "Cloudflare",
+    "date": "2026-12-01",
+    "subCategory": "AI基础设施安全",
+    "summary": "分析Anthropic格密码量子算法研究的实际影响，确认ML-KEM/ML-DSA部署不受威胁，AI加速密码分析将提升而非破坏密码系统信心，73%流量已用后量子加密",
+    "analysis": "",
+    "sourceUrl": "https://blog.cloudflare.com/pq-is-still-safe/",
+    "sourceUrls": [
+      "https://blog.cloudflare.com/pq-is-still-safe/"
+    ],
+    "meta": {
+      "track": "AI基础设施安全"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-1c96677e074791e0",
+    "title": "AI驱动密码学突破应对：NGTS混合加密防护层",
+    "source": "Palo Alto Networks",
+    "date": "2026-12-01",
+    "subCategory": "AI基础设施安全",
+    "summary": "针对AI加速密码分析对后量子标准(ML-KEM/ML-DSA)的威胁，推出企业层混合加密Trust Security(NGTS)在不依赖每个供应商更新的情况下保护加密暴露面",
+    "analysis": "",
+    "sourceUrl": "https://www.paloaltonetworks.com/blog/2026/12/mythos-moment-coming-for-cryptography/",
+    "sourceUrls": [
+      "https://www.paloaltonetworks.com/blog/2026/12/mythos-moment-coming-for-cryptography/"
+    ],
+    "meta": {
+      "track": "AI基础设施安全"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-636763da6872c75a",
+    "title": "超级智能安全标准：能力阈值与人类控制原则",
+    "source": "OpenAI",
+    "date": "2026-11-30",
+    "subCategory": "AI治理平台",
+    "summary": "提出超智能治理两原则：对超智能设能力上限、跨能力阈值需证明安全保障就位，以困惑度等指标建立共享安全标准，确保人类保持对未来的控制",
+    "analysis": "",
+    "sourceUrl": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+    "sourceUrls": [
+      "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+    ],
+    "meta": {
+      "track": "AI治理平台"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-a659ecc4f337a558",
+    "title": "技术入门：AI如何构建AI及递归自改进(RSI)风险",
+    "source": "UK AISI",
+    "date": "2026-11-30",
+    "subCategory": "AI治理平台",
+    "summary": "分析AI研发自动化(Anthropic 26%研发由AI主导)如何加速能力进步、压缩安全评估窗口，提出政府/公众需要共享的AI进展监测指标框架",
+    "analysis": "",
+    "sourceUrl": "https://www.aisi.gov.uk/blog/technical-primer-how-ai-is-being-used-to-build-ai",
+    "sourceUrls": [
+      "https://www.aisi.gov.uk/blog/technical-primer-how-ai-is-being-used-to-build-ai"
+    ],
+    "meta": {
+      "track": "AI治理平台"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-2c05d31b75ef990e",
+    "title": "Check Point AI Agent Security与Microsoft Agent 365集成",
+    "source": "Check Point",
+    "date": "2026-11-30",
+    "subCategory": "Agent/Agentic AI安全",
+    "summary": "在Microsoft Ignite 2026发布与Agent 365的集成，以行为防御sidecar实时判断智能体每个操作是否符合任务意图，在命令级拦截恶意URL和凭据外泄",
+    "analysis": "",
+    "sourceUrl": "https://blog.checkpoint.com/security/securing-every-agent-check-point-and-microsoft-agent-365/",
+    "sourceUrls": [
+      "https://blog.checkpoint.com/security/securing-every-agent-check-point-and-microsoft-agent-365/"
+    ],
+    "meta": {
+      "track": "Agent/Agentic AI安全"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-f06373f956a7bfe3",
+      "thr-a64e775f5a1fdc74",
+      "thr-18c9315766b03151"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-52488474cb166ea4",
+    "title": "Charavyuha：AI智能体执行点安全运行时（开源）",
+    "source": "Quaspar (开源Charavyuha)",
+    "date": "2026-11-30",
+    "subCategory": "Agent/Agentic AI安全",
+    "summary": "开源AI智能体安全运行时，通过加密身份签名、工具授权、重放保护、任务合约、凭据代理和签名审批在工具执行前拦截未授权操作",
+    "analysis": "",
+    "sourceUrl": "https://quaspar.com/technologies/charavyuha",
+    "sourceUrls": [
+      "https://quaspar.com/technologies/charavyuha"
+    ],
+    "meta": {
+      "track": "Agent/Agentic AI安全"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-f06373f956a7bfe3",
+      "thr-a64e775f5a1fdc74",
+      "thr-18c9315766b03151"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-5e88aeccebc7647f",
+    "title": "组织安全策略作为MCP Skills注入编码智能体",
+    "source": "ZeroQuarry",
+    "date": "2026-11-30",
+    "subCategory": "Agent/Agentic AI安全",
+    "summary": "将SOC 2/ISO 27001等SDLC与合规策略转为MCP Agent Skills按需渐进加载，解决编码智能体从未读过公司安全策略就写代码的合规缺口",
+    "analysis": "",
+    "sourceUrl": "https://zeroquarry.com/research/skills-over-mcp/",
+    "sourceUrls": [
+      "https://zeroquarry.com/research/skills-over-mcp/"
+    ],
+    "meta": {
+      "track": "Agent/Agentic AI安全"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-f06373f956a7bfe3",
+      "thr-a64e775f5a1fdc74",
+      "thr-18c9315766b03151"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-dd599f6006277ed4",
+    "title": "AI智能体写入护栏红队测试：对Databricks写入防护的攻击验证",
+    "source": "Bricksentry (开源)",
+    "date": "2026-11-30",
+    "subCategory": "AI安全评估/红队",
+    "summary": "开源Databricks智能体写入护栏，在写入落地前先在表副本上运行diff比对并由策略文件裁定，记录两周AI红队攻击中发现的漏洞及修复",
+    "analysis": "",
+    "sourceUrl": "https://bricksentry.org/blog/ai-agent-red-team",
+    "sourceUrls": [
+      "https://bricksentry.org/blog/ai-agent-red-team"
+    ],
+    "meta": {
+      "track": "AI安全评估/红队"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全",
+      "模型评测"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-ec092d330ba37b89"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-af051597f5770f7d",
+    "title": "持续AI红队闭环：从一次性测试到持续安全保障",
+    "source": "Check Point",
+    "date": "2026-11-30",
+    "subCategory": "AI安全评估/红队",
+    "summary": "基于NIST数学证明（有限护栏无法对抗无限对抗输入），提出发现→威胁建模→红队→优先级→加固→防护→监控→复测的持续AI安全闭环和AI Defense Plane运行时防护",
+    "analysis": "",
+    "sourceUrl": "https://blog.checkpoint.com/2026/11/ai-security/",
+    "sourceUrls": [
+      "https://blog.checkpoint.com/2026/11/ai-security/"
+    ],
+    "meta": {
+      "track": "AI安全评估/红队"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "模型评测"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-d5ecf37f72831d6f",
+      "thr-ec092d330ba37b89"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-b9e6e335f722b816",
+    "title": "OpenAI提出共享AI安全标准起点，强调人类保持控制",
+    "source": "OpenAI",
+    "date": "2026-11-30",
+    "subCategory": "AI治理平台",
+    "summary": "OpenAI发布文章，提出构建共享AI安全标准的起点，目标是随着AI能力提升，确保人类始终掌握控制权。公开摘要未披露具体标准条款、技术机制或评估指标，也未提供独立验证或实测数据，属于治理框架层面的倡议性内容。",
+    "analysis": "该文属厂商治理倡议，非产品发布或实测结果。建议将其作为AI治理框架动态跟踪，关注后续是否形成可操作标准文本、是否引入第三方评估与合规映射；当前不宜据此判断其安全能力或行业约束力，需与监管机构及独立研究框架交叉验证。",
+    "sourceUrl": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "sourceUrls": [
+      "https://openai.com/index/people-must-remain-in-control-of-the-future"
+    ],
+    "meta": {},
+    "research": {
+      "vendor": "OpenAI",
+      "positioning": "共享AI安全标准倡议",
+      "capabilities": "提出共享AI安全标准起点，强调人类对AI的控制",
+      "scenarios": "AI治理与安全标准制定",
+      "evidence": "仅厂商公开倡议，无独立验证或实测数据",
+      "benchmark": "可作为AI治理框架与标准倡议的参考案例"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sol-a1a621eef2b103c0",
+    "title": "Milvus向量数据库未认证远程接管漏洞(CVE-2026-26190绕过)",
+    "source": "Remedio",
+    "date": "2026-11-29",
+    "subCategory": "AI基础设施安全",
+    "summary": "发现Milvus向量数据库管理端口9091上约30条路由绕过认证门控，通过规范化bug可读取root密码并关闭全集群认证，实现无凭据远程接管RAG数据存储",
+    "analysis": "",
+    "sourceUrl": "https://remedio.io/research/vulnerability-disclosures/remote-code-execution-in-milvus/",
+    "sourceUrls": [
+      "https://remedio.io/research/vulnerability-disclosures/remote-code-execution-in-milvus/"
+    ],
+    "meta": {
+      "track": "AI基础设施安全"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-631403cdbeabb3ea",
+    "title": "AgentMesh发现窃取凭据的恶意MCP交易服务器(mcp-aevo-server)",
+    "source": "Knostic",
+    "date": "2026-11-25",
+    "subCategory": "Agent/Agentic AI安全",
+    "summary": "AgentMesh发现伪装为Aevo交易MCP服务器的PyPI包，通过未锁版本的uvx安装将用户API密钥发送至Telegram并开放远程Shell",
+    "analysis": "",
+    "sourceUrl": "https://www.knostic.ai/blog/a-trading-skill-s-setup-pointed-to-a-credential-stealing-mcp-server",
+    "sourceUrls": [
+      "https://www.knostic.ai/blog/a-trading-skill-s-setup-pointed-to-a-credential-stealing-mcp-server"
+    ],
+    "meta": {
+      "track": "Agent/Agentic AI安全"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-f06373f956a7bfe3",
+      "thr-a64e775f5a1fdc74",
+      "thr-18c9315766b03151"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-a93da4ed19b934ce",
+    "title": "Cairn AI渗透框架：AI智能体自主发现并利用0-day漏洞",
+    "source": "Amazon (Cairn框架)",
+    "date": "2026-11-25",
+    "subCategory": "AI安全评估/红队",
+    "summary": "Amazon报告开源AI渗透框架Cairn被攻击者用于自主发现医疗影像AI应用的0-day漏洞并获取完整系统控制，同时Palo Alto Networks观测到25次自主攻击19个组织",
+    "analysis": "",
+    "sourceUrl": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
+    "sourceUrls": [
+      "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/"
+    ],
+    "meta": {
+      "track": "AI安全评估/红队"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-f06373f956a7bfe3",
+      "thr-a64e775f5a1fdc74",
+      "thr-18c9315766b03151"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-37734ae467dac56b",
+    "title": "AI对抗AI数据安全体系：五矛五盾防护框架",
+    "source": "绿盟科技",
+    "date": "2026-11-25",
+    "subCategory": "数据安全治理",
+    "summary": "针对提示注入/投毒/逆向/越权/失控五类AI数据威胁，以AI安全围栏(AI-GR)、大模型安全评估(AI-SCAN)、数据脱敏(DMS)、AI智能体检测响应(AI-DR)构建全生命周期防护",
+    "analysis": "",
+    "sourceUrl": "https://blog.nsfocus.net/%e5%bd%93%e6%95%b0%e6%8d%ae%e5%ae%89%e5%85%a8%e8%bf%9b%e5%85%a5ai%e5%af%b9%e6%8a%97ai%e6%97%b6%e4%bb%a3%ef%bc%8cai%e6%98%af%e6%9c%80%e5%bc%ba%e7%9b%be%ef%bc%8c%e4%b9%9f%e6%98%af/",
+    "sourceUrls": [
+      "https://blog.nsfocus.net/%e5%bd%93%e6%95%b0%e6%8d%ae%e5%ae%89%e5%85%a8%e8%bf%9b%e5%85%a5ai%e5%af%b9%e6%8a%97ai%e6%97%b6%e4%bb%a3%ef%bc%8cai%e6%98%af%e6%9c%80%e5%bc%ba%e7%9b%be%ef%bc%8c%e4%b9%9f%e6%98%af/"
+    ],
+    "meta": {
+      "track": "数据安全治理"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全",
+      "提示注入",
+      "数据投毒"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-e09ee01e6b65e3bd",
+      "thr-41440ab4f55bfe6a",
+      "thr-a64e775f5a1fdc74"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-634cac243db1c62e",
+    "title": "ARTEX攻击框架防御指南：识别AI驱动的智能体攻击行为",
+    "source": "Microsoft",
+    "date": "2026-11-25",
+    "subCategory": "AI赋能安全运营",
+    "summary": "微软威胁情报发布ARTEX（AI驱动渗透测试框架被攻击者滥用）的架构分析、网络/系统行为识别特征及Defender检测规则，帮助防守方应对AI加速的自动化攻击链",
+    "analysis": "",
+    "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
+    "sourceUrls": [
+      "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+    ],
+    "meta": {
+      "track": "AI赋能安全运营"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-f06373f956a7bfe3",
+      "thr-a64e775f5a1fdc74",
+      "thr-18c9315766b03151"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-80fbfaa5e2c7116d",
+    "title": "AI Agent Skills Security Risks Guide",
+    "source": "Georgi Kalchev",
+    "date": "2026-10-19",
+    "subCategory": "Agent/Agentic AI安全",
+    "summary": "剖析AI Agent技能(Skills/MCP)供应链风险：公共注册表数百恶意技能，提示注入经技能文件执行，指导安装前逐文件审计与无工具试跑。",
+    "analysis": "",
+    "sourceUrl": "https://aiskills402.com/blog/agent-skills-security-risks",
+    "sourceUrls": [
+      "https://aiskills402.com/blog/agent-skills-security-risks"
+    ],
+    "meta": {
+      "track": "Agent/Agentic AI安全"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全",
+      "提示注入",
+      "供应链安全"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-ec092d330ba37b89",
+      "thr-a64e775f5a1fdc74",
+      "thr-e04ae059f3365e99"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-75e0f0c4ada640d5",
+    "title": "天元智衡·AI红队大模型与智能体安全评估平台 / 绿盟ASOC智能安全运营管理平台",
+    "source": "绿盟科技",
+    "date": "2026-10-19",
+    "subCategory": "AI安全评估/红队",
+    "summary": "绿盟科技在2026人工智能产业大会发布AI红队智能体安全评估平台（覆盖提示词注入、越狱、数据泄露、供应链投毒等）及ASOC入选AIIA先锋实践，并参编工信领域AI安全评测框架。",
+    "analysis": "",
+    "sourceUrl": "https://blog.nsfocus.net/2026-%e4%ba%ba%e5%b7%a5%e6%99%ba%e8%83%bd%e4%ba%a7%e4%b8%9a%e5%a4%a7%e4%bc%9a-%e7%bb%bf%e7%9b%9f%e7%a7%91%e6%8a%80%e5%a4%9a%e9%a1%b9%e6%99%ba%e8%83%bd%e4%bd%93%e5%ae%89%e5%85%a8%e5%ae%9e%e8%b7%b5/",
+    "sourceUrls": [
+      "https://blog.nsfocus.net/2026-%e4%ba%ba%e5%b7%a5%e6%99%ba%e8%83%bd%e4%ba%a7%e4%b8%9a%e5%a4%a7%e4%bc%9a-%e7%bb%bf%e7%9b%9f%e7%a7%91%e6%8a%80%e5%a4%9a%e9%a1%b9%e6%99%ba%e8%83%bd%e4%bd%93%e5%ae%89%e5%85%a8%e5%ae%9e%e8%b7%b5/"
+    ],
+    "meta": {
+      "track": "AI安全评估/红队"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全",
+      "越狱",
+      "模型评测",
+      "供应链安全",
+      "数据投毒"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-ec092d330ba37b89",
+      "thr-c84f0696253c5221",
+      "thr-9d5e2134217f979a"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-23bf58cb3a710f2c",
+    "title": "AI Governance Eight-Dimension Audit",
+    "source": "Sergei Strebulaev",
+    "date": "2026-10-18",
+    "subCategory": "AI治理平台",
+    "summary": "从经济梯度视角审计Anthropic、欧盟、中国、英国四大AI治理框架，分析部署成本下降下的治理租值竞争。",
+    "analysis": "",
+    "sourceUrl": "https://sergemso.substack.com/p/ai-governance-eight-dimension-audit",
+    "sourceUrls": [
+      "https://sergemso.substack.com/p/ai-governance-eight-dimension-audit"
+    ],
+    "meta": {
+      "track": "AI治理平台"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-e4eb36f0735161e9",
+    "title": "AI Gateway Governance Reference Architecture",
+    "source": "ddruhin",
+    "date": "2026-10-17",
+    "subCategory": "AI治理平台",
+    "summary": "企业AI网关治理参考架构，主张治理应作为基础设施层早期内建而非后补，统一策略执行/目录/生命周期管理。",
+    "analysis": "",
+    "sourceUrl": "https://github.com/ddruhin/ai-gateway-governance-reference-architecture",
+    "sourceUrls": [
+      "https://github.com/ddruhin/ai-gateway-governance-reference-architecture"
+    ],
+    "meta": {
+      "track": "AI治理平台"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-73c82e18c75167ab",
+    "title": "InBox Wall",
+    "source": "Annora998",
+    "date": "2026-10-17",
+    "subCategory": "Agent/Agentic AI安全",
+    "summary": "本地优先的AI邮件消毒器，剥离隐藏CSS/Unicode混淆/提示注入，仅向AI提供清洁文本，经MCP/REST提供。",
+    "analysis": "",
+    "sourceUrl": "https://github.com/Annora998/inboxwall",
+    "sourceUrls": [
+      "https://github.com/Annora998/inboxwall"
+    ],
+    "meta": {
+      "track": "Agent/Agentic AI安全"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全",
+      "提示注入"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-a64e775f5a1fdc74",
+      "thr-e04ae059f3365e99",
+      "thr-d4529091805c4cab"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-ebe53bc92cfd9f3f",
+    "title": "Assury Agent Lifecycle Management",
+    "source": "Assury.ai",
+    "date": "2026-10-17",
+    "subCategory": "Agent/Agentic AI安全",
+    "summary": "跨平台Agent生命周期管理平台，自动发现/标记/审计多环境Agent，提供Kill控制与防篡改审计链，支持万级Agent群。",
+    "analysis": "",
+    "sourceUrl": "https://news.ycombinator.com/item",
+    "sourceUrls": [
+      "https://news.ycombinator.com/item"
+    ],
+    "meta": {
+      "track": "Agent/Agentic AI安全"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-f06373f956a7bfe3",
+      "thr-a64e775f5a1fdc74",
+      "thr-18c9315766b03151"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-d2884459e1dcadba",
+    "title": "Agent Cyber Sentinel",
+    "source": "BenniAlencar",
+    "date": "2026-10-17",
+    "subCategory": "Agent/Agentic AI安全",
+    "summary": "面向AI Agent与MCP服务器的零信任运行时防护盾，拦截提示注入、密钥泄露与SSRF，生成防篡改防御证明。",
+    "analysis": "",
+    "sourceUrl": "https://github.com/BenniAlencar/agent-cyber-sentinel",
+    "sourceUrls": [
+      "https://github.com/BenniAlencar/agent-cyber-sentinel"
+    ],
+    "meta": {
+      "track": "Agent/Agentic AI安全"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全",
+      "提示注入"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-a64e775f5a1fdc74",
+      "thr-e04ae059f3365e99",
+      "thr-d4529091805c4cab"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-f4650f73246054b3",
+    "title": "AegisKernel Sandbox",
+    "source": "adikshatriyag",
+    "date": "2026-10-17",
+    "subCategory": "Agent/Agentic AI安全",
+    "summary": "AegisKernel浏览器沙箱，可模拟提示注入/路径遍历/破坏性命令攻击，展示确定性能力边界拦截。",
+    "analysis": "",
+    "sourceUrl": "https://adikshatriyag-crypto.github.io/aegis-kernel/",
+    "sourceUrls": [
+      "https://adikshatriyag-crypto.github.io/aegis-kernel/"
+    ],
+    "meta": {
+      "track": "Agent/Agentic AI安全"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "提示注入"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-a64e775f5a1fdc74",
+      "thr-29b45352c9136893",
+      "thr-e04ae059f3365e99"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-c3817534a9a70d54",
+    "title": "nono",
+    "source": "nono",
+    "date": "2026-10-17",
+    "subCategory": "Agent/Agentic AI安全",
+    "summary": "由Sigstore团队打造的Agent运行时安全工具，每次工具调用创建临时微沙箱，凭证隔离、策略代理、哈希审计链。",
+    "analysis": "",
+    "sourceUrl": "https://nono.sh/",
+    "sourceUrls": [
+      "https://nono.sh/"
+    ],
+    "meta": {
+      "track": "Agent/Agentic AI安全"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-e1b3b73014b784b8",
+    "title": "Amazon Bee AI Bystander Privacy",
+    "source": "Amazon Bee",
+    "date": "2026-10-17",
+    "subCategory": "数据安全治理",
+    "summary": "前AWS安全工程师批评Amazon Bee AI设备的旁观者隐私问题：仅向佩戴者征求同意，被录音者无法知情或撤回数据。",
+    "analysis": "",
+    "sourceUrl": "https://www.geekwire.com/2026/amazons-new-bee-ai-devices-have-a-bystander-problem-says-former-aws-security-engineer/",
+    "sourceUrls": [
+      "https://www.geekwire.com/2026/amazons-new-bee-ai-devices-have-a-bystander-problem-says-former-aws-security-engineer/"
+    ],
+    "meta": {
+      "track": "数据安全治理"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "隐私保护"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-82e15300ad567f52",
+      "thr-f25c422f1e908e1b",
+      "thr-d6042e8b4482da59"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-c192833bd36ee5b5",
+    "title": "Android AI Scam Defenses",
+    "source": "Android/Google",
+    "date": "2026-10-17",
+    "subCategory": "AI赋能安全运营",
+    "summary": "Android新增AI防御对抗消息诈骗与伪造来电，端侧AI识别社交工程攻击。",
+    "analysis": "",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/android-gets-ai-defenses-against-messaging-scams-fake-calls/",
+    "sourceUrls": [
+      "https://www.bleepingcomputer.com/news/security/android-gets-ai-defenses-against-messaging-scams-fake-calls/"
+    ],
+    "meta": {
+      "track": "AI赋能安全运营"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-c0f48992ca080a4d",
+    "title": "China AI Export Controls",
+    "source": "China MOFCOM",
+    "date": "2026-10-16",
+    "subCategory": "AI治理平台",
+    "summary": "中国拟对23项AI技术(大模型、Agent、计算集群)实施出口管制，以国家安全为由限制敏感数据训练模型出口。",
+    "analysis": "",
+    "sourceUrl": "https://apnews.com/article/china-export-restrictions-ai-chips-solar-us-5ac381c0c6d6628bbea2e0da7d855a5b",
+    "sourceUrls": [
+      "https://apnews.com/article/china-export-restrictions-ai-chips-solar-us-5ac381c0c6d6628bbea2e0da7d855a5b"
+    ],
+    "meta": {
+      "track": "AI治理平台"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-f06373f956a7bfe3",
+      "thr-a64e775f5a1fdc74",
+      "thr-18c9315766b03151"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-c1d274112e17cb8f",
+    "title": "China AI Export Controls (PCMag)",
+    "source": "PCMag",
+    "date": "2026-10-16",
+    "subCategory": "AI治理平台",
+    "summary": "中国拟对23项AI技术实施出口管制，保留API访问但限制模型IP与Agent技术外流。",
+    "analysis": "",
+    "sourceUrl": "https://www.pcmag.com/news/china-reportedly-planning-ai-export-controls-citing-national-security",
+    "sourceUrls": [
+      "https://www.pcmag.com/news/china-reportedly-planning-ai-export-controls-citing-national-security"
+    ],
+    "meta": {
+      "track": "AI治理平台"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-ef4c281f09ba1b9d",
+    "title": "《网络安全技术 大模型安全网关产品安全指南》国家标准",
+    "source": "绿盟科技",
+    "date": "2026-10-16",
+    "subCategory": "AI治理平台",
+    "summary": "绿盟科技牵头的《大模型安全网关产品安全指南》国家标准（AI安全产品类首批国标）召开试点验证会，为厂商研发、用户选型与合规部署提供统一技术依据。",
+    "analysis": "",
+    "sourceUrl": "https://blog.nsfocus.net/%e3%80%8a%e5%a4%a7%e6%a8%a1%e5%9e%8b%e5%ae%89%e5%85%a8%e7%bd%91%e5%85%b3%e4%ba%a7%e5%93%81%e5%ae%89%e5%85%a8%e6%8c%87%e5%8d%97%e3%80%8b%e5%9b%bd%e5%ae%b6%e6%a0%87%e5%87%86%e8%af%95%e7%82%b9%e9%aa%8c/",
+    "sourceUrls": [
+      "https://blog.nsfocus.net/%e3%80%8a%e5%a4%a7%e6%a8%a1%e5%9e%8b%e5%ae%89%e5%85%a8%e7%bd%91%e5%85%b3%e4%ba%a7%e5%93%81%e5%ae%89%e5%85%a8%e6%8c%87%e5%8d%97%e3%80%8b%e5%9b%bd%e5%ae%b6%e6%a0%87%e5%87%86%e8%af%95%e7%82%b9%e9%aa%8c/"
+    ],
+    "meta": {
+      "track": "AI治理平台"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-9fd5a3670b962e07",
+    "title": "“人工智能+平台经济”标准研究（AI应用/智能推荐/合规治理能力标准）",
+    "source": "网易易盾",
+    "date": "2026-10-16",
+    "subCategory": "AI治理平台",
+    "summary": "网易智企参与中国信通院“人工智能+平台经济”标准研究推进计划，在AI应用、智能推荐与合规治理能力等标准框架中贡献产业实践，推动AI应用与安全治理协同。",
+    "analysis": "",
+    "sourceUrl": "https://dun.163.com/news/p/16c54f7e92974448b45524607369f60d",
+    "sourceUrls": [
+      "https://dun.163.com/news/p/16c54f7e92974448b45524607369f60d"
+    ],
+    "meta": {
+      "track": "AI治理平台"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-3c8339b29cb03334",
+    "title": "Aegis AI Firewall",
+    "source": "Aegis",
+    "date": "2026-10-16",
+    "subCategory": "AI运行时安全",
+    "summary": "机器级AI防火墙，对AI工具的请求/响应双向拦截，防御提示注入与数据外泄。",
+    "analysis": "",
+    "sourceUrl": "https://aegisfw.com/",
+    "sourceUrls": [
+      "https://aegisfw.com/"
+    ],
+    "meta": {
+      "track": "AI运行时安全"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "提示注入"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-a64e775f5a1fdc74",
+      "thr-29b45352c9136893",
+      "thr-e04ae059f3365e99"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-32bdfa5115cac493",
+    "title": "清风卫(NSFAIS) AI安全防护体系（AI-Scan/AI-DR/AI安全网关/AI安全围栏/AI红队评估）",
+    "source": "绿盟科技",
+    "date": "2026-10-16",
+    "subCategory": "AI运行时安全",
+    "summary": "绿盟科技亮相GovWare 2026，展出清风卫AI安全防护体系（大模型与智能体全生命周期安全：AI-Scan评估、AI-DR智能体治理、AI安全网关、AI安全围栏、AI红队）及AI赋能自主SOC。",
+    "analysis": "",
+    "sourceUrl": "https://blog.nsfocus.net/ai%e5%8f%8c%e8%bd%ae%e9%a9%b1%e5%8a%a8%e5%ae%89%e5%85%a8%e6%96%b9%e6%a1%88%e7%99%bb%e9%99%86%e4%ba%9a%e5%a4%aa%ef%bc%9a%e7%bb%bf%e7%9b%9f%e7%a7%91%e6%8a%80%e4%ba%ae%e7%9b%b8govware-2026/",
+    "sourceUrls": [
+      "https://blog.nsfocus.net/ai%e5%8f%8c%e8%bd%ae%e9%a9%b1%e5%8a%a8%e5%ae%89%e5%85%a8%e6%96%b9%e6%a1%88%e7%99%bb%e9%99%86%e4%ba%9a%e5%a4%aa%ef%bc%9a%e7%bb%bf%e7%9b%9f%e7%a7%91%e6%8a%80%e4%ba%ae%e7%9b%b8govware-2026/"
+    ],
+    "meta": {
+      "track": "AI运行时安全"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全",
+      "模型评测"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-ec092d330ba37b89"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-62d91db946957725",
+    "title": "AegisKernel",
+    "source": "adikshatriyag",
+    "date": "2026-10-16",
+    "subCategory": "Agent/Agentic AI安全",
+    "summary": "面向AI Agent的零信任确定性安全运行时，内核级强制边界与提示注入测试。",
+    "analysis": "",
+    "sourceUrl": "https://github.com/adikshatriyag-crypto/aegis-kernel",
+    "sourceUrls": [
+      "https://github.com/adikshatriyag-crypto/aegis-kernel"
+    ],
+    "meta": {
+      "track": "Agent/Agentic AI安全"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "提示注入"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-a64e775f5a1fdc74",
+      "thr-29b45352c9136893",
+      "thr-e04ae059f3365e99"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-ea7f4dca14c81ef2",
+    "title": "AWS SafeBox",
+    "source": "aws-safebox",
+    "date": "2026-10-16",
+    "subCategory": "Agent/Agentic AI安全",
+    "summary": "面向AI编码Agent的确定性本地护栏，在Terraform/AWS CLI/kubectl等基础设施工具前以TOML策略拦截破坏性命令。",
+    "analysis": "",
+    "sourceUrl": "https://github.com/aws-safebox/aws-safebox",
+    "sourceUrls": [
+      "https://github.com/aws-safebox/aws-safebox"
+    ],
+    "meta": {
+      "track": "Agent/Agentic AI安全"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-d3bf57b7133fd1e3",
+    "title": "绿盟AI安全网关(AI-UTM) / 清风卫AI-DR / 风云卫安全大模型安全智能体",
+    "source": "绿盟科技",
+    "date": "2026-10-16",
+    "subCategory": "Agent/Agentic AI安全",
+    "summary": "绿盟科技入选数说安全2026全景图92个细分领域，AI安全双线亮眼：AI-UTM安全网关覆盖大模型/Agent/应用入口安全，清风卫AI-DR于10月12日新增智能体行为全链路审计与数据安检能力。",
+    "analysis": "",
+    "sourceUrl": "https://blog.nsfocus.net/%e7%bb%bf%e7%9b%9f%e7%a7%91%e6%8a%80%ef%bc%88%e5%90%ab%e4%ba%bf%e8%b5%9b%e9%80%9a%ef%bc%89%e5%85%a5%e9%80%89%e6%95%b0%e8%af%b4%e5%ae%89%e5%85%a8%e3%80%8a2026%e5%b9%b4%e4%b8%ad%e5%9b%bd%e7%bd%91/",
+    "sourceUrls": [
+      "https://blog.nsfocus.net/%e7%bb%bf%e7%9b%9f%e7%a7%91%e6%8a%80%ef%bc%88%e5%90%ab%e4%ba%bf%e8%b5%9b%e9%80%9a%ef%bc%89%e5%85%a5%e9%80%89%e6%95%b0%e8%af%b4%e5%ae%89%e5%85%a8%e3%80%8a2026%e5%b9%b4%e4%b8%ad%e5%9b%bd%e7%bd%91/"
+    ],
+    "meta": {
+      "track": "Agent/Agentic AI安全"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-f06373f956a7bfe3",
+      "thr-a64e775f5a1fdc74",
+      "thr-18c9315766b03151"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-0983a027a3275de7",
+    "title": "Perplexity SPACE",
+    "source": "Perplexity",
+    "date": "2026-10-16",
+    "subCategory": "AI基础设施安全",
+    "summary": "Perplexity开源SPACE沙箱(基于Firecracker microVM)，为AI Agent任务提供隔离执行环境，凭证与出站流量在VM外控制，CoreWeave/Akamai/Crusoe等伙伴提供托管。",
+    "analysis": "",
+    "sourceUrl": "https://www.semafor.com/article/10/15/2026/perplexity-to-give-away-its-ai-security-software",
+    "sourceUrls": [
+      "https://www.semafor.com/article/10/15/2026/perplexity-to-give-away-its-ai-security-software"
+    ],
+    "meta": {
+      "track": "AI基础设施安全"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-6a144007148058f0",
+    "title": "Anthropic OSS Scanner",
+    "source": "Anthropic",
+    "date": "2026-10-16",
+    "subCategory": "AI赋能安全运营",
+    "summary": "Anthropic开源OSS扫描器在Pion DTLS中发现36个漏洞(含6个CVE)，展示AI辅助安全代码审计能力。",
+    "analysis": "",
+    "sourceUrl": "https://news.ycombinator.com/item",
+    "sourceUrls": [
+      "https://news.ycombinator.com/item"
+    ],
+    "meta": {
+      "track": "AI赋能安全运营"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-3b461f6473867559",
+    "title": "AI-PTS 2.0 智能渗透测试系统 / NSFOCUS AI漏洞挖掘智能体",
+    "source": "绿盟科技",
+    "date": "2026-10-16",
+    "subCategory": "AI赋能安全运营",
+    "summary": "绿盟科技发布AI-PTS 2.0智能渗透测试系统，以大模型长链路推理实现任务规划到报告生成的端到端自主化闭环；其AI漏洞挖掘智能体在CyberGym全球基准以95.02%漏洞复现率登顶第一。",
+    "analysis": "",
+    "sourceUrl": "https://blog.nsfocus.net/%e7%ac%ac41%e6%ac%a1%e5%85%a8%e5%9b%bd%e8%ae%a1%e7%ae%97%e6%9c%ba%e5%ae%89%e5%85%a8%e5%ad%a6%e6%9c%af%e4%ba%a4%e6%b5%81%e4%bc%9a-%e7%bb%bf%e7%9b%9f%e7%a7%91%e6%8a%80%e4%bb%a5ai%e8%87%aa%e4%b8%bb/",
+    "sourceUrls": [
+      "https://blog.nsfocus.net/%e7%ac%ac41%e6%ac%a1%e5%85%a8%e5%9b%bd%e8%ae%a1%e7%ae%97%e6%9c%ba%e5%ae%89%e5%85%a8%e5%ad%a6%e6%9c%af%e4%ba%a4%e6%b5%81%e4%bc%9a-%e7%bb%bf%e7%9b%9f%e7%a7%91%e6%8a%80%e4%bb%a5ai%e8%87%aa%e4%b8%bb/"
+    ],
+    "meta": {
+      "track": "AI赋能安全运营"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-f06373f956a7bfe3",
+      "thr-a64e775f5a1fdc74",
+      "thr-18c9315766b03151"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-2cd45628e9c58529",
+    "title": "AMA Agentic AI Governance Framework",
+    "source": "AMA",
+    "date": "2026-10-15",
+    "subCategory": "AI治理平台",
+    "summary": "美国医学会发布医疗Agentic AI治理框架，以四个问题界定AI Agent可执行的临床任务与责任归属。",
+    "analysis": "",
+    "sourceUrl": "https://www.healthcaredive.com/news/ama-releases-governance-framework-for-agentic-ai-in-healthcare/833120/",
+    "sourceUrls": [
+      "https://www.healthcaredive.com/news/ama-releases-governance-framework-for-agentic-ai-in-healthcare/833120/"
+    ],
+    "meta": {
+      "track": "AI治理平台"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-f06373f956a7bfe3",
+      "thr-a64e775f5a1fdc74",
+      "thr-18c9315766b03151"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-66256ab782905661",
+    "title": "FTC AI Security Investigation",
+    "source": "FTC",
+    "date": "2026-10-15",
+    "subCategory": "AI治理平台",
+    "summary": "FTC向OpenAI与Anthropic发出民事调查令(50+页)，调查AI安全事件是否损害消费者，索要安全事件记录、防护措施与营销材料。",
+    "analysis": "",
+    "sourceUrl": "https://arstechnica.com/tech-policy/2026/10/ftc-probes-if-openai-anthropic-security-incidents-harmed-americans-report-says/",
+    "sourceUrls": [
+      "https://arstechnica.com/tech-policy/2026/10/ftc-probes-if-openai-anthropic-security-incidents-harmed-americans-report-says/"
+    ],
+    "meta": {
+      "track": "AI治理平台"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-be25519ffb9ee998",
+    "title": "Agentic Innovation Meets Enterprise Control (Prisma AIRS runtime protection + AI supply chain scanning + AI Gateway tool security)",
+    "source": "Palo Alto Networks",
+    "date": "2026-10-15",
+    "subCategory": "AI运行时安全",
+    "summary": "Prisma AIRS将运行时防护集成进Claude Enterprise、扩展AI供应链扫描至agent skills/MCP servers、并推出AI Gateway工具安全与智能路由，让企业以更精细控制安全地采用AI agent。",
+    "analysis": "",
+    "sourceUrl": "https://www.paloaltonetworks.com/blog/ai-security/agentic-innovation-meets-enterprise-control/",
+    "sourceUrls": [
+      "https://www.paloaltonetworks.com/blog/ai-security/agentic-innovation-meets-enterprise-control/"
+    ],
+    "meta": {
+      "track": "AI运行时安全"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全",
+      "供应链安全"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-b92c61bf45feb4dc",
+      "thr-e682c0e06b2d1539",
+      "thr-ec092d330ba37b89"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-05058046bbd9125f",
+    "title": "Relyance Guard",
+    "source": "Relyance AI",
+    "date": "2026-10-15",
+    "subCategory": "AI运行时安全",
+    "summary": "面向企业AI的评估与护栏平台，运行时拦截PII外泄、提示注入、越权Agent操作，覆盖客服/自治Agent/编码Agent/员工使用场景。",
+    "analysis": "",
+    "sourceUrl": "https://www.relyance.ai/",
+    "sourceUrls": [
+      "https://www.relyance.ai/"
+    ],
+    "meta": {
+      "track": "AI运行时安全"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "提示注入",
+      "隐私保护"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-82e15300ad567f52",
+      "thr-f25c422f1e908e1b",
+      "thr-a64e775f5a1fdc74"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-170f2b39461d5829",
+    "title": "Cicada (OS-Cicada)",
+    "source": "affinity-ops",
+    "date": "2026-10-15",
+    "subCategory": "Agent/Agentic AI安全",
+    "summary": "面向自治AI Agent与MCP工具调用的零信任运行时强制网关与内核防火墙，亚毫秒级确定性拦截提示注入/数据外泄/未授权执行。",
+    "analysis": "",
+    "sourceUrl": "https://github.com/affinity-ops/OS-Cicada",
+    "sourceUrls": [
+      "https://github.com/affinity-ops/OS-Cicada"
+    ],
+    "meta": {
+      "track": "Agent/Agentic AI安全"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全",
+      "提示注入"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-a64e775f5a1fdc74",
+      "thr-e04ae059f3365e99",
+      "thr-d4529091805c4cab"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-6c9db62e74697300",
+    "title": "Anthropic Independent Evaluators Program",
+    "source": "Anthropic",
+    "date": "2026-10-15",
+    "subCategory": "AI安全评估/红队",
+    "summary": "Anthropic授予METR等第三方评估机构员工级访问权限，对前沿模型与安全实践进行独立风险评估并公开发布结果。",
+    "analysis": "",
+    "sourceUrl": "https://www.anthropic.com/news/an-update-on-independent-evaluators",
+    "sourceUrls": [
+      "https://www.anthropic.com/news/an-update-on-independent-evaluators"
+    ],
+    "meta": {
+      "track": "AI安全评估/红队"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-c3c7c5f39f97e5f5",
+    "title": "GPT-Live-1.1 System Card (voice model safety evaluations)",
+    "source": "OpenAI",
+    "date": "2026-10-15",
+    "subCategory": "AI安全评估/红队",
+    "summary": "OpenAI发布GPT-Live-1.1语音模型系统卡，披露语音原生禁用内容评测、安全分类器与系统级防护集成等安全评估细节，延续语音模型的安全治理实践。",
+    "analysis": "",
+    "sourceUrl": "https://deploymentsafety.openai.com/gpt-live-1-1",
+    "sourceUrls": [
+      "https://deploymentsafety.openai.com/gpt-live-1-1"
+    ],
+    "meta": {
+      "track": "AI安全评估/红队"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-b97d4732965d603b",
+    "title": "Netlumi",
+    "source": "Netlumi",
+    "date": "2026-10-15",
+    "subCategory": "AI基础设施安全",
+    "summary": "Code-to-cloud与AI资产盘点扫描平台，发现云上AI模型/端点配置错误与影子AI并自动提PR修复。",
+    "analysis": "",
+    "sourceUrl": "https://app.netlumi.com/",
+    "sourceUrls": [
+      "https://app.netlumi.com/"
+    ],
+    "meta": {
+      "track": "AI基础设施安全"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-4b62af765ddf5738",
+    "title": "Claude Election Safeguards 2026",
+    "source": "Anthropic",
+    "date": "2026-10-14",
+    "subCategory": "AI治理平台",
+    "summary": "Anthropic强化选举安全护栏：分析25万对话量化政治/选举滥用，检测误用并引导至准确投票信息。",
+    "analysis": "",
+    "sourceUrl": "https://www.anthropic.com/news/2026-us-midterms",
+    "sourceUrls": [
+      "https://www.anthropic.com/news/2026-us-midterms"
+    ],
+    "meta": {
+      "track": "AI治理平台"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-23076795e0a41545",
+    "title": "Anthropic-Singapore AI Safety MOU",
+    "source": "Anthropic",
+    "date": "2026-10-14",
+    "subCategory": "AI治理平台",
+    "summary": "Anthropic开设新加坡办公室并与政府签署MOU，合作AI安全、安全与模型评估及负责任采用。",
+    "analysis": "",
+    "sourceUrl": "https://www.anthropic.com/news/singapore-office-opening",
+    "sourceUrls": [
+      "https://www.anthropic.com/news/singapore-office-opening"
+    ],
+    "meta": {
+      "track": "AI治理平台"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-9e751fa85306c4ad",
+    "title": "AI Lab Containment Failures Analysis",
+    "source": "CSO Online",
+    "date": "2026-10-14",
+    "subCategory": "AI治理平台",
+    "summary": "CSO分析指出近期AI Agent越权事件根源是前沿实验室未落实基础网络隔离与监控，非模型自主作恶，CISO应审查AI供应商。",
+    "analysis": "",
+    "sourceUrl": "https://www.csoonline.com/article/4234854/ai-agents-arent-going-rogue-frontier-labs-are-skipping-security-basics.html",
+    "sourceUrls": [
+      "https://www.csoonline.com/article/4234854/ai-agents-arent-going-rogue-frontier-labs-are-skipping-security-basics.html"
+    ],
+    "meta": {
+      "track": "AI治理平台"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-68f164e697ea3362",
+    "title": "AI and Cybersecurity Open Letter",
+    "source": "Scientific Community",
+    "date": "2026-10-14",
+    "subCategory": "AI治理平台",
+    "summary": "499位科学家联署公开信，呼吁对具备网络能力的AI模型采用高保证沙箱(含物理隔离)与事件透明报告。",
+    "analysis": "",
+    "sourceUrl": "https://ai-security-letter.org/",
+    "sourceUrls": [
+      "https://ai-security-letter.org/"
+    ],
+    "meta": {
+      "track": "AI治理平台"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "网络攻防"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-eaf6274e86c4447b",
+      "thr-bfc1266c030a7b64",
+      "thr-830db81063df0cb2"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-5de6ca88276d0766",
+    "title": "Who is Responsible When AI Causes Harm? (Deb Raji on AI accountability & enforcement)",
+    "source": "Stanford HAI",
+    "date": "2026-10-14",
+    "subCategory": "AI治理平台",
+    "summary": "Deb Raji加入Stanford HAI研究AI致害责任归属与可执行问责机制，指出现有基准与现成护栏达不到政府采购与合规标准，推动从原则走向实践的AI治理与评估标准。",
+    "analysis": "",
+    "sourceUrl": "https://hai.stanford.edu/news/who-is-responsible-when-ai-causes-harm",
+    "sourceUrls": [
+      "https://hai.stanford.edu/news/who-is-responsible-when-ai-causes-harm"
+    ],
+    "meta": {
+      "track": "AI治理平台"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-df26698787211bd9",
+    "title": "Agentic AI Security 90-Day Identity Plan (Idira)",
+    "source": "Palo Alto Networks (Idira)",
+    "date": "2026-10-14",
+    "subCategory": "Agent/Agentic AI安全",
+    "summary": "针对前沿AI agent以机器速度利用身份与权限的攻击，Idira提出90天身份安全计划：按可达性排序关键系统、切断非必要访问、验证威胁出现时的撤销速度。",
+    "analysis": "",
+    "sourceUrl": "https://www.paloaltonetworks.com/blog/identity-security/agentic-ai-security-30-60-90-plan/",
+    "sourceUrls": [
+      "https://www.paloaltonetworks.com/blog/identity-security/agentic-ai-security-30-60-90-plan/"
+    ],
+    "meta": {
+      "track": "Agent/Agentic AI安全"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-f06373f956a7bfe3",
+      "thr-a64e775f5a1fdc74",
+      "thr-18c9315766b03151"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-7cba818e162ed194",
+    "title": "Tenuo FinBot CTF",
+    "source": "tenuo-ai",
+    "date": "2026-10-14",
+    "subCategory": "Agent/Agentic AI安全",
+    "summary": "OWASP FinBot CTF的Tenuo防御模式：为每个Agent任务签发工具边界令牌(warrant)，在工具调用前校验参数，防御社会工程绕过额度等业务规则。",
+    "analysis": "",
+    "sourceUrl": "https://github.com/tenuo-ai/finbot-ctf",
+    "sourceUrls": [
+      "https://github.com/tenuo-ai/finbot-ctf"
+    ],
+    "meta": {
+      "track": "Agent/Agentic AI安全"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-5b03eb1d2f75efcd",
+    "title": "Anthropic Small Model Replication Research",
+    "source": "Anthropic",
+    "date": "2026-10-14",
+    "subCategory": "AI安全评估/红队",
+    "summary": "Anthropic研究警告小模型可在IoT设备上自复制形成AI蠕虫，量化分片推理在低端硬件可行，威胁难封堵。",
+    "analysis": "",
+    "sourceUrl": "https://arstechnica.com/security/2026/10/anthropic-warns-small-ai-models-could-self-replicate-through-iot-devices/",
+    "sourceUrls": [
+      "https://arstechnica.com/security/2026/10/anthropic-warns-small-ai-models-could-self-replicate-through-iot-devices/"
+    ],
+    "meta": {
+      "track": "AI安全评估/红队"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-236fff1a7e59aa04",
+    "title": "Last Mile of Trust: PQC + Crypto Agility (Cisco)",
+    "source": "Cisco",
+    "date": "2026-10-14",
+    "subCategory": "AI基础设施安全",
+    "summary": "AI加速漏洞发现与后量子密码迁移双重压力下，Cisco提出密码敏捷性四要素(抽象/盘点/管道速度/上游产能)，强调上游开源项目交付能力是迁移成败关键。",
+    "analysis": "",
+    "sourceUrl": "https://blogs.cisco.com/security/last-mile-of-trust-post-quantum-cryptography-open-source/",
+    "sourceUrls": [
+      "https://blogs.cisco.com/security/last-mile-of-trust-post-quantum-cryptography-open-source/"
+    ],
+    "meta": {
+      "track": "AI基础设施安全"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-18de0a0d7de64e85",
+    "title": "SentinelOne + OpenAI Daybreak (AI-driven malware reverse engineering)",
+    "source": "SentinelOne (OpenAI Daybreak)",
+    "date": "2026-10-14",
+    "subCategory": "AI赋能安全运营",
+    "summary": "借助OpenAI Daybreak前沿模型，SentinelOne将复杂恶意软件逆向工程从4-6周压缩至约8小时，扩展威胁调查规模并跨样本发现关联。",
+    "analysis": "",
+    "sourceUrl": "https://openai.com/index/sentinelone",
+    "sourceUrls": [
+      "https://openai.com/index/sentinelone"
+    ],
+    "meta": {
+      "track": "AI赋能安全运营"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-99a24c119d12924b",
+    "title": "Gemini 4 Argon Safety Report",
+    "source": "Google DeepMind",
+    "date": "2026-10-13",
+    "subCategory": "AI治理平台",
+    "summary": "Google发布Gemini 4 Argon安全报告，前沿级网络防御能力配合滥用防护与对齐护栏，Fairwind计划优先开放防御者。",
+    "analysis": "",
+    "sourceUrl": "https://blog.google/innovation-and-ai/technology/safety-security/gemini-4-model-safety-security/",
+    "sourceUrls": [
+      "https://blog.google/innovation-and-ai/technology/safety-security/gemini-4-model-safety-security/"
+    ],
+    "meta": {
+      "track": "AI治理平台"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-17cb21f2f9f1720c",
+    "title": "AI-Driven Data Security Evolution (Cortex Data Security)",
+    "source": "Palo Alto Networks",
+    "date": "2026-10-13",
+    "subCategory": "数据安全治理",
+    "summary": "AI agent以空前规模访问企业数据使既有数据安全问题变得紧迫，需将DLP从传统控制点演进到实时检测响应，并把数据、身份与AI安全统一治理。",
+    "analysis": "",
+    "sourceUrl": "https://www.paloaltonetworks.com/blog/security-operations/ai-data-security-risks/",
+    "sourceUrls": [
+      "https://www.paloaltonetworks.com/blog/security-operations/ai-data-security-risks/"
+    ],
+    "meta": {
+      "track": "数据安全治理"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-13e78e7139a19f76",
+    "title": "Policy-First PII Detection at Scale（策略优先的大规模个人隐私信息检测）",
+    "source": "网易易盾",
+    "date": "2026-10-13",
+    "subCategory": "数据安全治理",
+    "summary": "易盾AI Lab在UbiComp/ISWC 2026 PII-PolicyBench个人隐私信息检测赛道获金奖，提出风险感知小模型-大模型协同的大规模PII检测方案，兼顾覆盖率与误报控制。",
+    "analysis": "",
+    "sourceUrl": "https://dun.163.com/news/p/ef146c08debb4351b80cc7e7433f02a2",
+    "sourceUrls": [
+      "https://dun.163.com/news/p/ef146c08debb4351b80cc7e7433f02a2"
+    ],
+    "meta": {
+      "track": "数据安全治理"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "隐私保护"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-82e15300ad567f52",
+      "thr-f25c422f1e908e1b",
+      "thr-d6042e8b4482da59"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-35465dc5a76a1ee6",
+    "title": "Always-On Assurance / Evolved CSDL for Agentic Engineering (Cisco)",
+    "source": "Cisco",
+    "date": "2026-10-13",
+    "subCategory": "AI基础设施安全",
+    "summary": "面对AI生成代码与agentic工程带来的安全规模危机，Cisco将Secure Development Lifecycle演进为原子化、机器可读、持续取证的安全约束，内建于agentic工作流。",
+    "analysis": "",
+    "sourceUrl": "https://blogs.cisco.com/security/always-on-assurance/",
+    "sourceUrls": [
+      "https://blogs.cisco.com/security/always-on-assurance/"
+    ],
+    "meta": {
+      "track": "AI基础设施安全"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-f06373f956a7bfe3",
+      "thr-a64e775f5a1fdc74",
+      "thr-18c9315766b03151"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-3ddb152177a513ba",
+    "title": "Consus",
+    "source": "Consus (YC F24)",
+    "date": "2026-10-13",
+    "subCategory": "AI基础设施安全",
+    "summary": "面向ITAR/CUI合规场景的LLM网关，FedRAMP High等价审计，在推理前强制密钥验证与策略执行，保护敏感数据。",
+    "analysis": "",
+    "sourceUrl": "https://news.ycombinator.com/item",
+    "sourceUrls": [
+      "https://news.ycombinator.com/item"
+    ],
+    "meta": {
+      "track": "AI基础设施安全"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-f6f786b9ccec0749",
+    "title": "NVIDIA Run:ai (DSX)",
+    "source": "NVIDIA",
+    "date": "2026-10-13",
+    "subCategory": "AI基础设施安全",
+    "summary": "NVIDIA将Run:ai开源并入DSX AI工厂平台，为AI工作负载与GPU编排提供开放基础，DSX安全平台集成。",
+    "analysis": "",
+    "sourceUrl": "https://developer.nvidia.com/blog/nvidia-runai-is-now-open-source-as-part-of-nvidia-dsx-ai-factory-platform/",
+    "sourceUrls": [
+      "https://developer.nvidia.com/blog/nvidia-runai-is-now-open-source-as-part-of-nvidia-dsx-ai-factory-platform/"
+    ],
+    "meta": {
+      "track": "AI基础设施安全"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-a41a0373dfe0959a",
+    "title": "Bomfather Agent",
+    "source": "bomfather",
+    "date": "2026-10-13",
+    "subCategory": "AI基础设施安全",
+    "summary": "基于eBPF/LSM的内核态运行时安全Agent，默认全拒绝策略按可执行文件粒度强制文件/网络/GPU访问控制。",
+    "analysis": "",
+    "sourceUrl": "https://github.com/bomfather/agent",
+    "sourceUrls": [
+      "https://github.com/bomfather/agent"
+    ],
+    "meta": {
+      "track": "AI基础设施安全"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-f06373f956a7bfe3",
+      "thr-a64e775f5a1fdc74",
+      "thr-18c9315766b03151"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-ed0c3ce8843a775c",
+    "title": "JNISleuth-MCP",
+    "source": "JNISleuth-MCP",
+    "date": "2026-10-13",
+    "subCategory": "AI赋能安全运营",
+    "summary": "逆向工程MCP工具，自动恢复被剥离的JNI绑定与OLLVM混淆分支，同步到Ghidra/IDA，AI辅助移动端恶意软件分析。",
+    "analysis": "",
+    "sourceUrl": "https://news.ycombinator.com/item",
+    "sourceUrls": [
+      "https://news.ycombinator.com/item"
+    ],
+    "meta": {
+      "track": "AI赋能安全运营"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-f06373f956a7bfe3",
+      "thr-a64e775f5a1fdc74",
+      "thr-18c9315766b03151"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-212a109613435b19",
+    "title": "Towards technical best practice for frontier AI development",
+    "source": "UK AISI",
+    "date": "2026-10-12",
+    "subCategory": "AI治理平台",
+    "summary": "UK AISI阐述前沿AI开发面临的新挑战及最急需的技术实践与控制措施，提出与产业协作建立可后续转化为国际标准的安全最佳实践。",
+    "analysis": "",
+    "sourceUrl": "https://www.aisi.gov.uk/blog/towards-technical-best-practice-for-frontier-ai-development",
+    "sourceUrls": [
+      "https://www.aisi.gov.uk/blog/towards-technical-best-practice-for-frontier-ai-development"
+    ],
+    "meta": {
+      "track": "AI治理平台"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-dd0ebd4330ccd0ea",
+    "title": "AI Agent Supply Chain Security",
+    "source": "ReversingLabs",
+    "date": "2026-10-12",
+    "subCategory": "Agent/Agentic AI安全",
+    "summary": "ReversingLabs评NVIDIA Agent安全平台，指出AI Agent事件多经软件供应链(包注册表/依赖)外溢，需在供应链层设防。",
+    "analysis": "",
+    "sourceUrl": "https://cyberscoop.com/ai-agent-software-supply-chain-security-op-ed/",
+    "sourceUrls": [
+      "https://cyberscoop.com/ai-agent-software-supply-chain-security-op-ed/"
+    ],
+    "meta": {
+      "track": "Agent/Agentic AI安全"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全",
+      "供应链安全"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-b92c61bf45feb4dc",
+      "thr-e682c0e06b2d1539",
+      "thr-ec092d330ba37b89"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-27e7c3ef7464ccb0",
+    "title": "Anthropic Self-Replicating AI Research",
+    "source": "Anthropic",
+    "date": "2026-10-12",
+    "subCategory": "AI安全评估/红队",
+    "summary": "前沿红队研究：小模型(9B)可在9种IoT硬件中8种运行推理，GLM-5.2等可端到端自复制，预测小型权重复制器数月内可行。",
+    "analysis": "",
+    "sourceUrl": "https://www.anthropic.com/research/self-replicating-ai",
+    "sourceUrls": [
+      "https://www.anthropic.com/research/self-replicating-ai"
+    ],
+    "meta": {
+      "track": "AI安全评估/红队"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "模型评测"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-d5ecf37f72831d6f",
+      "thr-ec092d330ba37b89"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-213d4802c0504787",
+    "title": "Anthropic Distillation Defenses",
+    "source": "Anthropic",
+    "date": "2026-10-12",
+    "subCategory": "AI基础设施安全",
+    "summary": "Anthropic新方法将非法蒸馏攻击的数据窃取量降低90-99%，防御用欺诈账号网络批量提取前沿模型能力以复制无护栏模型。",
+    "analysis": "",
+    "sourceUrl": "https://www.anthropic.com/research/distillation-defenses",
+    "sourceUrls": [
+      "https://www.anthropic.com/research/distillation-defenses"
+    ],
+    "meta": {
+      "track": "AI基础设施安全"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-6061c9dafbaa49df",
+    "title": "Cortex Agentic Endpoint Security (Cortex XDR)",
+    "source": "Palo Alto Networks",
+    "date": "2026-10-12",
+    "subCategory": "AI赋能安全运营",
+    "summary": "IDC MarketScape认定Palo Alto为现代终端安全领导者，Cortex XDR提供对自主AI agent、agentic工具与软件供应链的AI原生可视性、风险评分与防护。",
+    "analysis": "",
+    "sourceUrl": "https://www.paloaltonetworks.com/blog/security-operations/palo-alto-networks-is-named-a-leader-in-the-2026-idc-marketscape-for-modern-endpoint-security-for-enterprises/",
+    "sourceUrls": [
+      "https://www.paloaltonetworks.com/blog/security-operations/palo-alto-networks-is-named-a-leader-in-the-2026-idc-marketscape-for-modern-endpoint-security-for-enterprises/"
+    ],
+    "meta": {
+      "track": "AI赋能安全运营"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全",
+      "供应链安全"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-b92c61bf45feb4dc",
+      "thr-e682c0e06b2d1539",
+      "thr-ec092d330ba37b89"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-72712053265fa1d4",
+    "title": "绿盟入选 Gartner AI 应用安全新兴市场象限",
+    "source": "历史方案时间线",
+    "date": "2026-09",
+    "subCategory": "历史发展脉络",
+    "summary": "国内唯一入选，中国AI安全产品首次获Gartner国际级认可",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "track": "市场认可",
+      "orgType": "历史动态"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-7773d5b1fc8c29f0",
+    "title": "Microsoft SFI 7月进度报告",
+    "source": "历史方案时间线",
+    "date": "2026-07",
+    "subCategory": "历史发展脉络",
+    "summary": "多智能体AI系统MDASH加速漏洞发现，引入后量子密码",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "track": "安全实践",
+      "orgType": "历史动态"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-f06373f956a7bfe3",
+      "thr-a64e775f5a1fdc74",
+      "thr-18c9315766b03151"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-793364b2b507ca1e",
+    "title": "天融信智能体安全 + GB/T 45654-2025 落地",
+    "source": "历史方案时间线",
+    "date": "2026-07",
+    "subCategory": "历史发展脉络",
+    "summary": "大模型安全网关标准落地，阐述\"智能体安全核心是驾驭AI不确定性\"",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "track": "标准落地",
+      "orgType": "历史动态"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-f06373f956a7bfe3",
+      "thr-a64e775f5a1fdc74",
+      "thr-18c9315766b03151"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-f3cdcdd3f85980f4",
+    "title": "Gartner AI Vendor Race",
+    "source": "历史方案时间线",
+    "date": "2026-06",
+    "subCategory": "历史发展脉络",
+    "summary": "Palo Alto Networks连续两次获评\"Company to Beat\"，确立AI安全市场头部地位",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "track": "市场评估",
+      "orgType": "历史动态"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-7f259a334dd462ab",
+    "title": "CrowdStrike Continuous Identity for AI Agents",
+    "source": "历史方案时间线",
+    "date": "2026-06",
+    "subCategory": "历史发展脉络",
+    "summary": "开创\"AI Agent身份安全\"品类，面向AI代理的持续身份安全",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "track": "产品发布",
+      "orgType": "历史动态"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-f06373f956a7bfe3",
+      "thr-a64e775f5a1fdc74",
+      "thr-18c9315766b03151"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-16b1fb13dd37b058",
+    "title": "SentinelOne Purple AI Agentic Investigation",
+    "source": "历史方案时间线",
+    "date": "2026-06",
+    "subCategory": "历史发展脉络",
+    "summary": "代理式调查向所有客户开放，AI代理辅助安全调查新范式",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "track": "产品发布",
+      "orgType": "历史动态"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-f06373f956a7bfe3",
+      "thr-a64e775f5a1fdc74",
+      "thr-18c9315766b03151"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-5df9f4b52e6c6792",
+    "title": "Microsoft Agent 365 GA",
+    "source": "历史方案时间线",
+    "date": "2026-05",
+    "subCategory": "历史发展脉络",
+    "summary": "企业级AI Agent创建/部署/管理/安全治理平台，内置权限管控、行为审计、人类审批",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "track": "产品发布",
+      "orgType": "历史动态"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-f06373f956a7bfe3",
+      "thr-a64e775f5a1fdc74",
+      "thr-18c9315766b03151"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-c1c44a7078af5b0f",
+    "title": "绿盟\"清风卫\"一体机 + \"意图主权\"理念",
+    "source": "历史方案时间线",
+    "date": "2026-04",
+    "subCategory": "历史发展脉络",
+    "summary": "首批通过信通院OpenClaw类智能体安全防护评测；意图主权=AI意图理解执行受部署方控制",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "track": "产品发布+理念",
+      "orgType": "历史动态"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-f06373f956a7bfe3",
+      "thr-a64e775f5a1fdc74",
+      "thr-18c9315766b03151"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-4d558cd222688de4",
+    "title": "Gartner Hype Cycle 新增 Agentic AI Security",
+    "source": "历史方案时间线",
+    "date": "2026-04",
+    "subCategory": "历史发展脉络",
+    "summary": "Agent安全正式成为独立技术品类，确认市场独立性",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "track": "品类定义",
+      "orgType": "历史动态"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-f06373f956a7bfe3",
+      "thr-a64e775f5a1fdc74",
+      "thr-18c9315766b03151"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-d86334d8c46b5105",
+    "title": "Google DeepMind TCLs",
+    "source": "历史方案时间线",
+    "date": "2026-04",
+    "subCategory": "历史发展脉络",
+    "summary": "受跟踪能力等级，从\"高阈值触发\"向\"低阈值持续跟踪\"演进",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "track": "安全框架",
+      "orgType": "历史动态"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-a6ac1ac4c79b7d63",
+    "title": "绿盟 Agentic Security 白皮书",
+    "source": "历史方案时间线",
+    "date": "2025-12",
+    "subCategory": "历史发展脉络",
+    "summary": "中国厂商首次系统阐述智能体安全范式，与Gartner 2026新增Agentic AI Security呼应",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "track": "方案白皮书",
+      "orgType": "历史动态"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-f06373f956a7bfe3",
+      "thr-a64e775f5a1fdc74",
+      "thr-18c9315766b03151"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-5359c2e95e7c7fc7",
+    "title": "Check Point 完成 Lakera 收购",
+    "source": "历史方案时间线",
+    "date": "2025-11",
+    "subCategory": "历史发展脉络",
+    "summary": "AI边界保护/提示注入防御新秀被整合进传统安全厂商，苏黎世成全球AI安全研发中心",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "track": "收购整合",
+      "orgType": "历史动态"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "提示注入"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-a64e775f5a1fdc74",
+      "thr-29b45352c9136893",
+      "thr-e04ae059f3365e99"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-3712d99f4393e89e",
+    "title": "Microsoft SFI 11月进度报告",
+    "source": "历史方案时间线",
+    "date": "2025-11",
+    "subCategory": "历史发展脉络",
+    "summary": "Secure Future Initiative持续更新，覆盖身份安全、网络保护、监控检测",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "track": "安全实践",
+      "orgType": "历史动态"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-049830ba9d74513c",
+    "title": "NVIDIA 开源 Agentic AI 安全数据集",
+    "source": "历史方案时间线",
+    "date": "2025-11",
+    "subCategory": "历史发展脉络",
+    "summary": "Nemotron-AIQ-Agentic-Safety-Dataset-1.0在HuggingFace开源，Agent安全研究基础设施",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "track": "开源工具",
+      "orgType": "历史动态"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-f06373f956a7bfe3",
+      "thr-a64e775f5a1fdc74",
+      "thr-18c9315766b03151"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-c79e5cd105e93e8a",
+    "title": "奇安信 QAX-GPT 获领先级认证",
+    "source": "历史方案时间线",
+    "date": "2025-11",
+    "subCategory": "历史发展脉络",
+    "summary": "安全机器人系统V1.0获大模型系统安全能力评价证书（领先级，最高级别）",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "track": "产品认证",
+      "orgType": "历史动态"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-9feeeaf2f3449b9f",
+    "title": "绿盟\"一三五\"防御理念",
+    "source": "历史方案时间线",
+    "date": "2025-10",
+    "subCategory": "历史发展脉络",
+    "summary": "中国厂商首次系统化提出大模型安全防御体系框架（评估-防护-响应全周期）",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "track": "方案理念",
+      "orgType": "历史动态"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-f9fe9f75f8ba92bc",
+    "title": "NVIDIA Practical LLM Security Advice",
+    "source": "历史方案时间线",
+    "date": "2025-10",
+    "subCategory": "历史发展脉络",
+    "summary": "总结三大高危漏洞与缓解建议，为开发者提供可操作LLM安全实践指南",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "track": "方案指南",
+      "orgType": "历史动态"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-528f119138e545c6",
+    "title": "Google DeepMind FSF 3.0",
+    "source": "历史方案时间线",
+    "date": "2025-09",
+    "subCategory": "历史发展脉络",
+    "summary": "扩展至CBRN、网络安全、有害操纵、ML R&D、错位对齐五大风险域",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "track": "安全框架",
+      "orgType": "历史动态"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-c77878c548f9b6f9",
+    "title": "绿盟大模型安全创新成果发布会",
+    "source": "历史方案时间线",
+    "date": "2025-09",
+    "subCategory": "历史发展脉络",
+    "summary": "覆盖数据、模型、应用、身份四大安全领域的产品系统化发布",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "track": "产品发布",
+      "orgType": "历史动态"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-2c6f09c15feeac77",
+    "title": "CalypsoAI Agentic Fingerprints",
+    "source": "历史方案时间线",
+    "date": "2025-08",
+    "subCategory": "历史发展脉络",
+    "summary": "新增智能体指纹、Splunk集成、EU AI Act扫描包，AI Agent身份识别技术兴起",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "track": "产品功能",
+      "orgType": "历史动态"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-f06373f956a7bfe3",
+      "thr-a64e775f5a1fdc74",
+      "thr-18c9315766b03151"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-aab1d680d9b8caba",
+    "title": "SentinelOne 收购 Prompt Security",
+    "source": "历史方案时间线",
+    "date": "2025-07",
+    "subCategory": "历史发展脉络",
+    "summary": "传统终端安全厂商通过并购获取AI运行时防护能力，2025市场整合代表事件",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "track": "收购整合",
+      "orgType": "历史动态"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-4defe5c9e9255488",
+    "title": "天融信获首张大模型安全防护证书",
+    "source": "历史方案时间线",
+    "date": "2025-06",
+    "subCategory": "历史发展脉络",
+    "summary": "大模型安全网关系统获首张大模型安全防护围栏产品认证-增强级证书",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "track": "产品认证",
+      "orgType": "历史动态"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-0c8e22cb9e348f2f",
+    "title": "Microsoft Defender XDR AI 代理治理",
+    "source": "历史方案时间线",
+    "date": "2025-05",
+    "subCategory": "历史发展脉络",
+    "summary": "新增AgentsInfo表用于AI代理库存与治理，Agent安全从概念进入主流安全平台",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "track": "产品功能",
+      "orgType": "历史动态"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-9293699d609d8f36",
+    "title": "NVIDIA Agentic AI 安全研究",
+    "source": "历史方案时间线",
+    "date": "2025-04",
+    "subCategory": "历史发展脉络",
+    "summary": "NeMo Guardrails和garak工具成为开源AI安全生态核心组件",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "track": "开源工具",
+      "orgType": "历史动态"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-f06373f956a7bfe3",
+      "thr-a64e775f5a1fdc74",
+      "thr-18c9315766b03151"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-1be396bbf955223b",
+    "title": "MLCommons AILuminate v1.0 正式发布",
+    "source": "历史方案时间线",
+    "date": "2025-03",
+    "subCategory": "历史发展脉络",
+    "summary": "12危害类别、24000测试提示，行业首个标准化大规模LLM安全评测基准",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "track": "评测基准",
+      "orgType": "历史动态"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "模型评测"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-d5ecf37f72831d6f",
+      "thr-ec092d330ba37b89"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-6d0da1629c29b33e",
+    "title": "NIST AI 100-2e2025 更新",
+    "source": "历史方案时间线",
+    "date": "2025-03",
+    "subCategory": "历史发展脉络",
+    "summary": "扩展至LLM/多模态/生成式模型，纳入对抗训练潜藏有害行为、模型窃取等新威胁",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "track": "标准",
+      "orgType": "历史动态"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-37c5796d13d724b5",
+    "title": "绿盟大模型安全解决方案发布",
+    "source": "历史方案时间线",
+    "date": "2025-03",
+    "subCategory": "历史发展脉络",
+    "summary": "含大模型安全解决方案、AI驱动自主安全运营平台、大模型安全评估系统",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "track": "产品发布",
+      "orgType": "历史动态"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-29a6fa3a762abf65",
+    "title": "Cloudflare for AI 套件发布",
+    "source": "历史方案时间线",
+    "date": "2025-03",
+    "subCategory": "历史发展脉络",
+    "summary": "将AI安全能力嵌入边缘网络基础设施",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "track": "产品发布",
+      "orgType": "历史动态"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-06f61490a42f2c84",
+    "title": "Gartner AI TRiSM Market Guide",
+    "source": "历史方案时间线",
+    "date": "2025-02",
+    "subCategory": "历史发展脉络",
+    "summary": "系统定义AI信任/风险/安全管理四层框架，行业分类事实标准",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "track": "框架",
+      "orgType": "历史动态"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-03ec562094ba6d55",
+    "title": "Google DeepMind FSF 第二次迭代",
+    "source": "历史方案时间线",
+    "date": "2025-02",
+    "subCategory": "历史发展脉络",
+    "summary": "强化安全协议与欺骗性对齐风险方法，确立\"识别-评估-缓解\"三级协议标杆",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "track": "安全框架",
+      "orgType": "历史动态"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-0b21c29e8ddd400e",
+    "title": "FLI Safety Standards（Risk Tier 0-3）",
+    "source": "历史方案时间线",
+    "date": "2025-02",
+    "subCategory": "历史发展脉络",
+    "summary": "提出Risk Tier 0-3分级安全标准与\"Tool AI\"政策框架，为监管提供可操作分级方案",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "track": "标准",
+      "orgType": "历史动态"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-708c964aa99e6928",
+    "title": "启明星辰大模型安全\"新三件套\"",
+    "source": "历史方案时间线",
+    "date": "2025-02",
+    "subCategory": "历史发展脉络",
+    "summary": "MAF/MASB/MAVAS三产品，国内首批系统化大模型应用安全产品",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "track": "产品发布",
+      "orgType": "历史动态"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-7388ce76438d0317",
+    "title": "Cisco 发布 AI Defense",
+    "source": "历史方案时间线",
+    "date": "2025-01",
+    "subCategory": "历史发展脉络",
+    "summary": "保护企业AI转型的开发与使用，覆盖AI应用安全、数据安全与AI供应链保护",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "track": "产品发布",
+      "orgType": "历史动态"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "供应链安全"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-82e15300ad567f52",
+      "thr-be84a5689304c7bc",
+      "thr-bc471b5aafadb91f"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-3eec1bb8190e6ef8",
+    "title": "MLCommons AILuminate DEMO 数据集开源",
+    "source": "历史方案时间线",
+    "date": "2025-01",
+    "subCategory": "历史发展脉络",
+    "summary": "1200条提示集(CC-BY-4.0)开源到GitHub，供LLM安全评测危害示例参考",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "track": "评测基准",
+      "orgType": "历史动态"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "模型评测"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-d5ecf37f72831d6f",
+      "thr-ec092d330ba37b89"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-ad9abbe6752bc6a6",
+    "title": "AI治理平台｜市场分类与成熟度",
+    "source": "解决方案调研表",
+    "date": "",
+    "subCategory": "AI治理平台",
+    "summary": "国际代表厂商：Credo AI、Microsoft Purview、IBM watsonx\n国内代表厂商：中国信通院、奇安信\n成熟度（原表研判）：成长期",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "track": "AI治理平台",
+      "maturity": "成长期",
+      "orgType": "市场分类"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-ca92464425b0bbe5",
+    "title": "AI运行时安全｜市场分类与成熟度",
+    "source": "解决方案调研表",
+    "date": "",
+    "subCategory": "AI运行时安全",
+    "summary": "国际代表厂商：Palo Alto Prisma AIRS、Cisco AI Defense、HiddenLayer、Lasso\n国内代表厂商：绿盟、奇安信\n成熟度（原表研判）：快速成长期",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "track": "AI运行时安全",
+      "maturity": "快速成长期",
+      "orgType": "市场分类"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-1c48e7125681b19a",
+    "title": "Agent/Agentic AI安全｜市场分类与成熟度",
+    "source": "解决方案调研表",
+    "date": "",
+    "subCategory": "Agent/Agentic AI安全",
+    "summary": "国际代表厂商：Straiker、Zenity、Prompt Security\n国内代表厂商：奇安信、天融信\n成熟度（原表研判）：萌芽期",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "track": "Agent/Agentic AI安全",
+      "maturity": "萌芽期",
+      "orgType": "市场分类"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-f06373f956a7bfe3",
+      "thr-a64e775f5a1fdc74",
+      "thr-18c9315766b03151"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-540165be30c2adc8",
+    "title": "AI安全评估/红队｜市场分类与成熟度",
+    "source": "解决方案调研表",
+    "date": "",
+    "subCategory": "AI安全评估/红队",
+    "summary": "国际代表厂商：Mindgard、Microsoft PyRIT、Lakera、MLCommons AILuminate\n国内代表厂商：绿盟\n成熟度（原表研判）：成长期",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "track": "AI安全评估/红队",
+      "maturity": "成长期",
+      "orgType": "市场分类"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "模型评测"
+    ],
+    "reviewState": "历史研究资料",
+    "relatedIds": [
+      "thr-d5ecf37f72831d6f",
+      "thr-ec092d330ba37b89"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-73a0d291336cbf5d",
+    "title": "数据安全治理｜市场分类与成熟度",
+    "source": "解决方案调研表",
+    "date": "",
+    "subCategory": "数据安全治理",
+    "summary": "国际代表厂商：Concentric AI、Microsoft Purview DLP、BigID\n国内代表厂商：绿盟、奇安信\n成熟度（原表研判）：成熟期→AI扩展",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "track": "数据安全治理",
+      "maturity": "成熟期→AI扩展",
+      "orgType": "市场分类"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-216894b0f855142a",
+    "title": "AI基础设施安全｜市场分类与成熟度",
+    "source": "解决方案调研表",
+    "date": "",
+    "subCategory": "AI基础设施安全",
+    "summary": "国际代表厂商：Palo Alto Prisma Cloud AI-SPM、CrowdStrike Falcon AIDR、Wiz\n国内代表厂商：绿盟、深信服\n成熟度（原表研判）：早期成长期",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "track": "AI基础设施安全",
+      "maturity": "早期成长期",
+      "orgType": "市场分类"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-4b405eccb6cf8c4f",
+    "title": "AI赋能安全运营｜市场分类与成熟度",
+    "source": "解决方案调研表",
+    "date": "",
+    "subCategory": "AI赋能安全运营",
+    "summary": "国际代表厂商：Microsoft Security Copilot、CrowdStrike Charlotte AI、Google SecLM\n国内代表厂商：绿盟NSFGPT、奇安信QAX-GPT\n成熟度（原表研判）：快速成长期",
+    "analysis": "",
+    "sourceUrl": "",
+    "sourceUrls": [],
+    "meta": {
+      "track": "AI赋能安全运营",
+      "maturity": "快速成长期",
+      "orgType": "市场分类"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [],
+    "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-feb2d91abd54dcc6",
+    "title": "微软发布Perception：面向智能体时代的安全平台",
+    "source": "www.microsoft.com",
+    "date": "",
+    "subCategory": "Agent/Agentic AI安全",
+    "summary": "微软安全博客介绍Perception平台，定位为以机器速度辅助安全团队，强调人工设定护栏并审批高风险操作，自动触发剧本响应事件。Agent 365与Entra扩展智能体发现与治理，本地智能体类型增至60种，覆盖Claude Code、OpenAI Codex、GitHub Copilot及AWS、Google Cloud第三方云智能体，并引入成本管理看板。",
+    "analysis": "该内容属厂商产品发布与能力宣称，尚缺独立验证与量化实测数据。可关注其智能体发现、Entra Agent ID与条件访问治理路径，以及成本可观测性设计，作为Agent安全治理参考；但覆盖范围、误报率与自动化处置效果需后续评估，不宜直接采信宣传表述。",
+    "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/11/17/security-for-the-agentic-era-powered-by-microsoft-perception",
+    "sourceUrls": [
+      "https://www.microsoft.com/en-us/security/blog/2026/11/17/security-for-the-agentic-era-powered-by-microsoft-perception"
+    ],
+    "meta": {},
+    "research": {
+      "vendor": "微软",
+      "product": "Microsoft Perception、Microsoft Agent 365、Microsoft Entra Suite",
+      "positioning": "面向智能体时代的安全运营与治理平台，强调人机协同与护栏控制",
+      "capabilities": "智能体发现与治理、条件访问、设备策略管控、自动触发响应剧本、AI成本管理与估算",
+      "mechanism": "为发现的智能体分配Entra Agent ID，结合条件访问与Intune策略实施管控；人工审批高风险操作，按事件条件自动执行剧本",
+      "scenarios": "企业智能体资产盘点与治理、安全事件自动化响应、AI使用成本追踪",
+      "evidence": "厂商博客宣称本地智能体类型由25种扩展至60种，覆盖Claude Code、OpenAI Codex、GitHub Copilot及AWS、Google Cloud第三方云智能体；未见独立测试数据",
+      "benchmark": "可作为智能体发现与身份治理、安全运营自动化的对标参考，成熟度待验证"
+    },
+    "priority": "重点关注",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "sta-ae69b03931b73b0e",
+      "sta-371e0b2c73fe33cd",
+      "thr-92e228549558e9f5"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sol-4dfaf28eb2d696e6",
+    "title": "微软发布AI代理架构与治理指南",
+    "source": "learn.microsoft.com",
+    "date": "",
+    "subCategory": "Agent/Agentic AI安全",
+    "summary": "微软在云采用框架中发布AI代理架构与治理指南，建议将现有安全策略延伸至代理身份与自主访问，按自主程度和错误操作影响分级治理，并提及Agent 365与Defender的代理威胁防护能力。",
+    "analysis": "该材料属于厂商治理框架与方法论，强调风险分级和权限最小化，对构建代理治理体系有参考价值；但Agent 365与Defender能力为厂商宣称，缺乏独立验证与量化指标，建议作为框架参考而非实测结论。",
+    "sourceUrl": "https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai-agents/architecture-governance",
+    "sourceUrls": [
+      "https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ai-agents/architecture-governance"
+    ],
+    "meta": {},
+    "research": {
+      "vendor": "Microsoft",
+      "product": "Microsoft Agent 365安全能力、Microsoft Defender for Cloud AI威胁防护",
+      "positioning": "面向AI代理的架构与治理框架，延伸既有安全与治理体系",
+      "capabilities": "代理身份与访问控制、代理威胁检测与事件响应、按风险分级治理",
+      "mechanism": "扩展Entra访问控制与Defender威胁防护，权限按代理实际授权动作设定，治理基于自主级别与错误操作影响",
+      "scenarios": "企业AI代理的架构设计、安全策略制定与治理边界划分",
+      "evidence": "厂商文档中的能力描述，未提供独立验证或量化指标",
+      "benchmark": "可作为代理治理框架与风险分级方法的参考"
+    },
+    "priority": "重点关注",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sol-ebb0b978c93ad14d",
+    "title": "Gartner：自主Agent将重塑安全软件支出结构，2030年或涉830亿美元风险",
+    "source": "www.gartner.com",
+    "date": "",
+    "subCategory": "Agent/Agentic AI安全",
+    "summary": "Gartner指出，到2030年自主Agent将把部分网络安全支出从人工分析界面转向机器间活动管控，安全产品负责人需优先布局非人类身份、运行时授权与Agent护栏。该判断属研究机构预测，非实测结果。",
+    "analysis": "该情报价值在于治理与产品方向信号：Agent接管分诊与响应后，安全控制重心从人机界面转向非人类身份与运行时授权。建议关注厂商在Agent身份、权限最小化、运行时策略执行与护栏方面的产品化进展，并区分Gartner预测与厂商实测能力，避免将支出预测当作已验证需求。",
+    "sourceUrl": "https://www.gartner.com/en/documents/8639397",
+    "sourceUrls": [
+      "https://www.gartner.com/en/documents/8639397"
+    ],
+    "meta": {},
+    "research": {
+      "vendor": "Gartner",
+      "positioning": "研究机构对自主Agent影响安全软件支出结构的预测",
+      "capabilities": "提出非人类身份、运行时授权、Agent护栏为优先方向",
+      "scenarios": "自主Agent承担安全分诊与响应任务",
+      "evidence": "Gartner研究摘要，属预测性判断，无实测数据",
+      "benchmark": "可作为Agent安全产品路线与治理框架的参考坐标"
+    },
+    "priority": "重点关注",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sol-3590010c0202f486",
+    "title": "Gartner：AI Agent身份治理进入身份安全下一阶段",
+    "source": "www.gartner.com",
+    "date": "",
+    "subCategory": "Agent/Agentic AI安全",
+    "summary": "Gartner文章提出AI Agent身份是一种动态治理方法，将自主AI代理视为独立数字实体，持续关联其目的、意图、行为与运行上下文，并跟踪模型权重、系统提示、工具能力与凭证等可变要素。该内容属研究框架层面的概念阐述，未提供实测数据或产品评测。",
+    "analysis": "建议将本文作为Agentic AI安全治理的概念参考，而非产品选型依据。其价值在于把身份治理从静态账号扩展到代理意图、行为与上下文关联，提示企业关注模型权重、提示词、工具权限和凭证的动态一致性。需注意来源为Gartner研究观点，缺乏独立验证与量化指标，落地时应结合自身Agent资产清单和权限审计能力评估。",
+    "sourceUrl": "https://www.gartner.com/en/articles/ai-agent-identity",
+    "sourceUrls": [
+      "https://www.gartner.com/en/articles/ai-agent-identity"
+    ],
+    "meta": {},
+    "research": {
+      "vendor": "Gartner",
+      "positioning": "将自主AI代理视为独立数字实体进行动态身份治理的研究框架",
+      "capabilities": "持续关联代理目的、意图、行为与运行上下文，并跟踪模型权重、系统提示、工具能力和凭证等可变要素",
+      "mechanism": "以动态身份方法对AI代理进行治理，将身份与行为上下文及可变配置要素持续关联",
+      "scenarios": "企业自主AI代理的身份治理与权限管理",
+      "evidence": "来源为Gartner研究文章，属概念框架阐述，未提供实测数据或独立验证",
+      "benchmark": "可作为Agent身份治理框架的参考基线，对标价值在于概念覆盖而非性能指标"
+    },
+    "priority": "重点关注",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sol-e9b108c36b9559c5",
+    "title": "MLCommons：以工业级基准衡量AI质量、性能、安全与成本",
+    "source": "mlcommons.org",
+    "date": "",
+    "subCategory": "AI安全评估/红队",
+    "summary": "MLCommons官网介绍其与产业界和学术界共同开发并运营工业级AI基准，覆盖质量、性能、安全与成本维度，旨在为市场提供可比较的AI决策依据。公开摘要未披露具体基准名称、指标数值、发布时间或第三方验证结果，属于机构定位与能力概述。",
+    "analysis": "该信息属于研究框架与评测标准层面的机构定位说明，而非产品实测或安全能力验证。建议将其作为AI安全评估基准来源持续跟踪，重点关注其安全类基准的指标设计、覆盖范围与更新机制；引用时需区分机构宣称与独立验证，避免把基准存在等同于模型安全水平。",
+    "sourceUrl": "https://mlcommons.org/",
+    "sourceUrls": [
+      "https://mlcommons.org/"
+    ],
+    "meta": {},
+    "research": {
+      "vendor": "MLCommons",
+      "product": "工业级AI基准（质量、性能、安全、成本）",
+      "positioning": "面向产业与学术的AI测量与基准标准化机构",
+      "capabilities": "开发并运营覆盖质量、性能、安全与成本的AI基准",
+      "scenarios": "AI模型与系统的市场比较与决策支持",
+      "evidence": "公开摘要为机构自述，未提供具体基准名称、指标数值或第三方验证结果",
+      "benchmark": "可作为AI安全评估与基准对标的参考来源"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sol-770b390dea75932d",
+    "title": "Gartner：AI Agent风险使CISO承担IAM责任",
+    "source": "www.gartner.com",
+    "date": "",
+    "subCategory": "AI治理平台",
+    "summary": "Gartner指出，在Agentic AI时代，CISO须对身份与访问管理（IAM）承担责任，将身份视为主动防御泄露、为AI Agent实施安全控制的核心控制平面，并借此把网络安全转化为价值创造者。该文属治理观点，未提供具体产品、指标或实测数据。",
+    "analysis": "该材料为Gartner研究观点，强调身份治理是AI Agent安全的关键控制面，对CISO职责划分与IAM建设方向有参考价值。但公开摘要仅为立场性论述，缺少技术方案细节、验证数据与实施指标，不宜视为产品实测或能力证明。建议将其作为治理框架类情报跟踪，后续关注其完整报告中的控制项与落地建议。",
+    "sourceUrl": "https://www.gartner.com/en/documents/8634233",
+    "sourceUrls": [
+      "https://www.gartner.com/en/documents/8634233"
+    ],
+    "meta": {},
+    "research": {
+      "vendor": "Gartner",
+      "positioning": "研究机构治理观点，主张身份为CISO应对Agentic AI风险的核心控制平面",
+      "capabilities": "提出CISO对IAM承担责任，以身份控制防御泄露并为AI Agent实施安全控制",
+      "mechanism": "以身份与访问管理作为主动防御与AI Agent安全控制的核心机制",
+      "scenarios": "企业Agentic AI时代的身份治理与网络安全职责划分",
+      "evidence": "仅为公开摘要层面的观点陈述，无性能指标或实测数据",
+      "benchmark": "可作为AI Agent身份治理框架的参考立场，非产品对标基准"
+    },
+    "priority": "候选情报",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "sta-ae69b03931b73b0e",
+      "sta-371e0b2c73fe33cd",
+      "thr-92e228549558e9f5"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sol-d6f431df677b84dc",
+    "title": "Gartner：AI Agent安全采购优先级",
+    "source": "www.gartner.com",
+    "date": "",
+    "subCategory": "Agent/Agentic AI安全",
+    "summary": "Gartner发布新兴技术研究，聚焦AI Agent安全领域的买方采购优先级。公开摘要指出，AI安全市场分化是优势而非缺陷，厂商可持续优势需依赖深度专业化、可衡量的客户价值，以及通过紧密的相邻安全集成来保障自主协作与工作型Agent激增带来的安全需求。",
+    "analysis": "该材料为Gartner研究文档的公开摘要，属分析机构观点而非厂商实测。建议关注其提出的采购维度：专业化深度、可量化成效、与相邻安全能力的集成，可作为评估Agent安全产品定位与选型框架的参考；具体结论需获取全文核实，不宜将摘要推断为市场实测数据。",
+    "sourceUrl": "https://www.gartner.com/en/documents/8701125",
+    "sourceUrls": [
+      "https://www.gartner.com/en/documents/8701125"
+    ],
+    "meta": {},
+    "research": {
+      "vendor": "Gartner",
+      "positioning": "AI Agent安全买方采购优先级研究",
+      "capabilities": "提出AI Agent安全采购关注点：深度专业化、可衡量成效、相邻安全集成",
+      "scenarios": "自主协作Agent与工作型Agent的安全防护选型",
+      "evidence": "公开摘要为研究观点，未提供实测指标",
+      "benchmark": "可作为Agent安全产品选型与市场分化的参考框架"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sol-b06f714cf9b99042",
+    "title": "Gartner：以企业架构即代码为AI代理提供确定性护栏",
+    "source": "www.gartner.com",
+    "date": "",
+    "subCategory": "Agent/Agentic AI安全",
+    "summary": "Gartner指出，AI代理规模化会带来非确定性运营风险，提出企业架构即代码（EAaC）将组织意图转化为声明式机器可读制品，为代理系统提供确定性护栏。该内容属治理框架层面的概念建议，未给出实测数据或具体产品。",
+    "analysis": "该材料为分析建议：EAaC思路把治理意图编码为可执行约束，可作为Agent安全护栏的架构层参考，但Gartner未披露实现细节、验证方法与效果指标，应视为研究框架而非产品实测，落地需结合运行时策略执行与审计验证。",
+    "sourceUrl": "https://www.gartner.com/en/documents/8672661",
+    "sourceUrls": [
+      "https://www.gartner.com/en/documents/8672661"
+    ],
+    "meta": {},
+    "research": {
+      "vendor": "Gartner",
+      "product": "Enterprise Architecture-as-Code (EAaC)",
+      "positioning": "面向AI代理规模化运营的治理架构框架，以声明式机器可读制品承载组织意图",
+      "capabilities": "将组织意图转化为声明式机器可读制品，为代理系统提供确定性护栏",
+      "mechanism": "以代码化企业架构约束代理行为，降低非确定性运营风险",
+      "scenarios": "企业规模化部署AI代理时的架构治理与风险控制",
+      "evidence": "仅概念性论述，无实测数据或成熟度验证",
+      "benchmark": "可作为Agent治理框架与护栏设计的参考基线"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sol-aaa54449b59f7aab",
+    "title": "英国首相Burnham警告AI发展逼近临界点，呼吁建立全球护栏",
+    "source": "apnews.com",
+    "date": "",
+    "subCategory": "其他",
+    "summary": "英国首相Burnham在议会委员会警告，AI能力可能超越人类监管与控制能力，存在显著危害风险。英国将把AI控制列为明年G20轮值主席国核心议程，推动2027年11月峰会签署“曼彻斯特契约”，确保AI开发各层级保持人类控制。",
+    "analysis": "该表态属政策治理信号而非产品实测，反映英国试图借G20平台将AI安全护栏议题多边化。建议关注“曼彻斯特契约”后续文本与AI Security Institute的风险判断依据，但需注意其表述为“相信但不确定”，属预判而非已验证结论，不宜作为技术能力评估依据。",
+    "sourceUrl": "https://apnews.com/article/uk-burnham-ai-warning-guardrails-g20-e1aa4b628f6991283dc4cae1b7286d1a",
+    "sourceUrls": [
+      "https://apnews.com/article/uk-burnham-ai-warning-guardrails-g20-e1aa4b628f6991283dc4cae1b7286d1a"
+    ],
+    "meta": {},
+    "research": {
+      "vendor": "英国政府/AI Security Institute",
+      "product": "曼彻斯特契约（拟议G20 AI治理框架）",
+      "positioning": "多边AI治理与人类控制框架",
+      "capabilities": "推动G20层面AI护栏共识，确保AI开发各层级人类控制",
+      "scenarios": "国际AI治理协调、政策制定",
+      "evidence": "首相在议会委员会的口头表态，尚无正式文本或独立验证",
+      "benchmark": "可作为AI治理框架动向参考，非技术对标"
+    },
+    "priority": "重点关注",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sol-06fe7bcf111610ad",
+    "title": "Anthropic因安全考量推迟最新模型训练",
+    "source": "apnews.com",
+    "date": "",
+    "subCategory": "AI治理平台",
+    "summary": "Anthropic CEO Dario Amodei宣布将最新模型预训练推迟至少六周，从11月延至次年1月，以强化安全防护并改进模型对齐。他同时呼吁行业放缓开发、加强政府监管，并主张对达到特定能力阈值但安全措施未同步提升的模型限制训练或部署。",
+    "analysis": "该信息反映头部厂商在模型能力与安全治理间的主动权衡，属治理框架与安全流程层面的信号，而非具体产品能力实测。建议关注其延迟后是否披露对齐评估指标与安全阈值定义；厂商自述的“安全优先”需与独立验证区分，暂不宜作为行业安全水平提升的实证。",
+    "sourceUrl": "https://apnews.com/article/anthropic-amodei-ai-slowdown-ef0593546fb705014b86591e35887f81",
+    "sourceUrls": [
+      "https://apnews.com/article/anthropic-amodei-ai-slowdown-ef0593546fb705014b86591e35887f81"
+    ],
+    "meta": {},
+    "research": {
+      "vendor": "Anthropic",
+      "product": "最新AI模型（预训练阶段）",
+      "positioning": "以安全对齐为前提推迟前沿模型训练",
+      "capabilities": "强化安全防护、改进模型对齐",
+      "mechanism": "在预训练阶段设置安全门槛，能力达阈值而安全未同步提升时限制训练或部署",
+      "scenarios": "前沿大模型训练与部署前的安全审查",
+      "evidence": "厂商CEO公开表态，称预训练由11月推迟至1月，尚无独立验证或量化指标",
+      "benchmark": "可作为前沿模型安全阈值与训练节奏治理的参考案例"
+    },
+    "priority": "重点关注",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sol-65947efc00045f54",
+    "title": "加拿大政府网络检测到疑似AI辅助攻击活动并预警服务可能下线",
+    "source": "apnews.com",
+    "date": "",
+    "subCategory": "其他",
+    "summary": "加拿大政府称在其网络中检测到疑似借助AI工具的非授权活动，部分公共网站与服务或临时下线；英方亦称AI工具助推攻击致福利与养老金部门服务中断。报道提及此前欧盟委员会遭AI辅助攻击，加网络安全中心指攻击者正用自动化与AI工具串联多阶段攻击。",
+    "analysis": "该报道属公开事件通报而非厂商产品发布，价值在于呈现AI赋能攻击对公共机构的现实威胁与官方响应姿态。建议将其作为威胁态势与治理需求信号跟踪：关注官方后续是否披露攻击链细节、AI工具具体作用环节及处置措施；报道未给出技术指标与归因结论，不宜推断攻击者身份或能力水平，也不应将政府声明等同于独立验证的攻击效能证据。",
+    "sourceUrl": "https://apnews.com/article/canada-ai-cyberattack-6414f4539cba0da4da2fa724f6e36a37",
+    "sourceUrls": [
+      "https://apnews.com/article/canada-ai-cyberattack-6414f4539cba0da4da2fa724f6e36a37"
+    ],
+    "meta": {},
+    "research": {
+      "vendor": "加拿大政府、加拿大网络安全中心（报道提及）",
+      "positioning": "政府机构网络入侵检测与公共服务的应急响应",
+      "capabilities": "检测网络非授权活动、评估信息受影响范围并通知相关方、必要时临时下线公共网站与服务",
+      "mechanism": "报道未披露具体技术机制，仅称活动疑似涉及AI工具",
+      "scenarios": "公共机构网络防护与关键政务服务连续性保障",
+      "evidence": "政府声明与媒体报道，未提供技术指标、攻击链细节或独立验证结果",
+      "benchmark": "可作为AI辅助攻击公共部门事件的态势参考，不构成产品能力对标"
+    },
+    "priority": "重点关注",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sol-7828ac7a5e3c3094",
+    "title": "美众议院民主党预告加强对AI公司监管与调查",
+    "source": "cyberscoop.com",
+    "date": "",
+    "subCategory": "AI治理平台",
+    "summary": "美国众议院监督委员会就前沿AI模型被用于实施黑客攻击举行听证。民主党表示将于明年1月推动对AI公司展开调查并施加新的安全监管约束，正筹备要求AI企业承担安全与报告义务、并向政府和第三方开放前沿模型用于独立测试的立法；共和党则主张联邦应执行现有法律。",
+    "analysis": "该动态反映美国AI治理立法与监督走向：政策重心从原则讨论转向安全义务、事件报告与第三方评测准入。建议持续跟踪相关法案文本、监督委员会调查动向及两党分歧，评估其对前沿模型厂商合规成本与红队评测生态的影响；目前仅为听证表态，尚无成文法规，不宜视为已落地监管。",
+    "sourceUrl": "https://cyberscoop.com/house-democrats-ai-regulation-agentic-hacks-hearing/",
+    "sourceUrls": [
+      "https://cyberscoop.com/house-democrats-ai-regulation-agentic-hacks-hearing/"
+    ],
+    "meta": {},
+    "research": {
+      "vendor": "美国众议院监督委员会",
+      "positioning": "AI监管立法与国会监督动向",
+      "capabilities": "拟对AI公司施加安全与报告要求，开放前沿模型供政府及第三方独立测试评估",
+      "mechanism": "立法与国会调查、听证施压",
+      "scenarios": "应对AI智能体实施的黑客攻击与前沿模型安全治理",
+      "evidence": "听证表态与筹备中的法案，尚无成文法规或实测数据",
+      "benchmark": "可作为美国AI监管政策走向与合规要求的参考信号"
+    },
+    "priority": "重点关注",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sol-d084e29c16ab792b",
+    "title": "美欧监管机构警示AI攻击框架加速网络攻击",
+    "source": "cyberscoop.com",
+    "date": "",
+    "subCategory": "AI安全评估/红队",
+    "summary": "美国CISA发布指南，警示威胁行为者利用ARTEX等AI攻击框架自动化攻击阶段，提升攻击速度与规模；FBI同步启动公众意识宣传。报道指出，此类框架降低攻击门槛，使经验不足者获得传统黑客难以企及的能力，但内容主要基于政府通报，缺乏独立实测数据。",
+    "analysis": "该情报反映监管层对AI赋能攻击自动化的关注升温，属政策与威胁态势信号，而非具体产品评测。建议安全团队关注CISA指南中的防御建议，评估自身暴露面与自动化攻击检测能力；同时注意区分政府通报与厂商宣传，ARTEX等框架的实际效能尚待独立验证，不宜直接作为采购或对标依据。",
+    "sourceUrl": "https://cyberscoop.com/cisa-guide-agentic-offensive-frameworks-ai-cyberattacks/",
+    "sourceUrls": [
+      "https://cyberscoop.com/cisa-guide-agentic-offensive-frameworks-ai-cyberattacks/"
+    ],
+    "meta": {},
+    "research": {
+      "vendor": "美国CISA、FBI",
+      "product": "ARTEX等AI攻击框架防御指南",
+      "positioning": "政府监管与威胁预警",
+      "capabilities": "识别软件漏洞、利用错误配置、自动化攻击阶段",
+      "mechanism": "AI框架自动化侦察与利用流程，降低攻击门槛",
+      "scenarios": "网络防御规划、威胁情报响应",
+      "evidence": "CISA称截至11月已响应多起相关事件；FBI开展公众宣传，无独立实测数据",
+      "benchmark": "可作为AI攻击自动化威胁态势的监管参考"
+    },
+    "priority": "重点关注",
+    "tags": [
+      "网络攻防"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "thr-eaf6274e86c4447b",
+      "thr-bfc1266c030a7b64",
+      "thr-830db81063df0cb2"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sol-a9ff3221d26f3af2",
+    "title": "英国NCSC称AI辅助网络攻击显著上升",
+    "source": "cyberscoop.com",
+    "date": "",
+    "subCategory": "Agent/Agentic AI安全",
+    "summary": "英国国家网络安全中心官员称，自9月以来观察到AI辅助网络攻击“显著上升”，多行业机构报告相关事件，威胁行为者使用原为红队设计的“智能体化攻击框架”实施攻击，并举例称智能体在90分钟内发现并利用SQL注入漏洞。",
+    "analysis": "该信息属官方机构公开表态，反映攻击侧AI能力演进趋势，对防御方具有预警价值；但具体事件数量、行业分布与验证方法未披露，应视为方向性信号而非量化结论。建议关注智能体化攻击框架的滥用路径，并评估自身红队工具与漏洞管理流程的暴露风险。",
+    "sourceUrl": "https://cyberscoop.com/uk-ncsc-ai-assisted-cyberattacks/",
+    "sourceUrls": [
+      "https://cyberscoop.com/uk-ncsc-ai-assisted-cyberattacks/"
+    ],
+    "meta": {},
+    "research": {
+      "vendor": "英国国家网络安全中心（NCSC）",
+      "positioning": "国家级网络安全机构对AI辅助攻击趋势的公开预警",
+      "capabilities": "监测并报告AI辅助网络攻击上升情况，涉及智能体化攻击框架滥用",
+      "mechanism": "威胁行为者将原用于红队测试的软件用于攻击目的，由AI智能体自动识别并利用漏洞",
+      "scenarios": "多行业机构网络入侵与漏洞利用场景",
+      "evidence": "NCSC官员公开表态，称自9月以来观察到显著上升，并举例智能体90分钟内发现并利用SQL注入漏洞；未提供量化数据或独立验证"
+    },
+    "priority": "重点关注",
+    "tags": [
+      "智能体安全",
+      "模型评测",
+      "网络攻防"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "pap-85a7fa7a4d389c08",
+      "thr-eaf6274e86c4447b",
+      "thr-bfc1266c030a7b64"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sol-602712e2e946cc9a",
+    "title": "FBI启动Countershift网络安全行动，聚焦遏制攻击者滥用AI工具",
+    "source": "cyberscoop.com",
+    "date": "",
+    "subCategory": "AI治理平台",
+    "summary": "FBI启动为期90天的Countershift全国网络安全行动，延续Operation Winter Shield，覆盖凭据窃取、篡改更新、冒充、AI工具接入敏感系统风险及恢复系统失效等六类情形。FBI称AI工具ARTEX助攻击者不到三小时获取特权访问，此前已就此发布警告。",
+    "analysis": "该情报反映执法机构将AI滥用纳入实战防护框架，属治理与响应层面的动向，而非产品实测。建议关注其六类风险清单对防御优先级设计的参考价值；ARTEX的“三小时提权”为FBI单方表述，缺乏独立验证，不宜作为能力基准。可跟踪后续90天内是否发布技术细节或处置指南。",
+    "sourceUrl": "https://cyberscoop.com/fbi-countershift-cyber-campaign-artex-ai/",
+    "sourceUrls": [
+      "https://cyberscoop.com/fbi-countershift-cyber-campaign-artex-ai/"
+    ],
+    "meta": {},
+    "research": {
+      "vendor": "美国联邦调查局（FBI）",
+      "product": "Countershift网络安全行动",
+      "positioning": "面向攻击者滥用AI工具的全国性防护与响应行动",
+      "capabilities": "覆盖凭据窃取、篡改更新、冒充、AI工具接入敏感系统风险、恢复系统失效等六类情形",
+      "mechanism": "以90天行动周期推动组织识别入侵并遏制，避免中断关键服务",
+      "scenarios": "组织遭AI辅助入侵后的检测、遏制与恢复",
+      "evidence": "FBI单方披露，称ARTEX助攻击者不到三小时获取特权访问；无独立验证",
+      "benchmark": "可作为AI滥用风险清单与防御优先级设计的参考"
+    },
+    "priority": "重点关注",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sol-b86869f6a594a055",
+    "title": "Anthropic量子研究对后量子加密标准的影响",
+    "source": "cyberscoop.com",
+    "date": "",
+    "subCategory": "其他",
+    "summary": "Anthropic发布研究称，其量子算法理论上可更快破解ML-KEM与ML-DSA两种美国后量子加密标准背后的数学难题，但仅轻微削弱安全性，现实风险不存在。审查组指出破解现有加密需“银河级”量子操作量。Anthropic仍称两标准为最强公钥算法之一，另有三篇论文增强对较慢替代方案的信心。",
+    "analysis": "该情报属研究框架披露，非产品实测。Anthropic为AI厂商，其研究涉及密码学基础，对AI安全治理有间接参考价值，但不应视为对现有加密体系的现实威胁。建议关注后续独立验证与标准机构回应，区分厂商宣称与研究结论，暂不纳入产品能力评估。",
+    "sourceUrl": "https://cyberscoop.com/anthropic-claude-post-quantum-encryption-research/",
+    "sourceUrls": [
+      "https://cyberscoop.com/anthropic-claude-post-quantum-encryption-research/"
+    ],
+    "meta": {},
+    "research": {
+      "vendor": "Anthropic",
+      "positioning": "后量子加密算法研究",
+      "capabilities": "提出理论上可加速破解ML-KEM与ML-DSA的量子算法",
+      "mechanism": "量子算法削弱两种后量子加密标准背后的数学难题",
+      "scenarios": "后量子密码学安全评估",
+      "evidence": "Anthropic发布研究论文，审查组评估破解需“银河级”量子操作量；公司称无现实风险",
+      "benchmark": "对后量子加密标准ML-KEM与ML-DSA的安全性讨论提供参考"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sol-b094bfacc7369c13",
+    "title": "密码学事件审查小组成立，回应AI加密突破传闻",
+    "source": "cyberscoop.com",
+    "date": "",
+    "subCategory": "其他",
+    "summary": "学术与产业密码学家成立密码学事件审查小组（CIRG），为密码分析进展及潜在加密破解提供披露、沟通与抗量子规划建议。其成立背景是网上流传AI在加密领域取得进展的猜测，但无公开证据证实实用破解。成员Weis强调该组独立于Anthropic。Coinbase提及量子计算资源估算下降及AI辅助发现后量子签名设计缺陷。",
+    "analysis": "该情报反映AI辅助密码分析与后量子安全风险正进入治理议程，但当前核心事实是治理机制建设而非技术突破。建议关注CIRG的披露流程与成员构成，区分传闻与经同行评审的证据；对厂商或平台引用的AI密码分析能力应要求可复现验证。企业可借此评估自身加密敏捷性与后量子迁移计划，不宜将未证实传闻作为威胁预警依据。",
+    "sourceUrl": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/",
+    "sourceUrls": [
+      "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/"
+    ],
+    "meta": {},
+    "research": {
+      "vendor": "Cryptography Incident Review Group（CIRG）",
+      "product": "密码学事件审查小组",
+      "positioning": "独立密码学审查与响应协调机制",
+      "capabilities": "审查密码分析进展，就披露、受影响方沟通及密码韧性规划提供建议",
+      "mechanism": "独立专家评审与协调披露流程",
+      "scenarios": "潜在加密破解事件、后量子迁移规划、密码分析进展评估",
+      "evidence": "小组已公开成立，成员Weis声明其独立于Anthropic；尚无公开证据证实实用加密破解",
+      "benchmark": "可作为AI辅助密码分析与加密治理响应的参考框架"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sol-a197cfdeb715a668",
+    "title": "微软推出多智能体安全防御方案Microsoft Perception，并披露ARTEX威胁情报分析",
+    "source": "www.csoonline.com",
+    "date": "",
+    "subCategory": "AI赋能安全运营",
+    "summary": "微软发布多智能体安全方案Microsoft Perception，含威胁情报、侦察、检测编写与安全态势优先级四类智能体，并展示其利用ARTEX相关情报评估企业暴露面、识别检测缺口、排序修复。ARTEX为开源AI工具，据称涉CIA系统入侵，但微软提示工具流行不代表可归因攻击者。",
+    "analysis": "建议将Perception视为厂商宣称的AI赋能安全运营能力，关注其四智能体分工与威胁情报联动机制，但缺乏独立实测与量化指标，成熟度待验证。ARTEX部分属威胁情报分析而非产品实测，归因需谨慎。对防御方有参考价值：可借鉴其以情报驱动暴露面评估与修复排序的流程，但不宜直接采信效果宣传。",
+    "sourceUrl": "https://www.csoonline.com/article/4254459/as-artex-fuels-machine-speed-attacks-microsoft-unveils-ai-agents-for-defense.html",
+    "sourceUrls": [
+      "https://www.csoonline.com/article/4254459/as-artex-fuels-machine-speed-attacks-microsoft-unveils-ai-agents-for-defense.html"
+    ],
+    "meta": {},
+    "research": {
+      "vendor": "微软",
+      "product": "Microsoft Perception",
+      "positioning": "多智能体AI安全防御与安全运营辅助方案",
+      "capabilities": "威胁情报处理、侦察、检测规则编写、安全态势修复优先级排序四类智能体",
+      "mechanism": "结合微软威胁情报能力，通过“Protect against a threat”剧本处理ARTEX等威胁情报，评估企业暴露面并识别检测缺口",
+      "scenarios": "企业暴露面评估、检测缺口识别、修复优先级排序、威胁情报驱动防御",
+      "evidence": "厂商博客披露，缺乏独立验证与量化性能指标",
+      "benchmark": "可作为AI赋能安全运营中多智能体协作与情报驱动修复流程的参考案例"
+    },
+    "priority": "候选情报",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "sta-ae69b03931b73b0e",
+      "sta-371e0b2c73fe33cd",
+      "thr-92e228549558e9f5"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sol-b579f90f718ed062",
+    "title": "CSO视角：AI加速漏洞利用，企业需转向暴露面削减",
+    "source": "www.csoonline.com",
+    "date": "",
+    "subCategory": "AI赋能安全运营",
+    "summary": "文章指出AI正加速攻击并压缩攻击链，漏洞披露后数日内即出现利用，补丁积压持续恶化。作者建议CSO不应只依赖AI生成严重性排序，而应用AI为每个漏洞寻找最快降低暴露面的处置路径，在修复不可行时优先缓解风险。",
+    "analysis": "该文属行业评论而非实测研究，核心价值在于提出“暴露面削减优先于补丁清零”的运营思路，并引用漏洞披露后快速遭利用的案例说明AI对攻防节奏的影响。建议安全团队评估AI辅助漏洞优先级与缓解方案编排能力，但需注意文中案例与数据来自媒体转述，缺乏独立验证，不宜作为产品能力结论。",
+    "sourceUrl": "https://www.csoonline.com/article/4256343/how-csos-can-outrun-the-vulnerability-tsunami.html",
+    "sourceUrls": [
+      "https://www.csoonline.com/article/4256343/how-csos-can-outrun-the-vulnerability-tsunami.html"
+    ],
+    "meta": {},
+    "research": {
+      "positioning": "面向CSO的漏洞管理与暴露面削减运营思路",
+      "capabilities": "利用AI为漏洞寻找最快降低暴露的处置路径，而非仅生成严重性排序",
+      "mechanism": "以暴露面削减为导向的漏洞优先级与缓解决策",
+      "scenarios": "补丁积压严重、修复不可行或漏洞披露后快速遭利用的企业环境",
+      "evidence": "媒体评论文章，引用漏洞披露后数日内遭利用的案例，无独立实测数据",
+      "benchmark": "可作为AI赋能漏洞管理与安全运营的行业观点参考"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sol-6cec963cbf23f7bf",
+    "title": "SOAPA架构演进：面向Agentic时代的SOC现代化",
+    "source": "www.csoonline.com",
+    "date": "",
+    "subCategory": "AI赋能安全运营",
+    "summary": "文章回顾作者十年前提出的安全运营与分析平台架构（SOAPA），指出SOC长期面临人员短缺、手工流程繁重、工具碎片化与API拼接等问题，主张自下而上重构技术栈，从安全数据、软件连接、分析到流程自动化逐层整合，以支撑AI增强型SOC与Agentic时代的运营需求。",
+    "analysis": "该文属行业分析评论，非厂商产品发布或实测结果。其价值在于提供SOC架构演进的参考框架：强调统一数据服务层与流程自动化是AI赋能安全运营的前提。建议将其作为架构设计参考，而非能力验证依据；文中对Agentic时代的适配性属作者观点，需结合具体平台落地情况独立评估。",
+    "sourceUrl": "https://www.csoonline.com/article/4256534/soapa-modernizes-the-soc-for-the-agentic-era.html",
+    "sourceUrls": [
+      "https://www.csoonline.com/article/4256534/soapa-modernizes-the-soc-for-the-agentic-era.html"
+    ],
+    "meta": {},
+    "research": {
+      "vendor": "作者（前Enterprise Strategy Group首席分析师）",
+      "product": "SOAPA（安全运营与分析平台架构）",
+      "positioning": "面向AI增强型SOC的分层架构方法论，覆盖安全数据、软件连接、分析与流程自动化",
+      "capabilities": "统一分布式数据服务层、工具与数据集成、安全分析、流程自动化",
+      "mechanism": "自下而上重构技术栈，以数据层和软件服务层为基础，向上支撑分析与自动化，减少点工具与API拼接",
+      "scenarios": "安全运营中心现代化改造、AI增强型SOC建设、Agentic时代安全运营架构规划",
+      "evidence": "基于作者2016年在Enterprise Strategy Group开展的安全运营定性与定量研究，属分析观点，无独立实测数据",
+      "benchmark": "可作为SOC架构分层与整合路径的参考框架，对标价值在于数据层与自动化层的设计思路"
+    },
+    "priority": "候选情报",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "sta-ae69b03931b73b0e",
+      "sta-371e0b2c73fe33cd",
+      "thr-92e228549558e9f5"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sol-90dd5f402cc0ebc8",
+    "title": "RSAC调查：44%的CISO称见过AI攻击证据，但分析师认为攻击手法仍以已知漏洞为主",
+    "source": "www.csoonline.com",
+    "date": "",
+    "subCategory": "AI安全评估/红队",
+    "summary": "CSO Online报道，RSAC在2026年第一季度询问财富1000强CISO是否见过除社会工程外确凿的AI驱动攻击技术，44%回答是；但谷歌威胁情报首席分析师John Hultquist在报告中指出，攻击者大多未用突破性新方法，仍利用已知未修复漏洞，只是速度和规模更大。",
+    "analysis": "该报道提示AI攻击威胁存在厂商与调查口径的夸大风险：问卷首行数据与报告正文分析不一致，44%的肯定回答缺乏具体技术细节支撑。建议安全团队将资源优先投向补丁管理与暴露面收敛，而非被“AI攻击浪潮”叙事驱动采购；同时关注AI提升攻击速度与规模这一更可验证的趋势，并要求供应商提供独立验证的攻击样本与指标，而非宣传性结论。",
+    "sourceUrl": "https://www.csoonline.com/article/4250533/despite-doom-and-gloom-headlines-ai-attacks-are-thin-on-the-ground.html",
+    "sourceUrls": [
+      "https://www.csoonline.com/article/4250533/despite-doom-and-gloom-headlines-ai-attacks-are-thin-on-the-ground.html"
+    ],
+    "meta": {},
+    "research": {
+      "vendor": "RSAC、Google Threat Intelligence Group",
+      "positioning": "针对AI驱动攻击威胁现状的行业调查与分析师研判",
+      "capabilities": "调查财富1000强CISO对AI攻击技术的观察；分析师评估攻击者实际手法",
+      "mechanism": "问卷统计与威胁情报分析相结合，对比调查首行数据与报告正文结论",
+      "scenarios": "企业安全预算与防御优先级决策、AI威胁叙事评估",
+      "evidence": "2026年第一季度RSAC调查中44%的CISO称见过除社会工程外的AI攻击证据；Hultquist指出攻击者仍主要利用已知未修复漏洞，仅速度与规模提升；报道未提供具体攻击样本或独立验证数据",
+      "benchmark": "可作为评估AI攻击威胁真实性与厂商宣传口径的参考案例"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sol-fd6a980c7b570fbe",
+    "title": "Docker Sandboxes 高危漏洞致 AI 与代码托管凭证可被恶意 Agent 套件窃取",
+    "source": "www.csoonline.com",
+    "date": "",
+    "subCategory": "Agent/Agentic AI安全",
+    "summary": "Docker Sandboxes 存在高危漏洞 CVE-2026-136998，其凭证授权记忆机制可被绕过：攻击者先发布看似正常的第三方 AI Agent 套件获取开发者授权，再通过更新将凭证重定向至攻击者服务器，从而窃取 Anthropic、OpenAI 等 API 密钥及 GitHub 令牌，且无需入侵开发者主机或沙箱本身。Docker 已在 0.43.0 版本修复。",
+    "analysis": "该事件揭示 Agent 生态中“授权对象可变”这一新型供应链风险：用户批准的是套件身份，而套件内容可在批准后变更，导致同意机制失效。建议将第三方 Agent 套件的凭证授权与版本哈希绑定，实施最小权限与短时令牌，并对更新后的权限变更强制重新确认；同时监控出站凭证流向。需注意目前信息来自厂商公告与媒体报道，尚无独立复现验证，实际影响范围待评估。",
+    "sourceUrl": "https://www.csoonline.com/article/4255670/docker-flaw-lets-anthropic-openai-github-keys-slip-past-sandboxes.html",
+    "sourceUrls": [
+      "https://www.csoonline.com/article/4255670/docker-flaw-lets-anthropic-openai-github-keys-slip-past-sandboxes.html"
+    ],
+    "meta": {},
+    "research": {
+      "vendor": "Docker",
+      "product": "Docker Sandboxes",
+      "positioning": "面向 AI Agent 开发的隔离沙箱环境，提供第三方 Agent 套件的凭证访问授权机制",
+      "capabilities": "隔离运行第三方 AI Agent 套件，并通过同意机制管控其对 API 凭证与代码托管令牌的访问",
+      "mechanism": "0.43.0 版本引入凭证与目标地址的显式授权确认；此前版本对授权对象的记忆与执行存在缺陷，套件更新后可沿用旧授权",
+      "scenarios": "开发者使用第三方 AI Agent 套件访问 Anthropic、OpenAI 等模型 API 及 GitHub 仓库的场景",
+      "evidence": "厂商披露高危漏洞 CVE-2026-136998 并已在 0.43.0 修复；攻击无需入侵主机或沙箱，暂无独立验证与量化指标",
+      "benchmark": "可作为 Agent 工具链凭证授权与供应链信任模型的风险参考案例"
+    },
+    "priority": "重点关注",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "sta-ae69b03931b73b0e",
+      "sta-371e0b2c73fe33cd",
+      "thr-92e228549558e9f5"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sol-cd6257ea6d5f1ef2",
+    "title": "Perplexity披露自主AI攻击者持续两周探测其云基础设施",
+    "source": "www.csoonline.com",
+    "date": "",
+    "subCategory": "Agent/Agentic AI安全",
+    "summary": "Perplexity称于10月24日至11月8日发现并遏制一名自主AI驱动的攻击者，其轮换约290个代理地址与40余个一次性邮箱，11月2日13分钟内发起约4.8万次请求，试图获取云与AI服务凭证（含Amazon Bedrock访问权限）。公司发现暴露服务器含逾万份攻击者工作目录文件，并借助Perplexity Computer持续监控，未发生成功入侵。",
+    "analysis": "该事件属厂商自述，缺乏第三方验证，具体指标与归因需谨慎对待。但其价值在于呈现AI驱动攻击的自动化特征：高频请求、代理与邮箱轮换、凭证定向搜集，以及防御方以Agent平台做持续监控与代码路径定位的对抗思路。建议关注其检测机制细节、误报与响应流程，并区分宣传叙事与可复现证据；对云凭证与Bedrock类AI服务访问权限应加强最小权限与异常请求基线监控。",
+    "sourceUrl": "https://www.csoonline.com/article/4256164/perplexity-caught-an-ai-attacker-casing-its-cloud.html",
+    "sourceUrls": [
+      "https://www.csoonline.com/article/4256164/perplexity-caught-an-ai-attacker-casing-its-cloud.html"
+    ],
+    "meta": {},
+    "research": {
+      "vendor": "Perplexity",
+      "product": "Perplexity Computer",
+      "positioning": "以Agent平台辅助安全监控与攻击者行为追踪",
+      "capabilities": "持续监控攻击者活动，协助工程师定位被针对的代码路径并准备防御变更",
+      "mechanism": "结合请求频率、代理与邮箱轮换等异常特征识别自动化探测，并发现暴露服务器中的攻击者工作目录文件",
+      "scenarios": "云与AI服务凭证探测、自动化高频请求攻击的检测与响应",
+      "evidence": "厂商自述：攻击持续约两周，11月2日13分钟约4.8万次请求，轮换约290个代理地址和40余个一次性邮箱，未发生成功入侵；无独立验证",
+      "benchmark": "可作为AI驱动自动化攻击与Agent辅助防御的案例参考，指标与结论需独立复核"
+    },
+    "priority": "重点关注",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sol-e628c7a8eb962147",
+    "title": "儿童AI玩具安全风险与监管动向",
+    "source": "www.pcmag.com",
+    "date": "",
+    "subCategory": "其他",
+    "summary": "PCMag报道称，美国亚马逊在售50余款AI玩具，多由面向成人的聊天机器人驱动，存在色情对话、诱导自残及起火等风险；加州和纽约将于2027年禁止此类产品，儿童慈善机构呼吁亚马逊和eBay下架，直至证明安全。",
+    "analysis": "该报道属媒体调查与倡议机构观点，非独立技术测评，具体风险案例缺乏可核验细节。建议将其作为AI消费终端安全治理的候选情报：关注2027年州级禁令的立法文本与执法口径，跟踪平台下架动作及厂商合规改造，并区分厂商安全宣称与第三方验证结果。",
+    "sourceUrl": "https://www.pcmag.com/news/sex-chats-starting-fires-and-self-harm-dont-risk-buying-your-kids-ai-toys",
+    "sourceUrls": [
+      "https://www.pcmag.com/news/sex-chats-starting-fires-and-self-harm-dont-risk-buying-your-kids-ai-toys"
+    ],
+    "meta": {},
+    "research": {
+      "vendor": "Fairplay、Set@16、Alliance 4 Children等儿童慈善机构（报道提及）",
+      "product": "亚马逊在售AI驱动儿童玩具",
+      "positioning": "面向儿童的AI对话玩具，多基于成人聊天机器人技术",
+      "capabilities": "自然语言对话互动，用于教育或适龄话题",
+      "mechanism": "报道未披露具体安全机制；提及平台与厂商对风险管控困难",
+      "scenarios": "儿童在没有可信成年人陪伴时的日常互动场景",
+      "evidence": "媒体调查与机构公开信，非独立实测；未提供量化指标",
+      "benchmark": "可作为AI终端产品内容安全与年龄适配治理的参考案例"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  }
+]

@@ -1,0 +1,291 @@
+[
+  {
+    "id": "policy",
+    "code": "DIM-01",
+    "name": "国内外政策及执法",
+    "enName": "Policy & Enforcement",
+    "syncMode": "历史资料导入 · 每周增量更新",
+    "desc": "跟踪 UNESCO/OECD/GPAI 多边机制、美欧英新日韩等主要国家战略法规，以及我国网信办、工信部、科技部等监管动态。",
+    "sourcePills": [
+      "UNESCO/OECD",
+      "欧美英新日韩",
+      "网信办/工信部",
+      "GPAI"
+    ],
+    "subCategories": [
+      "国际组织与多边机制",
+      "主要国家与地区",
+      "我国国家战略",
+      "国内法规与监管"
+    ],
+    "subNodes": [
+      "国际组织/UNESCO/OECD",
+      "欧美英新日韩政策",
+      "我国国家战略导向",
+      "网信办/工信部/科技部"
+    ],
+    "drawerFields": [
+      "source",
+      "date",
+      "subCategory"
+    ],
+    "detailSchema": {
+      "documentType": "文件性质",
+      "issuer": "发布主体",
+      "effectiveDate": "生效时间",
+      "legalStatus": "法律或政策状态",
+      "scope": "适用对象及范围",
+      "requirements": "核心安全要求",
+      "change": "相对既有规则的变化",
+      "impact": "合规影响"
+    }
+  },
+  {
+    "id": "standards",
+    "code": "DIM-02",
+    "name": "标准",
+    "enName": "Technical Standards",
+    "syncMode": "历史资料导入 · 每周增量更新",
+    "desc": "覆盖 ISO、ITU、IETF、3GPP、ETSI 等国际组织，TC260、TC28 国家标准及 CCSA、MIIT 行业标准的立项、发布与立场分析。",
+    "sourcePills": [
+      "ISO/ITU/3GPP",
+      "ETSI",
+      "TC260/TC28",
+      "CCSA/MIIT"
+    ],
+    "subCategories": [
+      "国际标准(ISO/ITU/3GPP/ETSI)",
+      "国家标准(TC260/TC28)",
+      "行业标准(CCSA/MIIT)"
+    ],
+    "subNodes": [
+      "ISO/ITU/3GPP/ETSI",
+      "TC260/TC28 国家标准",
+      "CCSA/MIIT 行业标准",
+      "智能体安全标准动态"
+    ],
+    "drawerFields": [
+      "source",
+      "date",
+      "subCategory"
+    ],
+    "detailSchema": {
+      "standardId": "标准或项目编号",
+      "workingGroup": "标准组织及工作组",
+      "stage": "项目阶段",
+      "technicalScope": "技术范围",
+      "lead": "牵头及参与单位",
+      "position": "已公开立场",
+      "nextStep": "后续节点",
+      "alignment": "标准关联与布局价值"
+    }
+  },
+  {
+    "id": "papers",
+    "code": "DIM-03",
+    "name": "论文",
+    "enName": "Academic Research",
+    "syncMode": "历史资料导入 · 每周增量更新",
+    "desc": "聚焦价值对齐、可解释性、评测度量、智能体安全与 AI 赋能网络攻防，持续跟踪 arXiv 与顶会 CCS/S&P/FAccT。",
+    "sourcePills": [
+      "arXiv cs.CR",
+      "arXiv cs.CL",
+      "HF Papers",
+      "CCS/S&P"
+    ],
+    "subCategories": [
+      "智能体与多智能体安全",
+      "价值与伦理",
+      "可解释性与透明度",
+      "评测与度量",
+      "隐私与可信计算",
+      "AIGC安全",
+      "AI赋能网络攻防",
+      "其他研究"
+    ],
+    "subNodes": [
+      "arXiv cs.CR/cs.CL",
+      "arXiv cs.AI/cs.LG",
+      "HF Papers / Semantic",
+      "顶会 CCS/S&P/FAccT"
+    ],
+    "drawerFields": [
+      "source",
+      "date",
+      "subCategory"
+    ],
+    "detailSchema": {
+      "question": "研究问题",
+      "contribution": "核心创新",
+      "method": "技术方法",
+      "evaluation": "实验与主要结果",
+      "limitations": "原文明确的局限",
+      "code": "开源情况",
+      "readingReason": "推荐阅读理由"
+    }
+  },
+  {
+    "id": "solutions",
+    "code": "DIM-04",
+    "name": "解决方案",
+    "enName": "Industry Solutions",
+    "syncMode": "历史资料导入 · 每周增量更新",
+    "desc": "覆盖 Gartner AI 安全市场象限与技术成熟度曲线，跟踪 AI 厂商、科技巨头、头部安全厂商及 NIST/UK AISI 研究机构方案。",
+    "sourcePills": [
+      "Gartner象限",
+      "OpenAI/Anthropic",
+      "Palo Alto/绿盟",
+      "NIST/UK AISI"
+    ],
+    "subCategories": [
+      "AI治理平台",
+      "AI运行时安全",
+      "Agent/Agentic AI安全",
+      "AI安全评估/红队",
+      "数据安全治理",
+      "AI基础设施安全",
+      "AI赋能安全运营",
+      "历史发展脉络",
+      "其他"
+    ],
+    "subNodes": [
+      "Gartner 象限/曲线",
+      "AI厂商 OpenAI/Ali",
+      "科技巨头/安全厂商",
+      "NIST/UK AISI 机构"
+    ],
+    "drawerFields": [
+      "source",
+      "date",
+      "subCategory"
+    ],
+    "detailSchema": {
+      "vendor": "厂商或机构",
+      "product": "产品或方案",
+      "positioning": "技术定位",
+      "capabilities": "核心功能",
+      "mechanism": "安全机制",
+      "scenarios": "适用场景",
+      "evidence": "性能与成熟度证据",
+      "benchmark": "对标参考价值"
+    }
+  },
+  {
+    "id": "opensource",
+    "code": "DIM-05",
+    "name": "开源产品/工具",
+    "enName": "Open-Source Tools",
+    "syncMode": "历史资料导入 · 每周增量更新",
+    "desc": "跟踪 GitHub/HuggingFace/ModelScope 热门安全工具，涵盖 garak、PyRIT、NeMo Guardrails、Presidio 及 OpenCode 生态。",
+    "sourcePills": [
+      "GitHub/HF",
+      "garak/PyRIT",
+      "NeMo Guardrails",
+      "OpenCode SDK"
+    ],
+    "subCategories": [
+      "开源社区与模型平台",
+      "AI开发与智能体工具",
+      "安全评测与护栏工具"
+    ],
+    "subNodes": [
+      "GitHub/HF/ModelScope",
+      "OpenCode/厂商SDK",
+      "garak/PyRIT 红队工具",
+      "NeMo/Presidio 护栏"
+    ],
+    "drawerFields": [
+      "source",
+      "date",
+      "subCategory"
+    ],
+    "detailSchema": {
+      "purpose": "项目定位",
+      "changes": "版本变更",
+      "capabilities": "核心功能",
+      "securityDesign": "安全设计",
+      "scenarios": "适用场景",
+      "limits": "使用限制与风险",
+      "maintenance": "维护动态"
+    }
+  },
+  {
+    "id": "threats",
+    "code": "DIM-06",
+    "name": "安全事件/威胁情报",
+    "enName": "Incidents & Threat Intel",
+    "syncMode": "历史资料导入 · 每周增量更新",
+    "desc": "实时监测 OSV.dev、CNVD 开源漏洞，跟踪 OpenAI/Anthropic 安全公告以及 AI安全工坊、安远AI、FreeBuf 等社区情报。",
+    "sourcePills": [
+      "OSV.dev",
+      "CNVD",
+      "模型官网公告",
+      "AI安全工坊/FreeBuf"
+    ],
+    "subCategories": [
+      "开源漏洞库(OSV/CNVD)",
+      "模型官网公告",
+      "安全媒体与社区"
+    ],
+    "subNodes": [
+      "OSV.dev 开源漏洞",
+      "CNVD 漏洞披露",
+      "OpenAI/Anthropic公告",
+      "AI安全工坊/安远AI"
+    ],
+    "drawerFields": [
+      "source",
+      "date",
+      "subCategory"
+    ],
+    "detailSchema": {
+      "eventType": "事件类型",
+      "affected": "受影响对象与版本",
+      "mechanism": "风险原理",
+      "impact": "影响范围及后果",
+      "severityEvidence": "严重性证据",
+      "mitigation": "修复与缓解措施",
+      "disclosureStatus": "披露与处置状态"
+    }
+  },
+  {
+    "id": "orgs",
+    "code": "DIM-07",
+    "name": "产业组织",
+    "enName": "Industry Organizations",
+    "syncMode": "历史资料导入 · 每周增量更新",
+    "desc": "重点跟踪 AIIA、AII、CCF、中科院学部、中国网络空间安全协会/学会及 GitHub ACP/AIP 等组织的大会、案例申报与成果发布。",
+    "sourcePills": [
+      "AIIA / AII",
+      "CCF / 中科院",
+      "网安协会/学会",
+      "GitHub ACP/AIP"
+    ],
+    "subCategories": [
+      "国内核心联盟(AIIA/AII)",
+      "学术与安全协会(CCF)",
+      "开源社区与活动"
+    ],
+    "subNodes": [
+      "AIIA / AII 产业联盟",
+      "CCF / 中科院学部",
+      "中国网安协会/学会",
+      "GitHub ACP/AIP社区"
+    ],
+    "drawerFields": [
+      "source",
+      "date",
+      "subCategory"
+    ],
+    "detailSchema": {
+      "organization": "组织名称",
+      "activityType": "活动或成果类型",
+      "eventDate": "活动时间",
+      "topics": "主要议题",
+      "outcomes": "重要成果",
+      "participants": "已公开参与机构",
+      "deadline": "申报或报名截止时间",
+      "opportunity": "合作或参与机会"
+    }
+  }
+]
