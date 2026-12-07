@@ -1,2 +1,2 @@
 import {card} from './shared.js';
-export default i=>card(i,'开源协议','license');
+export default i=>card(i,'项目定位','purpose');
