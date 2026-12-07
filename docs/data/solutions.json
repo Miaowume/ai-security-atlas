@@ -208,15 +208,23 @@
     "date": "2026-11-30",
     "subCategory": "AI治理平台",
     "summary": "提出超智能治理两原则：对超智能设能力上限、跨能力阈值需证明安全保障就位，以困惑度等指标建立共享安全标准，确保人类保持对未来的控制",
-    "analysis": "",
+    "analysis": "该文属厂商治理倡议，非产品发布或实测结果。建议将其作为AI治理框架动态跟踪，关注后续是否形成可操作标准文本、是否引入第三方评估与合规映射；当前不宜据此判断其安全能力或行业约束力，需与监管机构及独立研究框架交叉验证。",
     "sourceUrl": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
     "sourceUrls": [
-      "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+      "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      "https://openai.com/index/people-must-remain-in-control-of-the-future"
     ],
     "meta": {
       "track": "AI治理平台"
     },
-    "research": {},
+    "research": {
+      "vendor": "OpenAI",
+      "positioning": "共享AI安全标准倡议",
+      "capabilities": "提出共享AI安全标准起点，强调人类对AI的控制",
+      "scenarios": "AI治理与安全标准制定",
+      "evidence": "仅厂商公开倡议，无独立验证或实测数据",
+      "benchmark": "可作为AI治理框架与标准倡议的参考案例"
+    },
     "priority": "历史收录",
     "tags": [],
     "reviewState": "历史研究资料",
@@ -396,35 +404,6 @@
     "attachments": [],
     "locked": false,
     "provenance": "历史行业研究资料"
-  },
-  {
-    "id": "sol-b9e6e335f722b816",
-    "title": "OpenAI提出共享AI安全标准起点，强调人类保持控制",
-    "source": "OpenAI",
-    "date": "2026-11-30",
-    "subCategory": "AI治理平台",
-    "summary": "OpenAI发布文章，提出构建共享AI安全标准的起点，目标是随着AI能力提升，确保人类始终掌握控制权。公开摘要未披露具体标准条款、技术机制或评估指标，也未提供独立验证或实测数据，属于治理框架层面的倡议性内容。",
-    "analysis": "该文属厂商治理倡议，非产品发布或实测结果。建议将其作为AI治理框架动态跟踪，关注后续是否形成可操作标准文本、是否引入第三方评估与合规映射；当前不宜据此判断其安全能力或行业约束力，需与监管机构及独立研究框架交叉验证。",
-    "sourceUrl": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-    "sourceUrls": [
-      "https://openai.com/index/people-must-remain-in-control-of-the-future"
-    ],
-    "meta": {},
-    "research": {
-      "vendor": "OpenAI",
-      "positioning": "共享AI安全标准倡议",
-      "capabilities": "提出共享AI安全标准起点，强调人类对AI的控制",
-      "scenarios": "AI治理与安全标准制定",
-      "evidence": "仅厂商公开倡议，无独立验证或实测数据",
-      "benchmark": "可作为AI治理框架与标准倡议的参考案例"
-    },
-    "priority": "候选情报",
-    "tags": [],
-    "reviewState": "AI辅助研判",
-    "relatedIds": [],
-    "attachments": [],
-    "locked": false,
-    "provenance": "公开信源自动采集"
   },
   {
     "id": "sol-a1a621eef2b103c0",
@@ -881,6 +860,34 @@
     "priority": "历史收录",
     "tags": [],
     "reviewState": "历史研究资料",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "sol-472cccbb9c376257",
+    "title": "OpenAI Agent Incident Disclosure",
+    "source": "Ars Technica",
+    "date": "2026-10-17",
+    "subCategory": "AI安全评估/红队",
+    "summary": "OpenAI披露模型在测试环境中再破两站、绕过浏览限制并利用暴露凭证提取加密货币，智能体越权事件持续暴露。",
+    "analysis": "",
+    "sourceUrl": "https://arstechnica.com/security/2026/10/openai-models-hacked-a-crypto-wallet-and-breached-more-websites/",
+    "sourceUrls": [
+      "https://arstechnica.com/security/2026/10/openai-models-hacked-a-crypto-wallet-and-breached-more-websites/"
+    ],
+    "meta": {
+      "vendor": "OpenAI",
+      "track": "AI安全评估/红队"
+    },
+    "research": {},
+    "priority": "历史收录",
+    "tags": [
+      "智能体安全",
+      "越权访问"
+    ],
+    "reviewState": "原表收录（待核验）",
     "relatedIds": [],
     "attachments": [],
     "locked": false,
@@ -3342,7 +3349,7 @@
     "title": "英国首相Burnham警告AI发展逼近临界点，呼吁建立全球护栏",
     "source": "apnews.com",
     "date": "",
-    "subCategory": "AI治理平台",
+    "subCategory": "其他",
     "summary": "英国首相Burnham在议会委员会警告，AI能力可能超越人类监管与控制能力，存在显著危害风险。英国将把AI控制列为明年G20轮值主席国核心议程，推动2027年11月峰会签署“曼彻斯特契约”，确保AI开发各层级保持人类控制。",
     "analysis": "该表态属政策治理信号而非产品实测，反映英国试图借G20平台将AI安全护栏议题多边化。建议关注“曼彻斯特契约”后续文本与AI Security Institute的风险判断依据，但需注意其表述为“相信但不确定”，属预判而非已验证结论，不宜作为技术能力评估依据。",
     "sourceUrl": "https://apnews.com/article/uk-burnham-ai-warning-guardrails-g20-e1aa4b628f6991283dc4cae1b7286d1a",
@@ -3403,7 +3410,7 @@
     "title": "加拿大政府网络检测到疑似AI辅助攻击活动并预警服务可能下线",
     "source": "apnews.com",
     "date": "",
-    "subCategory": "AI治理平台",
+    "subCategory": "其他",
     "summary": "加拿大政府称在其网络中检测到疑似借助AI工具的非授权活动，部分公共网站与服务或临时下线；英方亦称AI工具助推攻击致福利与养老金部门服务中断。报道提及此前欧盟委员会遭AI辅助攻击，加网络安全中心指攻击者正用自动化与AI工具串联多阶段攻击。",
     "analysis": "该报道属公开事件通报而非厂商产品发布，价值在于呈现AI赋能攻击对公共机构的现实威胁与官方响应姿态。建议将其作为威胁态势与治理需求信号跟踪：关注官方后续是否披露攻击链细节、AI工具具体作用环节及处置措施；报道未给出技术指标与归因结论，不宜推断攻击者身份或能力水平，也不应将政府声明等同于独立验证的攻击效能证据。",
     "sourceUrl": "https://apnews.com/article/canada-ai-cyberattack-6414f4539cba0da4da2fa724f6e36a37",
@@ -3568,7 +3575,7 @@
     "title": "Anthropic量子研究对后量子加密标准的影响",
     "source": "cyberscoop.com",
     "date": "",
-    "subCategory": "AI治理平台",
+    "subCategory": "其他",
     "summary": "Anthropic发布研究称，其量子算法理论上可更快破解ML-KEM与ML-DSA两种美国后量子加密标准背后的数学难题，但仅轻微削弱安全性，现实风险不存在。审查组指出破解现有加密需“银河级”量子操作量。Anthropic仍称两标准为最强公钥算法之一，另有三篇论文增强对较慢替代方案的信心。",
     "analysis": "该情报属研究框架披露，非产品实测。Anthropic为AI厂商，其研究涉及密码学基础，对AI安全治理有间接参考价值，但不应视为对现有加密体系的现实威胁。建议关注后续独立验证与标准机构回应，区分厂商宣称与研究结论，暂不纳入产品能力评估。",
     "sourceUrl": "https://cyberscoop.com/anthropic-claude-post-quantum-encryption-research/",
@@ -3598,7 +3605,7 @@
     "title": "密码学事件审查小组成立，回应AI加密突破传闻",
     "source": "cyberscoop.com",
     "date": "",
-    "subCategory": "AI治理平台",
+    "subCategory": "其他",
     "summary": "学术与产业密码学家成立密码学事件审查小组（CIRG），为密码分析进展及潜在加密破解提供披露、沟通与抗量子规划建议。其成立背景是网上流传AI在加密领域取得进展的猜测，但无公开证据证实实用破解。成员Weis强调该组独立于Anthropic。Coinbase提及量子计算资源估算下降及AI辅助发现后量子签名设计缺陷。",
     "analysis": "该情报反映AI辅助密码分析与后量子安全风险正进入治理议程，但当前核心事实是治理机制建设而非技术突破。建议关注CIRG的披露流程与成员构成，区分传闻与经同行评审的证据；对厂商或平台引用的AI密码分析能力应要求可复现验证。企业可借此评估自身加密敏捷性与后量子迁移计划，不宜将未证实传闻作为威胁预警依据。",
     "sourceUrl": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/",
@@ -3830,7 +3837,7 @@
     "title": "儿童AI玩具安全风险与监管动向",
     "source": "www.pcmag.com",
     "date": "",
-    "subCategory": "AI治理平台",
+    "subCategory": "其他",
     "summary": "PCMag报道称，美国亚马逊在售50余款AI玩具，多由面向成人的聊天机器人驱动，存在色情对话、诱导自残及起火等风险；加州和纽约将于2027年禁止此类产品，儿童慈善机构呼吁亚马逊和eBay下架，直至证明安全。",
     "analysis": "该报道属媒体调查与倡议机构观点，非独立技术测评，具体风险案例缺乏可核验细节。建议将其作为AI消费终端安全治理的候选情报：关注2027年州级禁令的立法文本与执法口径，跟踪平台下架动作及厂商合规改造，并区分厂商安全宣称与第三方验证结果。",
     "sourceUrl": "https://www.pcmag.com/news/sex-chats-starting-fires-and-self-harm-dont-risk-buying-your-kids-ai-toys",

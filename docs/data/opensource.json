@@ -4,7 +4,7 @@
     "title": "NVIDIA garak v0.18.0 发布：意图探测扩展与风险分类映射",
     "source": "NVIDIA/garak",
     "date": "2026-12-04",
-    "subCategory": "AI安全评测与红队",
+    "subCategory": "安全评测与护栏工具",
     "summary": "NVIDIA开源LLM漏洞扫描器garak发布v0.18.0，默认探测集转向基于技术与意图的探测，新增企业风险管理分类标签、PDF隐藏文本注入、文本转音频探测等能力，并修复多项探测器与并发日志问题。",
     "analysis": "建议安全评测团队关注默认活跃探测集变更：升级后扫描覆盖面与结果口径可能变化，需在自有目标上复评并显式启用旧探测。新增意图探测与风险分类映射利于对齐企业模型风险管理框架，但默认探测调整可能带来误报或漏报波动，建议先在测试环境对比v0.17.1基线。",
     "sourceUrl": "https://github.com/NVIDIA/garak/releases/tag/v0.18.0",
@@ -38,7 +38,7 @@
     "title": "anomalyco/opencode v2.4.4 版本发布",
     "source": "anomalyco/opencode",
     "date": "2026-12-03",
-    "subCategory": "AI开发与智能体运行时",
+    "subCategory": "AI开发与智能体工具",
     "summary": "开源AI编码工具opencode发布v2.4.4，新增HTTP钩子自定义模型响应、会话ID跳转与深链接、弹出式设置窗口等功能；强化shell拒绝策略提示、工作区沙箱隔离与路径大小写处理，修复权限拒绝原因透传、MCP重连重试及内容过滤重试等问题。",
     "analysis": "建议关注该版本的安全相关变更：插件可通过session.http.request钩子直接应答模型HTTP请求，虽便于自定义网关与请求拦截，但也扩大了插件对模型通信链路的控制面，需评估插件信任边界；新增experimental.tool.auto与experimental.permission.save托管策略动作，并对不可解析shell命令强制提示，配合shell拒绝策略可降低命令注入风险；工作区沙箱约束收紧与按操作系统路径大小写处理有助于防止越权访问。另修复权限拒绝原因经工具错误包装丢失、execute.after钩子替换工具错误等问题，建议升级并复核插件与权限策略配置。",
     "sourceUrl": "https://github.com/anomalyco/opencode/releases/tag/v2.4.4",
@@ -78,7 +78,7 @@
     "title": "anomalyco/opencode v2.4.3 版本发布",
     "source": "anomalyco/opencode",
     "date": "2026-11-29",
-    "subCategory": "AI开发与智能体运行时",
+    "subCategory": "AI开发与智能体工具",
     "summary": "开源AI编码工具opencode发布v2.4.3，桌面端新增自动化任务管理视图、11款主题及WCAG 2.2对比度校准、OpenMono默认字体；核心修复MCP OAuth与连接池、ACP多项问题、CLI运行时边界；TUI新增会话内查找实验功能。",
     "analysis": "建议关注该版本的安全相关变更：MCP技能加载新增按版本审批提示、opencode://深链打开项目前需确认并拒绝相对路径与网络共享及控制字符、无效service.json保护等，均属攻击面收敛的积极信号。但自动化任务可定时唤醒会话、后台常驻与退出时自动更新等默认行为需评估权限边界与供应链风险。建议在测试环境验证MCP OAuth令牌刷新与连接池共享是否引入凭据跨配置泄露，并核查深链确认机制是否可被绕过。",
     "sourceUrl": "https://github.com/anomalyco/opencode/releases/tag/v2.4.3",
@@ -118,7 +118,7 @@
     "title": "anomalyco/opencode v2.4.2 发布：Web 抓取授权范围收紧与自动化执行修复",
     "source": "anomalyco/opencode",
     "date": "2026-11-26",
-    "subCategory": "AI开发与智能体运行时",
+    "subCategory": "AI开发与智能体工具",
     "summary": "开源 AI 编程智能体 opencode 发布 v2.4.2，新增 GPT-6.2 系统提示词，收紧 Web 抓取“始终允许”授权为仅限单站点，修复自动化失败后仍按计划运行、超时 shell 命令转后台、批量拒绝后工具仍可见等权限与执行问题，并改进桌面端增量更新与 TUI 稳定性。",
     "analysis": "建议安全团队关注三点：一是 Web 抓取授权粒度由全 URL 收窄为单站点，属权限最小化改进，但历史已保存授权不回溯，需提示用户复核既有审批；二是自动化失败后继续调度、超时命令转后台等行为变更影响无人值守场景的可控性，建议在受控环境验证；三是工具可见性修复涉及拒绝策略叠加，应回归测试护栏配置。整体为常规迭代，无高危漏洞披露。",
     "sourceUrl": "https://github.com/anomalyco/opencode/releases/tag/v2.4.2",
@@ -156,10 +156,10 @@
   {
     "id": "ope-145e753bf2b415ca",
     "title": "OpenCode",
-    "source": "anomalyco/opencode\n（旧仓 opencode-ai/opencode 为 Charm 的 Go 版，非本项目）",
+    "source": "anomalyco/opencode",
     "date": "",
-    "subCategory": "AI开发与智能体运行时",
-    "summary": "类别：开发工具（智能体运行时）\n仓库：anomalyco/opencode\n（旧仓 opencode-ai/opencode 为 Charm 的 Go 版，非本项目）\n协议：MIT\n热度与项目状态：GitHub Star 约21.4万\nFork 近3万\n贡献者 950+\n月活开发者 1600万+\n状态：高活跃，2.0重构中\n2.0转Node.js/Elect…",
+    "subCategory": "AI开发与智能体工具",
+    "summary": "终端AI编程智能体运行时，支持75+模型提供商、Build/Plan双模式和子Agent编排，并提供MCP工具与插件扩展能力。",
     "analysis": "",
     "sourceUrl": "https://github.com/anomalyco/opencode",
     "sourceUrls": [
@@ -167,10 +167,20 @@
     ],
     "meta": {
       "license": "MIT",
-      "stars": "GitHub Star 约21.4万\nFork 近3万\n贡献者 950+\n月活开发者 1600万+\n状态：高活跃，2.0重构中\n2.0转Node.js/Electron，1.x插件全废\n更新不再自动安装，需手动升级",
-      "version": "原表未注明"
+      "stars": "GitHub Star 约21.4万；Fork近3万；贡献者950+；月活开发者约1600万",
+      "version": "2.0重构中",
+      "repository": "anomalyco/opencode"
     },
-    "research": {},
+    "research": {
+      "purpose": "终端AI编程智能体运行时，为开发者提供模型接入、任务规划、代码编辑与工具执行能力",
+      "changes": "2.0转向Node.js/Electron；1.x插件不再兼容；更新不再自动安装，需手动升级",
+      "capabilities": "支持75+模型提供商（Anthropic、OpenAI、Gemini、DeepSeek及本地Ollama）；提供Build（全权限）/Plan（只读）双模式，支持子Agent编排；可与Vercel AI SDK集成作为沙箱内Agent运行时",
+      "securityDesign": "通过glob规则细粒度控制bash/edit/read权限，规则采用last-match-wins，默认拒绝.env访问；MCP工具受权限模型约束并需执行前批准；yolo模式可自动批准权限、跳过人工确认；未发现内置提示注入/越狱防护",
+      "scenarios": "终端AI编程、智能体开发与运行时集成、多模型接入和工具调用",
+      "limits": "yolo模式会跳过人工确认；凭证以自带Key模式存于Console workspace；2.0插件API重写后旧插件不可用，新V2插件权限边界仍需评估",
+      "maintenance": "MIT许可；GitHub Star约21.4万、Fork近3万、贡献者950+，项目活跃并处于2.0重构阶段",
+      "securityEvents": "密钥泄露（2026-10，约1.4% Console用户，旧系统停用失控，OpenAI/Anthropic/Google Key暴露，有人被刷$400+，官方联合厂商吊销）；CVE-2026-64651（沙箱授权绕过，@ai-sdk/harness-opencode <1.0.28，Linux沙箱内不可信代码可绕过模型授权调用宿主工具，1.0.28修复）；插件供应链风险（2.0插件API重写，旧插件全废，新V2插件权限边界待评估）"
+    },
     "priority": "历史收录",
     "tags": [
       "智能体安全"
@@ -188,10 +198,10 @@
   {
     "id": "ope-03edd3c37a90c7c8",
     "title": "garak",
-    "source": "NVIDIA/garak（GitHub，Apache-2.0）",
+    "source": "NVIDIA/garak",
     "date": "",
-    "subCategory": "AI安全评测与红队",
-    "summary": "类别：安全专项（LLM漏洞扫描/红队评测）\n仓库：NVIDIA/garak（GitHub，Apache-2.0）\n协议：Apache-2.0\n热度与项目状态：GitHub Star 约4.5k\\n状态：高活跃，NVIDIA维护\\n持续新增probe与detector\\n支持OpenAI/HuggingFace/Bedrock/NIM/任意REST端点\n使用场…",
+    "subCategory": "安全评测与护栏工具",
+    "summary": "NVIDIA开源LLM漏洞扫描与红队评测框架，通过可扩展的probe和detector探测越狱、提示注入、护栏绕过、数据泄露等风险，输出结构化评测报告，不提供运行时拦截。",
     "analysis": "",
     "sourceUrl": "https://github.com/NVIDIA/garak",
     "sourceUrls": [
@@ -199,10 +209,20 @@
     ],
     "meta": {
       "license": "Apache-2.0",
-      "stars": "GitHub Star 约4.5k\\n状态：高活跃，NVIDIA维护\\n持续新增probe与detector\\n支持OpenAI/HuggingFace/Bedrock/NIM/任意REST端点",
-      "version": "原表未注明"
+      "stars": "GitHub Star 约4.5k",
+      "version": "原表未注明",
+      "repository": "NVIDIA/garak"
     },
-    "research": {},
+    "research": {
+      "purpose": "面向大语言模型的漏洞扫描与红队评测工具，定位类似nmap/metasploit的扫描式安全测试",
+      "changes": "NVIDIA持续维护，持续新增probe与detector；支持OpenAI、Hugging Face、Bedrock、NIM及任意REST端点",
+      "capabilities": "批量发送越狱、DAN、提示注入、护栏绕过、数据泄露、毒性和编码攻击等恶意提示；通过detector判定失败模式；输出记录命中情况的结构化JSONL报告",
+      "securityDesign": "采用probe与detector架构，可扩展自定义探针；以扫描方式发现模型端点风险，不在运行时拦截或防护",
+      "scenarios": "模型上线前红队评测、回归测试与合规检查",
+      "limits": "仅发现并报告风险，不提供运行时防护；评测对象是模型端点，不是Agent运行时",
+      "maintenance": "NVIDIA维护，项目持续新增探针与检测器；Apache-2.0许可，GitHub Star约4.5k",
+      "securityEvents": "无（工具本身非被攻击目标）"
+    },
     "priority": "历史收录",
     "tags": [
       "模型评测"
@@ -220,10 +240,10 @@
   {
     "id": "ope-419fd9eb7cc90e9d",
     "title": "Presidio",
-    "source": "microsoft/presidio（GitHub，MIT）",
+    "source": "microsoft/presidio",
     "date": "",
-    "subCategory": "AI数据隐私保护",
-    "summary": "类别：安全专项（PII检测与去标识化/隐私）\n仓库：microsoft/presidio（GitHub，MIT）\n协议：MIT\n热度与项目状态：GitHub Star 约4k+\\n状态：稳定维护，微软开源\\n社区活跃度中等，版本节奏平缓\\n常用于数据管道前置过滤\n使用场景：隐私SDK，识别文本/图像/结构化数据中的PII并脱敏\\n支持替换/掩码/哈希/加密/…",
+    "subCategory": "数据隐私与脱敏工具",
+    "summary": "微软开源的隐私保护SDK，可识别文本、图像和结构化数据中的个人信息，并通过替换、掩码、哈希、加密或删除等方式实现脱敏，适用于模型调用前过滤和日志脱敏。",
     "analysis": "",
     "sourceUrl": "https://github.com/microsoft/presidio",
     "sourceUrls": [
@@ -231,10 +251,20 @@
     ],
     "meta": {
       "license": "MIT",
-      "stars": "GitHub Star 约4k+\\n状态：稳定维护，微软开源\\n社区活跃度中等，版本节奏平缓\\n常用于数据管道前置过滤",
-      "version": "原表未注明"
+      "stars": "GitHub Star 约4k+",
+      "version": "稳定维护",
+      "repository": "microsoft/presidio"
     },
-    "research": {},
+    "research": {
+      "purpose": "个人身份信息（PII）检测与去标识化隐私SDK",
+      "changes": "微软开源并持续维护，社区活跃度中等，版本节奏相对平缓，常用于数据管道前置过滤",
+      "capabilities": "识别文本、图像及结构化数据中的PII；支持替换、掩码、哈希、加密和删除；组合使用NER、正则、校验和与规则逻辑，覆盖姓名、位置、信用卡号、邮箱等信息",
+      "securityDesign": "以PII识别和脱敏为核心，可嵌入数据处理管道；官方说明结构化标识符识别相对可靠，自由文本中的姓名和地点在短文本或不完整句子中可靠性下降",
+      "scenarios": "模型调用前敏感数据过滤、日志脱敏、隐私保护与合规数据管道",
+      "limits": "需前置部署，不是Agent运行时安全组件；自由文本中的姓名和地点识别存在准确性限制",
+      "maintenance": "微软开源，项目稳定维护，MIT许可，GitHub Star约4k+",
+      "securityEvents": "无（工具本身非被攻击目标）"
+    },
     "priority": "历史收录",
     "tags": [
       "隐私保护"
@@ -254,7 +284,7 @@
     "title": "NVIDIA SkillSpector：AI智能体技能安装前安全扫描器",
     "source": "github.com",
     "date": "",
-    "subCategory": "AI安全评测与红队",
+    "subCategory": "安全评测与护栏工具",
     "summary": "NVIDIA开源SkillSpector，用于在安装Claude Code、Codex及MCP技能前检测漏洞、恶意模式、提示注入、数据外泄与供应链风险。采用静态分析加可选LLM语义评估两阶段分析，查询OSV.dev实时CVE并支持离线回退，输出终端、JSON、Markdown与SARIF报告，提供0-100风险评分及基线抑制误报。",
     "analysis": "该工具切入AI智能体技能供应链安全这一新兴风险面，定位清晰，适合作为技能引入前的准入检查环节。两阶段分析与SARIF输出便于集成CI流程，基线机制有助于持续扫描。建议关注其检测规则覆盖度与LLM评估的误报率，并在隔离环境验证后再纳入研发流程；其自身安全漏洞须按SECURITY.md走私密渠道报告。",
     "sourceUrl": "https://github.com/NVIDIA/SkillSpector",
