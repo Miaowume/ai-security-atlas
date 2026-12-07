@@ -31,7 +31,7 @@ export async function loadState(){
  ]);
  Object.assign(META,meta);
  const packs=[papersPack,threatsPack,smallPack];
- const now=Date.parse(new Date().toISOString().slice(0,10));
+ const today=new Date();today.setHours(0,0,0,0);const now=today.getTime();
  for(const d of config){
   const baseItems=await get('./data/'+d.id+'.json');
   const items=mergeItems(d.id,baseItems,packs);
