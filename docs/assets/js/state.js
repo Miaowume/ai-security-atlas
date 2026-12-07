@@ -12,7 +12,7 @@ const CATEGORY_MAP={
  threats:{'开源漏洞库(OSV/CNVD)':'开源漏洞平台','模型官网公告':'模型厂商官方公告'},
  orgs:{'国内核心联盟(AIIA/AII)':'国内产业联盟与协作网络','学术与安全协会(CCF)':'学术科研与安全协会','开源社区与活动':'开源社区与产业活动'}
 };
-function normKey(s){return String(s??'').normalize('NFKC').toLowerCase().replace(/[\\p{P}\\p{S}\\s_]+/gu,'')}
+function normKey(s){return String(s??'').normalize('NFKC').toLowerCase().replace(/[\p{P}\p{S}\s_]+/gu,'')}
 function mergeItems(dimId,baseItems,packs){
  const categoryMap={...(CATEGORY_MAP[dimId]||{})};
  const updates=new Map();
@@ -21,7 +21,7 @@ function mergeItems(dimId,baseItems,packs){
  const apply=x=>{const u=updates.get(x.id);const y=u?{...x,...u,meta:{...(x.meta||{}),...(u.meta||{})},research:{...(x.research||{}),...(u.research||{})}}:{...x};if(categoryMap[y.subCategory])y.subCategory=categoryMap[y.subCategory];return y};
  const merged=[...baseItems.map(apply),...additions.map(apply)];
  const seenIds=new Set(),seenTitles=new Set(),seenUrls=new Set(),out=[];
- for(const item of merged){const titleKey=normKey(item.title);const urls=[item.sourceUrl,...(item.sourceUrls||[])].filter(Boolean).map(u=>String(u).toLowerCase().replace(/^https?:\\/\\//,'' ).replace(/\\/+$/,''));if(seenIds.has(item.id)||(titleKey&&seenTitles.has(titleKey))||urls.some(u=>seenUrls.has(u)))continue;seenIds.add(item.id);if(titleKey)seenTitles.add(titleKey);urls.forEach(u=>seenUrls.add(u));out.push(item);}
+ for(const item of merged){const titleKey=normKey(item.title);const urls=[item.sourceUrl,...(item.sourceUrls||[])].filter(Boolean).map(u=>String(u).toLowerCase().replace(/^https?:\/\//,'' ).replace(/\/+$/,''));if(seenIds.has(item.id)||(titleKey&&seenTitles.has(titleKey))||urls.some(u=>seenUrls.has(u)))continue;seenIds.add(item.id);if(titleKey)seenTitles.add(titleKey);urls.forEach(u=>seenUrls.add(u));out.push(item);}
  return out;
 }
 export async function loadState(){
@@ -35,9 +35,9 @@ export async function loadState(){
  for(const d of config){
   const baseItems=await get('./data/'+d.id+'.json');
   const items=mergeItems(d.id,baseItems,packs);
-  const recent=items.filter(x=>/^\\d{4}-\\d{2}-\\d{2}$/.test(x.date)&&Date.parse(x.date)<=now&&now-Date.parse(x.date)<=30*86400000).length;
+  const recent=items.filter(x=>/^\d{4}-\d{2}-\d{2}$/.test(x.date)&&Date.parse(x.date)<=now&&now-Date.parse(x.date)<=30*86400000).length;
   const counts=new Set(items.map(i=>i.subCategory));
-  const dates=items.map(i=>i.date).filter(x=>/^\\d{4}-\\d{2}-\\d{2}$/.test(x)).sort();
+  const dates=items.map(i=>i.date).filter(x=>/^\d{4}-\d{2}-\d{2}$/.test(x)).sort();
   const dim={...d,items,subNodes:(d.subNodes||d.subCategories).slice(0,4),count:items.length,recent,velocity:items.length?Math.round(recent/items.length*100):0,maturity:Math.round(counts.size/Math.max(1,d.subCategories.length)*100),lastUpdated:dates.at(-1)||'未注明'};
   DIMENSIONS.push(dim);
   for(const i of items)ALL_ITEMS_MAP[i.id]={...i,dimId:d.id,dimName:d.name,dimCode:d.code};
