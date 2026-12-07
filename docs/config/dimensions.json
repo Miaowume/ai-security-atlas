@@ -5,24 +5,24 @@
     "name": "国内外政策及执法",
     "enName": "Policy & Enforcement",
     "syncMode": "历史资料导入 · 每周增量更新",
-    "desc": "跟踪 UNESCO/OECD/GPAI 多边机制、美欧英新日韩等主要国家战略法规，以及我国网信办、工信部、科技部等监管动态。",
+    "desc": "跟踪国际组织及多边治理机制、主要国家和地区政策法规、我国国家战略与政策导向，以及我国政策法规与监管体系，重点关注政策目标、监管要求、实施进展和对产业发展的影响。",
     "sourcePills": [
-      "UNESCO/OECD",
-      "欧美英新日韩",
-      "网信办/工信部",
-      "GPAI"
+      "UN/UNESCO/OECD/GPAI",
+      "G7/G20/ASEAN/APEC/BRICS",
+      "美欧英新日韩等主要国家和地区",
+      "全国人大/国务院/网信办/工信部"
     ],
     "subCategories": [
-      "国际组织与多边机制",
-      "主要国家与地区",
-      "我国国家战略",
-      "国内法规与监管"
+      "国际组织及多边治理机制",
+      "主要国家和地区政策法规",
+      "我国国家战略与政策导向",
+      "我国政策法规与监管体系"
     ],
     "subNodes": [
-      "国际组织/UNESCO/OECD",
-      "欧美英新日韩政策",
-      "我国国家战略导向",
-      "网信办/工信部/科技部"
+      "国际组织与多边治理机制",
+      "主要国家和地区政策法规",
+      "我国国家战略与政策导向",
+      "我国政策法规与监管体系"
     ],
     "drawerFields": [
       "source",
@@ -46,23 +46,23 @@
     "name": "标准",
     "enName": "Technical Standards",
     "syncMode": "历史资料导入 · 每周增量更新",
-    "desc": "覆盖 ISO、ITU、IETF、3GPP、ETSI 等国际组织，TC260、TC28 国家标准及 CCSA、MIIT 行业标准的立项、发布与立场分析。",
+    "desc": "覆盖ISO、ITU、IETF、3GPP、W3C、IEEE、GSMA、GTI等国际组织，TC260、TC28国家标准及CCSA、MIIT行业标准，跟踪项目立项、标准发布、参与单位及立场，以及与公司业务和标准布局的关系。",
     "sourcePills": [
-      "ISO/ITU/3GPP",
-      "ETSI",
+      "ISO/ITU/IETF/3GPP",
+      "W3C/IEEE/GSMA/GTI",
       "TC260/TC28",
       "CCSA/MIIT"
     ],
     "subCategories": [
-      "国际标准(ISO/ITU/3GPP/ETSI)",
-      "国家标准(TC260/TC28)",
-      "行业标准(CCSA/MIIT)"
+      "国际标准组织（ISO/ITU/IETF/3GPP/W3C/IEEE/GSMA/GTI）",
+      "国家标准组织（TC260/TC28）",
+      "行业标准组织（CCSA/MIIT）"
     ],
     "subNodes": [
-      "ISO/ITU/3GPP/ETSI",
-      "TC260/TC28 国家标准",
-      "CCSA/MIIT 行业标准",
-      "智能体安全标准动态"
+      "ISO/ITU/IETF/3GPP",
+      "W3C/IEEE/GSMA/GTI",
+      "TC260/TC28国家标准",
+      "CCSA/MIIT行业标准"
     ],
     "drawerFields": [
       "source",
@@ -86,28 +86,28 @@
     "name": "论文",
     "enName": "Academic Research",
     "syncMode": "历史资料导入 · 每周增量更新",
-    "desc": "聚焦价值对齐、可解释性、评测度量、智能体安全与 AI 赋能网络攻防，持续跟踪 arXiv 与顶会 CCS/S&P/FAccT。",
+    "desc": "聚焦价值与伦理、可解释性与透明度、评测与度量、隐私与可信计算、智能体与多智能体安全、AIGC安全、AI赋能网络攻防七类研究方向，持续跟踪代表性论文、研究方法、实验结论与开源情况。",
     "sourcePills": [
-      "arXiv cs.CR",
-      "arXiv cs.CL",
-      "HF Papers",
-      "CCS/S&P"
+      "arXiv",
+      "Semantic Scholar / Papers with Code",
+      "Hugging Face Papers / Google Scholar",
+      "ACM / IEEE / OpenReview / AAAI"
     ],
     "subCategories": [
-      "智能体与多智能体安全",
       "价值与伦理",
       "可解释性与透明度",
       "评测与度量",
       "隐私与可信计算",
+      "智能体与多智能体安全",
       "AIGC安全",
       "AI赋能网络攻防",
       "其他研究"
     ],
     "subNodes": [
-      "arXiv cs.CR/cs.CL",
-      "arXiv cs.AI/cs.LG",
-      "HF Papers / Semantic",
-      "顶会 CCS/S&P/FAccT"
+      "智能体与多智能体安全",
+      "价值与伦理 / 可解释性与透明度",
+      "评测与度量 / 隐私与可信计算",
+      "AIGC安全 / AI赋能网络攻防"
     ],
     "drawerFields": [
       "source",
@@ -121,7 +121,7 @@
       "evaluation": "实验与主要结果",
       "limitations": "原文明确的局限",
       "code": "开源情况",
-      "readingReason": "推荐阅读理由"
+      "readingReason": "推荐理由"
     }
   },
   {
@@ -130,12 +130,12 @@
     "name": "解决方案",
     "enName": "Industry Solutions",
     "syncMode": "历史资料导入 · 每周增量更新",
-    "desc": "覆盖 Gartner AI 安全市场象限与技术成熟度曲线，跟踪 AI 厂商、科技巨头、头部安全厂商及 NIST/UK AISI 研究机构方案。",
+    "desc": "按七类方案方向跟踪国际、国内代表厂商及成熟度，并汇总近两年产品发布、框架、标准、评测基准、开源工具和安全实践等发展时间线。",
     "sourcePills": [
-      "Gartner象限",
-      "OpenAI/Anthropic",
-      "Palo Alto/绿盟",
-      "NIST/UK AISI"
+      "Gartner象限 / 成熟度曲线",
+      "AI治理平台 / 运行时安全",
+      "Agent安全 / 评测红队",
+      "数据安全 / 基础设施 / 安全运营"
     ],
     "subCategories": [
       "AI治理平台",
@@ -145,14 +145,16 @@
       "数据安全治理",
       "AI基础设施安全",
       "AI赋能安全运营",
-      "历史发展脉络",
+      "方案发展时间线",
       "其他"
     ],
     "subNodes": [
-      "Gartner 象限/曲线",
-      "AI厂商 OpenAI/Ali",
-      "科技巨头/安全厂商",
-      "NIST/UK AISI 机构"
+      "AI治理平台与运行时安全",
+      "Agent/Agentic AI安全",
+      "AI安全评估与红队",
+      "数据安全治理与AI基础设施",
+      "AI赋能安全运营",
+      "方案发展时间线"
     ],
     "drawerFields": [
       "source",
@@ -168,7 +170,51 @@
       "scenarios": "适用场景",
       "evidence": "性能与成熟度证据",
       "benchmark": "对标参考价值"
-    }
+    },
+    "referenceTable": [
+      {
+        "category": "AI治理平台",
+        "international": "Credo AI、Microsoft Purview、IBM watsonx",
+        "domestic": "中国信通院、奇安信",
+        "maturity": "成长期"
+      },
+      {
+        "category": "AI运行时安全",
+        "international": "Palo Alto Prisma AIRS、Cisco AI Defense、HiddenLayer、Lasso",
+        "domestic": "绿盟、奇安信",
+        "maturity": "快速成长期"
+      },
+      {
+        "category": "Agent/Agentic AI安全",
+        "international": "Straiker、Zenity、Prompt Security",
+        "domestic": "奇安信、天融信",
+        "maturity": "萌芽期"
+      },
+      {
+        "category": "AI安全评估/红队",
+        "international": "Mindgard、Microsoft PyRIT、Lakera、MLCommons AILuminate",
+        "domestic": "绿盟",
+        "maturity": "成长期"
+      },
+      {
+        "category": "数据安全治理",
+        "international": "Concentric AI、Microsoft Purview DLP、BigID",
+        "domestic": "绿盟、奇安信",
+        "maturity": "成熟期→AI扩展"
+      },
+      {
+        "category": "AI基础设施安全",
+        "international": "Palo Alto Prisma Cloud AI-SPM、CrowdStrike Falcon AIDR、Wiz",
+        "domestic": "绿盟、深信服",
+        "maturity": "早期成长期"
+      },
+      {
+        "category": "AI赋能安全运营",
+        "international": "Microsoft Security Copilot、CrowdStrike Charlotte AI、Google SecLM",
+        "domestic": "绿盟NSFGPT、奇安信QAX-GPT",
+        "maturity": "快速成长期"
+      }
+    ]
   },
   {
     "id": "opensource",
@@ -176,23 +222,23 @@
     "name": "开源产品/工具",
     "enName": "Open-Source Tools",
     "syncMode": "历史资料导入 · 每周增量更新",
-    "desc": "跟踪 GitHub/HuggingFace/ModelScope 热门安全工具，涵盖 garak、PyRIT、NeMo Guardrails、Presidio 及 OpenCode 生态。",
+    "desc": "跟踪开源社区及模型平台、AI开发工具与厂商生态、AI安全专项工具，关注项目定位、功能版本、许可证、社区活跃度、安全设计及使用限制。",
     "sourcePills": [
-      "GitHub/HF",
-      "garak/PyRIT",
-      "NeMo Guardrails",
-      "OpenCode SDK"
+      "GitHub / Gitee",
+      "Hugging Face / ModelScope",
+      "OpenCode / 厂商SDK",
+      "garak / PyRIT / NeMo / Presidio"
     ],
     "subCategories": [
       "开源社区与模型平台",
-      "AI开发与智能体工具",
-      "安全评测与护栏工具"
+      "AI开发工具及厂商生态",
+      "AI安全专项工具"
     ],
     "subNodes": [
-      "GitHub/HF/ModelScope",
-      "OpenCode/厂商SDK",
-      "garak/PyRIT 红队工具",
-      "NeMo/Presidio 护栏"
+      "GitHub/Gitee/Hugging Face/ModelScope",
+      "OpenCode及厂商SDK/插件",
+      "garak/PyRIT/EasyJailbreak",
+      "NeMo Guardrails/Presidio"
     ],
     "drawerFields": [
       "source",
@@ -215,23 +261,24 @@
     "name": "安全事件/威胁情报",
     "enName": "Incidents & Threat Intel",
     "syncMode": "历史资料导入 · 每周增量更新",
-    "desc": "实时监测 OSV.dev、CNVD 开源漏洞，跟踪 OpenAI/Anthropic 安全公告以及 AI安全工坊、安远AI、FreeBuf 等社区情报。",
+    "desc": "跟踪开源漏洞平台、模型厂商官方公告、安全媒体与社区及主管部门/标准组织动态，并保留AI类型、来源渠道、情报来源等属性，覆盖AI漏洞、智能体安全、AI滥用、攻防与治理事件。",
     "sourcePills": [
-      "OSV.dev",
-      "CNVD",
-      "模型官网公告",
-      "AI安全工坊/FreeBuf"
+      "OSV.dev / CNVD / NVD",
+      "OpenAI / Anthropic",
+      "FreeBuf / 安全牛 / 黑白之道",
+      "AI安全工坊 / 安远AI / AI Safety Hot"
     ],
     "subCategories": [
-      "开源漏洞库(OSV/CNVD)",
-      "模型官网公告",
-      "安全媒体与社区"
+      "开源漏洞平台",
+      "模型厂商官方公告",
+      "安全媒体与社区",
+      "主管部门与标准组织"
     ],
     "subNodes": [
-      "OSV.dev 开源漏洞",
-      "CNVD 漏洞披露",
-      "OpenAI/Anthropic公告",
-      "AI安全工坊/安远AI"
+      "OSV.dev/CNVD/NVD/GitHub Advisory",
+      "OpenAI/Anthropic等官方公告",
+      "FreeBuf/安全牛/黑白之道",
+      "AI安全工坊/安远AI/AI Safety Hot/The Colony"
     ],
     "drawerFields": [
       "source",
@@ -254,22 +301,22 @@
     "name": "产业组织",
     "enName": "Industry Organizations",
     "syncMode": "历史资料导入 · 每周增量更新",
-    "desc": "重点跟踪 AIIA、AII、CCF、中科院学部、中国网络空间安全协会/学会及 GitHub ACP/AIP 等组织的大会、案例申报与成果发布。",
+    "desc": "重点跟踪AIIA、AII、中国人工智能发展与安全研究网络、CCF、中科院学部、中国网络空间安全协会/学会及GitHub ACP/AIP等组织，关注产业活动、大会、案例申报、成果发布和合作机会。",
     "sourcePills": [
       "AIIA / AII",
-      "CCF / 中科院",
-      "网安协会/学会",
-      "GitHub ACP/AIP"
+      "中国人工智能发展与安全研究网络",
+      "CCF / 中科院学部",
+      "网安协会 / 学会 / GitHub ACP/AIP"
     ],
     "subCategories": [
-      "国内核心联盟(AIIA/AII)",
-      "学术与安全协会(CCF)",
-      "开源社区与活动"
+      "国内产业联盟与协作网络",
+      "学术科研与安全协会",
+      "开源社区与产业活动"
     ],
     "subNodes": [
-      "AIIA / AII 产业联盟",
-      "CCF / 中科院学部",
-      "中国网安协会/学会",
+      "AIIA/AII/中国人工智能发展与安全研究网络",
+      "CCF/中科院学部",
+      "中国网络空间安全协会/学会",
       "GitHub ACP/AIP社区"
     ],
     "drawerFields": [
