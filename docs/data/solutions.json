@@ -3862,5 +3862,384 @@
     "attachments": [],
     "locked": false,
     "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sol-e66eca14a24112f8",
+    "title": "Anthropic研究：用LLM发现无通用预言机的逻辑漏洞",
+    "source": "www.anthropic.com",
+    "date": "",
+    "subCategory": "AI安全评估/红队",
+    "summary": "Anthropic发布研究，探讨在缺乏通用漏洞预言机时用LLM发现逻辑漏洞，构建含21个历史已修复逻辑漏洞的基准，测试多种新方法，并在Caliptra、macOS、eBPF和Rust编译器中发现逻辑漏洞。",
+    "analysis": "该研究属方法学探索，提出LLM辅助逻辑漏洞发现技术并自建基准评估，兼具历史漏洞与0-day发现测试。需注意基准规模较小（21个）、结果由厂商自述，尚缺独立复现；对AI安全评估/红队有参考价值，但不宜视为成熟产品能力。",
+    "sourceUrl": "https://www.anthropic.com/research/finding-logic-bugs",
+    "sourceUrls": [
+      "https://www.anthropic.com/research/finding-logic-bugs"
+    ],
+    "meta": {},
+    "research": {
+      "vendor": "Anthropic",
+      "positioning": "利用LLM发现逻辑漏洞的研究方法",
+      "capabilities": "构建21个历史逻辑漏洞基准，测试多种LLM漏洞发现方法，并用于0-day发现",
+      "mechanism": "借助LLM识别程序逻辑错误，弥补sanitizer等工具无法覆盖逻辑漏洞的不足",
+      "scenarios": "开源代码库、硅根信任IP、操作系统、eBPF、编译器等的逻辑漏洞发现",
+      "evidence": "厂商自述在Caliptra、macOS、eBPF和Rust编译器中发现逻辑漏洞；基准含21个历史已修复漏洞",
+      "benchmark": "自建21个历史逻辑漏洞基准",
+      "eventType": "研究发布",
+      "maturity": "研究阶段",
+      "internationalVendors": "Anthropic"
+    },
+    "priority": "重点关注",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sol-4d5c2ad1a3764c57",
+    "title": "美民主党拟推动AI监管立法，聚焦前沿模型审计与自主性风险",
+    "source": "apnews.com",
+    "date": "",
+    "subCategory": "其他",
+    "summary": "美联社报道称，随着AI模型能力提升与自主性增强，倡导团体、技术专家及部分行业领袖呼吁国会介入监管。民主党将在明年重掌国会后推动AI护栏立法，并可能获得部分共和党人支持。支持者主张对所有前沿AI开发者强制审计，认为仅靠企业自律风险不可接受。",
+    "analysis": "该动态属政策治理信号而非产品发布，反映美国AI监管重心从前沿模型能力评估转向强制审计与透明度要求。建议关注立法草案中审计范围、开发者定义及执行机构设置，评估其对前沿模型厂商合规成本与发布节奏的潜在影响；目前仅为政治表态与倡导主张，尚无具体法案文本，不宜视为既定监管事实。",
+    "sourceUrl": "https://apnews.com/article/ai-nvidia-regulation-congress-cyberattacks-trump-571296332d9ceceef4cef652d0b16436",
+    "sourceUrls": [
+      "https://apnews.com/article/ai-nvidia-regulation-congress-cyberattacks-trump-571296332d9ceceef4cef652d0b16436"
+    ],
+    "meta": {},
+    "research": {
+      "positioning": "美国AI监管立法动向，聚焦前沿模型强制审计与自主性风险治理",
+      "mechanism": "拟通过国会立法对前沿AI开发者施加审计与护栏要求",
+      "scenarios": "前沿AI模型开发与部署的合规监管",
+      "evidence": "美联社报道，引用AI Verification and Evaluation Research Institute政策主管表态，属倡导主张，无立法文本或实测数据",
+      "eventType": "政策监管动态",
+      "maturity": "早期政策讨论阶段"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sol-a354250af6e9a29e",
+    "title": "英国情报负责人警告AI“灾难性风险”与网络中断",
+    "source": "apnews.com",
+    "date": "",
+    "subCategory": "其他",
+    "summary": "英国对外情报机构负责人Metreweli在多哈论坛演讲中警告，AI存在“潜在灾难性风险”，世界需为“广泛而复杂的网络中断期”做准备；她称AI正被用于加速冲突、制造不信任，MI6正追踪流氓行为者利用AI开发生化武器、自主武器、攻击关键国家基础设施及全球加密体系等新兴风险，并称该机构是AI早期采用者，关注AI被使用与滥用的情况。",
+    "analysis": "该信息属于政策与威胁态势层面的公开表态，反映国家级情报机构对AI安全风险的关注方向，包括AI被用于加速冲突、攻击关键基础设施与加密体系等。可作为AI治理与威胁情报背景参考，但属官员演讲中的风险判断，非独立验证或实测结果，具体能力与事件细节未披露，不宜作为技术方案评估依据。",
+    "sourceUrl": "https://apnews.com/article/qatar-doha-forum-ai-mi6-metreweli-0bed11c8e8a1962f0fe7afad612bf75e",
+    "sourceUrls": [
+      "https://apnews.com/article/qatar-doha-forum-ai-mi6-metreweli-0bed11c8e8a1962f0fe7afad612bf75e"
+    ],
+    "meta": {},
+    "research": {
+      "vendor": "英国军情六处（MI6）",
+      "positioning": "国家级情报机构对AI安全风险的公开表态",
+      "capabilities": "追踪AI被国家或流氓行为者滥用的新兴风险",
+      "scenarios": "AI被用于加速冲突、攻击关键国家基础设施与加密体系、开发生化及自主武器等风险场景",
+      "evidence": "多哈论坛公开演讲，属官员表态，非独立验证或实测结果",
+      "eventType": "政策表态/威胁预警",
+      "maturity": "早期风险预警阶段"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sol-f4fa4d8a61e3363e",
+    "title": "F5拟以约7亿美元收购AI Agent安全公司Zenity",
+    "source": "cyberscoop.com",
+    "date": "",
+    "subCategory": "Agent/Agentic AI安全",
+    "summary": "F5宣布拟以约7亿美元收购纽约AI Agent安全公司Zenity，将其Agent可观测、安全态势管理、授权、检测响应与端点安全能力，与F5内联流量控制结合，形成行为模型与流量遥测的反馈闭环。交易金额与能力描述来自厂商公开信息，尚无独立验证。",
+    "analysis": "建议关注该并购对Agentic AI安全市场格局的影响：Zenity以“上下文理解+边界执行”切入，强调不中断Agent即可阻断隐藏指令，若与F5内联控制整合，可能形成流量侧与Agent侧联动的运行时防护路径。但当前信息主要来自厂商宣称，需跟踪交易完成情况、产品整合进度及第三方实测效果，不宜将宣传能力视为已验证性能。",
+    "sourceUrl": "https://cyberscoop.com/f5-to-acquire-zenity-ai-agent-security/",
+    "sourceUrls": [
+      "https://cyberscoop.com/f5-to-acquire-zenity-ai-agent-security/"
+    ],
+    "meta": {},
+    "research": {
+      "vendor": "F5、Zenity",
+      "product": "Zenity AI Agent安全平台",
+      "positioning": "面向自主AI Agent的上下文感知安全与边界执行平台",
+      "capabilities": "Agent可观测、安全态势管理、授权、检测与响应、Agentic端点安全",
+      "mechanism": "学习Agent身份、可达范围与意图，设定并执行边界；结合F5内联流量遥测训练行为模型",
+      "scenarios": "员工授权下自主调用API、工具及其他Agent的软件场景",
+      "evidence": "厂商公开收购信息，交易金额约7亿美元；尚无独立验证",
+      "benchmark": "可作为Agent运行时安全与流量侧控制融合的参考案例",
+      "eventType": "并购",
+      "maturity": "早期商业化",
+      "internationalVendors": "F5、Zenity"
+    },
+    "priority": "重点关注",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sol-930751880ce10f70",
+    "title": "Quaspar 推出 AI Agent 治理层：以权限边界限制被劫持 Agent 的影响",
+    "source": "quaspar.com",
+    "date": "",
+    "subCategory": "Agent/Agentic AI安全",
+    "summary": "Quaspar 将自身定位为 AI Agent 治理层，在创建时设定每个 Agent 可调用的工具、可访问的数据及读写权限，由平台而非模型强制执行；高风险能力默认需人工审批，运行设工具调用、时长与每日额度硬限制。厂商称不保证抵御提示注入，仅限制被误导 Agent 的行为并留痕。产品处私有预览，未获 SOC 2 认证。",
+    "analysis": "该材料属厂商自述的方案介绍，非独立实测。其价值在于提出“不依赖模型自身区分指令与数据、以外部权限边界兜底”的工程思路，与输入输出过滤类护栏形成互补，可作为 Agent 运行时治理的参考架构。但私有预览、无合规认证、无量化指标，成熟度有限；文中对提示注入不可根治的判断属合理共识，具体拦截效果需第三方验证。建议关注其权限模型与审批流落地细节，不宜直接采信为能力证明。",
+    "sourceUrl": "https://quaspar.com/resources/agentic-ai-security",
+    "sourceUrls": [
+      "https://quaspar.com/resources/agentic-ai-security"
+    ],
+    "meta": {},
+    "research": {
+      "vendor": "Quaspar",
+      "product": "Quaspar AI Agent 治理层",
+      "positioning": "面向 AI Agent 的治理与权限控制层，独立于模型执行权限",
+      "capabilities": "Agent 创建时设定工具、数据与读写权限；高风险能力默认人工审批；运行设工具调用、运行时长与每日额度硬限制；自动化审查新 Agent 设计；记录 Agent 行为",
+      "mechanism": "由平台而非模型强制执行权限边界，限制被提示注入误导的 Agent 可执行动作并留痕",
+      "scenarios": "企业部署自主 Agent 时的权限管控、敏感操作人工审批与行为审计",
+      "evidence": "厂商自述，产品处私有预览，未获 SOC 2 认证，无量化性能指标",
+      "benchmark": "可作为 Agent 运行时权限治理与人工审批机制的参考样本",
+      "eventType": "产品发布/方案介绍",
+      "maturity": "早期（私有预览）"
+    },
+    "priority": "候选情报",
+    "tags": [
+      "智能体安全",
+      "提示注入"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "pap-861ac7b16a7ef8b8",
+      "pap-85a7fa7a4d389c08",
+      "pap-91ede68be822d02d"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sol-dc3dc818846c26a9",
+    "title": "Quaspar 提出 AI 护栏五分类，并推出 Agent 治理层（私测）",
+    "source": "quaspar.com",
+    "date": "",
+    "subCategory": "Agent/Agentic AI安全",
+    "summary": "Quaspar 文章将 AI 护栏分为五类，指出执行护栏最接近治理，但不应只存在于 Agent 自身应用内；其产品定位为 Agent 治理层，在模型之外设定工具、数据与读写权限，对高风险能力默认需审批，并限制工具调用、运行时长与每日支出，同时记录 Agent 行为。该产品处于私测，未获 SOC 2 认证，非内容过滤器。",
+    "analysis": "该文属厂商内容，兼具概念梳理与产品宣传。护栏分类框架可作研究参考；但权限强制、审批与限额等能力均为厂商自述，缺乏独立验证与量化指标，私测且无 SOC 2 说明成熟度有限。建议将其归为 Agent 治理方向的候选情报，关注其与 OWASP 过度代理指引的对应关系，并等待第三方评估或正式发布后再提升优先级，不宜把宣传表述当作实测效果。",
+    "sourceUrl": "https://quaspar.com/resources/what-are-ai-guardrails",
+    "sourceUrls": [
+      "https://quaspar.com/resources/what-are-ai-guardrails"
+    ],
+    "meta": {},
+    "research": {
+      "vendor": "Quaspar",
+      "product": "Quaspar Agent 治理层",
+      "positioning": "面向 AI Agent 的治理层，独立于模型与内容过滤器，与护栏并行",
+      "capabilities": "创建 Agent 时设定工具与数据权限及读写范围；自动化审查新 Agent 设计；高风险能力默认需人工审批；限制工具调用次数、运行时长与每日 AI 支出；记录 Agent 行为",
+      "mechanism": "权限由平台而非模型强制执行；执行护栏检查工具调用及参数；高影响操作转人工审批",
+      "scenarios": "AI Agent 权限治理、高风险操作审批、Agent 运行成本与行为管控",
+      "evidence": "厂商自述；产品处于私测，未获 SOC 2 认证；未提供量化性能指标",
+      "benchmark": "引用 OWASP 关于过度代理的指引，主张限制功能、权限与自主性并对高影响操作要求人工审批",
+      "eventType": "产品发布/私测",
+      "maturity": "早期私测",
+      "internationalVendors": "Quaspar"
+    },
+    "priority": "候选情报",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "sta-d1de865631d68888"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sol-02a6b57cdd143890",
+    "title": "CoSAI工作流4发布Agentic系统安全设计模式仓库",
+    "source": "github.com",
+    "date": "",
+    "subCategory": "Agent/Agentic AI安全",
+    "summary": "OASIS旗下CoSAI项目工作流4在GitHub发布面向Agentic系统的安全设计模式仓库，聚焦AI使用威胁模型更新、高层安全设计模式、基础设施安全影响及Agent集成需求，并提供工具设计、输入数据清洗过滤、MCP运行时隔离等实操Runbook示例。",
+    "analysis": "该仓库属开放协作研究框架，非产品实测。其价值在于为Agentic AI安全提供设计模式与威胁模型参考，Runbook仅为示例而非完整方案。建议关注其RFC与Runbook后续迭代，作为Agent安全架构与MCP隔离设计的参考基线，但需区分社区共识与厂商宣称，暂不宜作为成熟度评估依据。",
+    "sourceUrl": "https://github.com/cosai-oasis/ws4-secure-design-agentic-systems",
+    "sourceUrls": [
+      "https://github.com/cosai-oasis/ws4-secure-design-agentic-systems"
+    ],
+    "meta": {},
+    "research": {
+      "vendor": "CoSAI（OASIS开放项目）",
+      "product": "Secure Design Patterns for Agentic Systems（工作流4仓库）",
+      "positioning": "面向AI Agentic系统的开放安全设计模式与威胁模型研究框架",
+      "capabilities": "更新AI使用威胁模型、提出高层安全设计模式、分析基础设施安全影响、提供工具设计/输入清洗过滤/MCP运行时隔离等Runbook示例",
+      "mechanism": "通过RFC、白皮书与Runbook将安全建议转化为代码片段与Notebook实例",
+      "scenarios": "Agentic系统安全架构设计、MCP运行时隔离、输入数据清洗与工具设计",
+      "evidence": "公开GitHub仓库及活跃RFC，贡献者来自IBM、Intel等机构；Runbook自述非完整解决方案",
+      "benchmark": "可作为Agentic AI安全设计模式的社区参考基线",
+      "eventType": "研究框架/开放协作项目",
+      "maturity": "早期研究阶段",
+      "internationalVendors": "IBM、Intel、OASIS"
+    },
+    "priority": "重点关注",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "sta-d1de865631d68888"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sol-e696a7448557dab1",
+    "title": "GoModel：开源AI网关，定位LiteLLM替代方案",
+    "source": "news.ycombinator.com",
+    "date": "",
+    "subCategory": "AI治理平台",
+    "summary": "GoModel在Hacker News发布开源AI网关，统一路由多厂商模型流量，提供成本计量、请求观测、预算与限流、护栏拦截及MCP代理、插件系统、Anthropic兼容API和LiteLLM迁移命令。作者称LiteLLM今年两次被攻陷、Portkey开源项目停维护、TensorZero停止运营，以此论证替代需求。",
+    "analysis": "该动态反映AI网关赛道正从单纯模型路由向治理与安全控制面演进，护栏、限流、成本可观测成为基础能力。厂商以竞品安全事件与停运作为卖点，属自我宣称，尚无独立验证或基准数据；企业版成熟度亦未披露。建议关注其护栏机制的实际拦截效果、MCP代理的攻击面及迁移兼容性，并核实所引竞品事件，不宜直接采信为实测结论。",
+    "sourceUrl": "https://news.ycombinator.com/item",
+    "sourceUrls": [
+      "https://news.ycombinator.com/item"
+    ],
+    "meta": {},
+    "research": {
+      "vendor": "GoModel",
+      "product": "GoModel开源AI网关",
+      "positioning": "统一多模型接入的AI流量治理与安全控制面，对标LiteLLM",
+      "capabilities": "多厂商模型统一路由、成本计量、请求观测、预算与限流、护栏拦截、MCP代理、插件系统、OpenAI与Anthropic兼容API、LiteLLM迁移命令",
+      "mechanism": "所有AI流量经网关集中转发，在统一入口实施限流、预算控制与护栏拦截，并以插件扩展治理能力",
+      "scenarios": "企业多模型统一接入、AI成本与用量治理、请求审计观测、内容护栏管控",
+      "evidence": "厂商自述自4月以来交付上述功能并推出早期企业版；无独立测试或基准数据",
+      "benchmark": "可作为AI网关类方案的功能对照参考，安全有效性待验证",
+      "eventType": "开源项目发布与能力更新",
+      "maturity": "早期，企业版处于早期阶段",
+      "internationalVendors": "LiteLLM、Portkey、Bifrost、TensorZero"
+    },
+    "priority": "候选情报",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "sta-d1de865631d68888"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sol-eb14802da1380b86",
+    "title": "FinShield：面向主流AI Agent的Windows AppContainer沙箱",
+    "source": "news.ycombinator.com",
+    "date": "",
+    "subCategory": "Agent/Agentic AI安全",
+    "summary": "Finogeeks团队在Hacker News发布FinShield，利用Windows AppContainer机制为主流AI Agent提供沙箱隔离，并称对Agent内置沙箱做了安全测试。该帖热度极低、仅1分2评论，缺乏独立验证与详细技术披露，属早期项目展示。",
+    "analysis": "建议将其视为早期厂商自述型动态：AppContainer是Windows成熟的最小权限隔离原语，用于约束Agent进程的文件、网络与注册表访问，思路合理；但当前仅有Show HN帖与自测声明，无第三方复现、无逃逸测试数据，不能当作实测结论。后续应关注其GitHub仓库的隔离策略粒度、对工具调用与网络出口的管控、逃逸与提权测试方法，以及与容器/虚拟机方案的性能对比。",
+    "sourceUrl": "https://news.ycombinator.com/item",
+    "sourceUrls": [
+      "https://news.ycombinator.com/item"
+    ],
+    "meta": {},
+    "research": {
+      "vendor": "Finogeeks（据GitHub组织名finogeeks推断）",
+      "product": "FinShield",
+      "positioning": "基于Windows AppContainer的AI Agent进程级沙箱隔离方案",
+      "capabilities": "为主流AI Agent提供沙箱运行环境，限制其系统资源访问",
+      "mechanism": "利用Windows AppContainer最小权限容器机制隔离Agent进程",
+      "scenarios": "在Windows终端上运行具备工具调用与系统访问能力的AI Agent",
+      "evidence": "仅Show HN帖与作者自述的Agent内置沙箱安全测试，热度极低，无独立验证",
+      "benchmark": "可与容器、虚拟机及Agent内置沙箱方案对比隔离强度与性能开销",
+      "eventType": "项目发布/展示",
+      "maturity": "早期/实验阶段",
+      "domesticVendors": "Finogeeks"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sol-1587c682ff35fc73",
+    "title": "FBI发布警告：AI驱动攻击自动化，呼吁防御方同步自动化响应",
+    "source": "www.bleepingcomputer.com",
+    "date": "",
+    "subCategory": "AI运行时安全",
+    "summary": "FBI发布公共服务公告，警告攻击者利用AI自动化攻击政府与私营机构，并更新与ARTEX等AI黑客框架相关的失陷指标。公告列出102个关联IP及网络行为指标，建议防御方自动化事件响应以匹配攻击速度，并警惕AI代理伪装合法扫描器或企业工具。",
+    "analysis": "该公告属执法机构风险预警，反映AI代理降低攻击门槛、提升攻击速率的趋势，对防御方提出自动化检测与响应要求。所列IOC与行为指标具短期运营价值，但公告未提供独立实测数据，ARTEX能力描述多源于框架公开信息，需结合自身日志验证，不宜直接视为攻击效能结论。",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+    "sourceUrls": [
+      "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/"
+    ],
+    "meta": {},
+    "research": {
+      "vendor": "FBI",
+      "product": "ARTEX等AI驱动攻击框架相关预警",
+      "positioning": "执法机构针对AI自动化攻击的威胁预警与防御建议",
+      "capabilities": "发布失陷指标、网络与行为检测指标，建议自动化事件响应",
+      "mechanism": "AI代理自动化攻击流程，可伪装合法扫描器或企业用户代理",
+      "scenarios": "政府机构与私营组织防御AI驱动入侵检测与响应",
+      "evidence": "FBI公共服务公告，含102个关联IP及行为指标，无独立实测数据",
+      "benchmark": "可作为AI自动化攻击防御的参考基线",
+      "eventType": "威胁预警",
+      "maturity": "早期预警阶段"
+    },
+    "priority": "重点关注",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sol-2b08964de4f999c6",
+    "title": "NSA敦促立即向后量子密码迁移，援引AI实验室披露的密码学发现",
+    "source": "www.csoonline.com",
+    "date": "",
+    "subCategory": "其他",
+    "summary": "美国国家安全局援引前沿AI公司披露的、影响部分在用密码系统的发现，要求国家安全系统所有者、运营者与厂商立即加速向后量子密码迁移，并称对手已在收集加密数据以备日后解密。ONCD、NSA与CISA同日发布联合声明，但未说明具体受影响算法及对企业威胁程度。",
+    "analysis": "该动态属政策与治理信号，而非可验证的技术实测：NSA仅作原则性表态，未披露受影响算法、攻击条件与验证细节，威胁严重性无法独立评估。建议将其视为迁移时间表收紧的预警，而非具体漏洞情报；企业应盘点长期敏感数据的加密存储与传输链路，评估后量子迁移路线，同时关注后续是否发布算法级技术公告。需区分政府声明与厂商宣称，避免将未披露的AI发现当作已证实攻击能力。",
+    "sourceUrl": "https://www.csoonline.com/article/4256210/nsa-urges-immediate-post-quantum-shift-after-ai-labs-report-cryptography-breakthroughs.html",
+    "sourceUrls": [
+      "https://www.csoonline.com/article/4256210/nsa-urges-immediate-post-quantum-shift-after-ai-labs-report-cryptography-breakthroughs.html"
+    ],
+    "meta": {},
+    "research": {
+      "vendor": "美国国家安全局（NSA）、国家网络主管办公室（ONCD）、CISA",
+      "positioning": "国家级密码迁移政策指引",
+      "capabilities": "敦促国家安全系统相关方立即加速向后量子密码迁移",
+      "mechanism": "以后量子密码替换现有易受量子计算与新型密码分析影响的加密体系",
+      "scenarios": "国家安全系统及关键基础设施的长期敏感数据保护",
+      "evidence": "官方声明与联合声明，未披露受影响算法及技术细节",
+      "benchmark": "反映监管层对后量子迁移紧迫性的判断，可作为合规时间表参考",
+      "eventType": "政策指引/监管表态",
+      "maturity": "早期政策推动阶段"
+    },
+    "priority": "重点关注",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
   }
 ]

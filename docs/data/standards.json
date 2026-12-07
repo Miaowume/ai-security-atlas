@@ -1,5 +1,44 @@
 [
   {
+    "id": "sta-d1de865631d68888",
+    "title": "MCP for AIOps: Problem Statement and Gap Analysis（IETF互联网草案）",
+    "source": "IETF Datatracker",
+    "date": "2026-12-05",
+    "subCategory": "国际标准(ISO/ITU/3GPP/ETSI)",
+    "summary": "IETF OPSAWG的互联网草案，分析AI代理接入现有网络管理面（NETCONF/YANG、RESTCONF、gNMI、SNMP、CLI）时的问题，并以MCP为参照梳理协议机制、信息模型、能力发现与互操作、安全与可观测性四类差距。范围限于诊断与巡检流程，不涉及原子配置等确定性功能，且不提出解决方案或协议扩展。",
+    "analysis": "该文为问题陈述类草案，非正式标准，尚无标准约束力，但反映AI代理与网络管理面融合的标准需求正在IETF层面被正式记录。建议持续跟踪其修订与是否进入工作组采纳流程，关注四维差距是否转化为具体协议扩展或信息模型工作项；同时注意其明确排除配置类确定性功能，短期不宜将其视为AIOps接口标准依据。",
+    "sourceUrl": "https://datatracker.ietf.org/doc/draft-zhang-opsawg-mcp-aiops-gap-01/",
+    "sourceUrls": [
+      "https://datatracker.ietf.org/doc/draft-zhang-opsawg-mcp-aiops-gap-01/"
+    ],
+    "meta": {
+      "org": "IETF",
+      "level": "国际标准/互联网草案",
+      "status": "Internet-Draft（非正式标准）",
+      "standardId": "draft-zhang-opsawg-mcp-aiops-gap"
+    },
+    "research": {
+      "standardId": "draft-zhang-opsawg-mcp-aiops-gap",
+      "workingGroup": "IETF OPSAWG",
+      "stage": "Internet-Draft（非正式标准），修订版01",
+      "technicalScope": "AI代理在现有网络管理面上的问题陈述与MCP相关差距分析，覆盖协议机制、信息模型、能力发现与互操作、安全与可观测性四维度；限于诊断与巡检流程，不含原子配置与保护倒换等确定性功能，不提出解决方案或协议扩展",
+      "alignment": "属AI代理与网络运维接口方向的前期问题陈述，可作为跟踪IETF是否启动MCP相关管理接口标准化的观察点，当前不具备标准布局的直接约束力"
+    },
+    "priority": "候选情报",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "pap-f3c539a531b9f837",
+      "pap-f116394a8adc4dec",
+      "pap-a06679313d9d590d"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
     "id": "sta-ae69b03931b73b0e",
     "title": "IETF互联网草案：AI Agent跨域通信的IPv6网络考量",
     "source": "IETF Datatracker",
@@ -81,6 +120,45 @@
     "provenance": "公开信源自动采集"
   },
   {
+    "id": "sta-cfc9bab4225c19c0",
+    "title": "IETF互联网草案：面向智能体AI的人类委托溯源协议HDP（第04版）",
+    "source": "IETF Datatracker",
+    "date": "2026-12-04",
+    "subCategory": "国际标准(ISO/ITU/3GPP/ETSI)",
+    "summary": "IETF Datatracker公开的互联网草案draft-helixar-hdp-agentic-delegation第04版，提出轻量令牌式人类委托溯源协议HDP 0.1，将人类授权事件绑定会话，把各智能体委托动作记录为可签名、仅追加的链式跳转，支持仅凭签发者公钥离线验证；本版新增基于ML-DSA与Ed25519或ECDSA P-384的0.2版复合签名，并可与UCAN、ZCAP-LD能力证书元数据兼容。",
+    "analysis": "该草案属IETF个人互联网草案，非正式标准，尚处早期技术提案阶段，参与单位与工作组归属未在输入中披露，不宜推测。技术范围聚焦智能体AI委托链的可追溯性与离线可验证性，明确声明自身不是授权协议、不参与访问决策，定位为审计记录机制，边界清晰。值得关注的是其引入后量子复合签名，并与UCAN、ZCAP-LD等能力委托格式做载荷无关设计，具备与现有授权体系互补的布局潜力。建议持续跟踪版本演进、是否被IETF相关工作组采纳及征求意见情况，评估其与身份、授权类标准的衔接机会，当前仅作候选情报。",
+    "sourceUrl": "https://datatracker.ietf.org/doc/draft-helixar-hdp-agentic-delegation-04/",
+    "sourceUrls": [
+      "https://datatracker.ietf.org/doc/draft-helixar-hdp-agentic-delegation-04/"
+    ],
+    "meta": {
+      "org": "IETF",
+      "level": "国际标准/互联网草案",
+      "status": "Internet-Draft（非正式标准）",
+      "standardId": "draft-helixar-hdp-agentic-delegation"
+    },
+    "research": {
+      "standardId": "draft-helixar-hdp-agentic-delegation",
+      "workingGroup": "IETF（具体工作组未在输入中披露）",
+      "stage": "互联网草案第04版，非正式标准",
+      "technicalScope": "面向智能体AI的人类委托溯源：令牌绑定人类授权事件与会话，将各智能体委托动作记录为可签名、仅追加的链式跳转，支持仅凭签发者公钥离线验证；本版定义基于ML-DSA与Ed25519或ECDSA P-384的0.2版复合签名，并可与UCAN、ZCAP-LD能力证书元数据兼容；明确非授权协议，不参与访问决策。",
+      "alignment": "与能力委托格式（UCAN、ZCAP-LD）载荷无关兼容，引入后量子复合签名，具备与身份授权类标准互补的审计溯源布局价值；当前为个人草案，需跟踪工作组采纳与征求意见进展。"
+    },
+    "priority": "候选情报",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "pap-f3c539a531b9f837",
+      "pap-f116394a8adc4dec",
+      "pap-a06679313d9d590d"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
     "id": "sta-2b004b1fb80e4df9",
     "title": "IETF OPSAWG 发布 MCP for AIOps 问题陈述与差距分析草案",
     "source": "IETF Datatracker",
@@ -154,6 +232,39 @@
       "thr-11b3fe56d04ec796",
       "pap-861ac7b16a7ef8b8"
     ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sta-4906345ac28de2ca",
+    "title": "IETF WIMSE AI代理凭证证据绑定草案（第04版）",
+    "source": "IETF Datatracker",
+    "date": "2026-12-03",
+    "subCategory": "国际标准(ISO/ITU/3GPP/ETSI)",
+    "summary": "IETF Datatracker发布WIMSE领域AI代理凭证证据绑定互联网草案第04版，属非正式标准。草案将AIMS最小字段映射至SCITT代理执行证据档案，定义绑定工作负载凭证与持久代理的声明、治理策略、证据服务与可选保证声明，并定义in-toto谓词类型及HTTP字段以关联调用与证据。",
+    "analysis": "该草案处于互联网草案阶段，尚未成为正式标准，不宜视为已发布规范。技术范围聚焦AI代理身份管理与审计证据的可验证绑定，涉及WIMSE、SCITT与in-toto交叉。建议持续跟踪版本演进及工作组采纳情况，评估其与现有代理身份、审计日志标准的衔接空间，关注后续是否进入工作组正式立项。",
+    "sourceUrl": "https://datatracker.ietf.org/doc/draft-thaha-wimse-agent-evidence-binding-04/",
+    "sourceUrls": [
+      "https://datatracker.ietf.org/doc/draft-thaha-wimse-agent-evidence-binding-04/"
+    ],
+    "meta": {
+      "org": "IETF",
+      "level": "国际标准/互联网草案",
+      "status": "Internet-Draft（非正式标准）",
+      "standardId": "draft-thaha-wimse-agent-evidence-binding"
+    },
+    "research": {
+      "standardId": "draft-thaha-wimse-agent-evidence-binding",
+      "workingGroup": "IETF WIMSE",
+      "stage": "互联网草案第04版（非正式标准）",
+      "technicalScope": "AI代理凭证与执行证据绑定、审计日志格式与发现、in-toto谓词及HTTP证据关联字段",
+      "nextStep": "跟踪草案后续版本及工作组采纳进展"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
     "attachments": [],
     "locked": false,
     "provenance": "公开信源自动采集"

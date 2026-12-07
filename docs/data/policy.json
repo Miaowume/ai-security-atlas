@@ -2691,5 +2691,425 @@
     "attachments": [],
     "locked": false,
     "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "pol-d41182feb549ab5c",
+    "title": "加拿大人工智能安全研究所发布AI智能体遏制技术指南",
+    "source": "ised-isde.canada.ca",
+    "date": "",
+    "subCategory": "主要国家与地区",
+    "summary": "加拿大人工智能安全研究所（CAISI）发布《AI智能体遏制技术指南》，针对AI智能体在个人与专业场景中可能出现的意外行为，借鉴成熟网络安全方法，提出安全策略与执行机制，包括模型层对齐、策略实施及残余攻击面缓解，旨在帮助组织降低智能体带来的安全风险。",
+    "analysis": "该文件属官方技术指南而非强制性法规，具有治理参考意义。其重点在于以网络安全思路约束AI智能体行为，明确对齐技术仅降低而非消除风险，提示残余攻击面需额外缓解。建议关注其对组织安全义务的引导作用，但不宜视为正式监管要求；后续可跟踪是否转化为强制性合规标准。",
+    "sourceUrl": "https://ised-isde.canada.ca/site/ised/en/technical-guidelines-ai-agent-containment",
+    "sourceUrls": [
+      "https://ised-isde.canada.ca/site/ised/en/technical-guidelines-ai-agent-containment"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "技术指南",
+      "issuer": "加拿大人工智能安全研究所（CAISI）",
+      "legalStatus": "官方技术指南（非强制性法规）",
+      "scope": "使用AI智能体的组织，覆盖个人与专业场景",
+      "requirements": "制定安全策略并采用执行机制，包括模型层对齐、策略实施及残余攻击面缓解",
+      "impact": "为组织提供安全治理参考，降低智能体意外行为风险，但不构成强制合规义务"
+    },
+    "priority": "重点关注",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "sta-d1de865631d68888"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-9c0b4f22c8e1a478",
+    "title": "加拿大部长就《安全社交媒体法案》保护儿童数字安全发表声明",
+    "source": "www.canada.ca",
+    "date": "",
+    "subCategory": "主要国家与地区",
+    "summary": "加拿大遗产部长Miller就拟议《安全社交媒体法案》发布声明，称该法案将为社交媒体服务和AI聊天机器人服务设立新的安全要求，并欢迎各省地区政府对联邦在线安全立法的原则性支持。声明提及与省级同僚讨论AI和社交媒体对青少年的潜在危害，以及课堂技术限制、数字素养教育等既有措施。",
+    "analysis": "该声明属于政策推进过程中的官方表态，而非正式立法。法案仍处拟议阶段，尚未公布具体安全义务条款、适用门槛和执法机制，因此合规影响暂不明确。建议持续跟踪法案正式提交、文本公布及生效时间，重点关注AI聊天机器人服务被纳入监管范围后的义务设计，如风险评估、未成年人保护措施和透明度要求。",
+    "sourceUrl": "https://www.canada.ca/en/canadian-heritage/news/2026/11/statement-by-minister-miller-on-protecting-children-in-the-digital-age.html",
+    "sourceUrls": [
+      "https://www.canada.ca/en/canadian-heritage/news/2026/11/statement-by-minister-miller-on-protecting-children-in-the-digital-age.html"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "部长声明（涉及拟议法案）",
+      "issuer": "加拿大遗产部长",
+      "legalStatus": "拟议阶段，尚未生效",
+      "scope": "拟适用于社交媒体服务及AI聊天机器人服务，重点保护青少年和儿童",
+      "requirements": "拟设立新的安全要求，具体条款尚未公布",
+      "change": "拟引入联邦在线安全立法，将AI聊天机器人服务纳入监管",
+      "impact": "法案尚未正式发布，具体合规义务和影响待文本公布后评估"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-4cf77a0f4ac05ee6",
+    "title": "IMDA与Scale联合推出法律推理基准以推进AI评估",
+    "source": "www.imda.gov.sg",
+    "date": "",
+    "subCategory": "主要国家与地区",
+    "summary": "新加坡资讯通信媒体发展局（IMDA）与Scale联合发布面向法律推理的AI评估基准，旨在提升AI系统在法律场景中的评测能力。该内容来自IMDA官网博客，属评估工具与能力建设披露，未涉及具体法规条文或强制义务。",
+    "analysis": "建议将其视为AI治理能力建设类情报：该基准有助于统一法律推理评测方法，为后续监管与采购提供技术依据，但本身不构成法规或执法行动。需关注其是否被纳入新加坡AI治理框架或行业指南，以及对法律科技供应商合规评测的潜在影响。",
+    "sourceUrl": "https://www.imda.gov.sg/resources/blog/blog-articles/imda-and-scale-advance-ai-evaluation-with-new-legal-reasoning-benchmark",
+    "sourceUrls": [
+      "https://www.imda.gov.sg/resources/blog/blog-articles/imda-and-scale-advance-ai-evaluation-with-new-legal-reasoning-benchmark"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "官方博客/评估基准发布",
+      "issuer": "新加坡资讯通信媒体发展局（IMDA）与Scale",
+      "legalStatus": "非法规性评估工具",
+      "scope": "法律推理场景下的AI系统评估",
+      "requirements": "未披露具体强制安全义务",
+      "change": "未说明相对既有规则的变化",
+      "impact": "为AI法律推理评测提供参考基准，暂不产生直接合规义务"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-f2f8dd285e498140",
+    "title": "加快构建安全可控的人工智能发展体系",
+    "source": "www.news.cn",
+    "date": "",
+    "subCategory": "我国国家战略",
+    "summary": "该文为学者署名评论文章，围绕构建安全可控人工智能发展体系展开，提出完善法律法规、伦理规范和标准体系，坚持包容审慎、分类分级监管，对高风险应用强化安全评估与准入管理，健全数据分级分类、跨境流动、算法备案等制度，并强调多方主体责任与跨境安全协作。",
+    "analysis": "该文属政策解读与建议性评论，非正式法规或官方部署文件，不具直接法律效力，但反映我国人工智能安全治理的政策取向，可作为研判监管方向的参考。其提出的分类分级、负面清单、算法备案、安全评估嵌入研发运营等思路，与现行治理框架方向一致，企业可据此预判合规重点；引用时须区分评论建议与正式制度，避免将文中主张误作已生效规则。",
+    "sourceUrl": "https://www.news.cn/tech/20261201/0321dc048763465883c6dd18a83642fe/c.html",
+    "sourceUrls": [
+      "https://www.news.cn/tech/20261201/0321dc048763465883c6dd18a83642fe/c.html"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "学者署名评论文章（非正式法规）",
+      "issuer": "新华网刊发，作者为广西社会科学院党组书记、院长张洪石",
+      "legalStatus": "政策解读与建议，非正式发布法规",
+      "scope": "人工智能技术研发与应用主体，政府、企业、行业组织等多方主体",
+      "requirements": "完善法律法规、伦理规范和标准体系；坚持包容审慎、分类分级，对高风险应用强化安全评估、测试验证、持续监测和准入管理；健全数据分级分类、跨境流动、算法备案制度；以负面清单明确安全红线；落实政府监管、企业负责、行业自律、社会监督责任体系；加强跨境安全协作",
+      "change": "文中未明确说明相对既有规则的具体变化",
+      "impact": "不产生直接合规义务，但提示分类分级监管、安全评估、算法备案等合规重点方向"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-7efeeef936760762",
+    "title": "我国牵头推动全球首个生成式人工智能治理国际标准提案",
+    "source": "www.news.cn",
+    "date": "",
+    "subCategory": "国际组织与多边机制",
+    "summary": "新华社报道，市场监管总局发布会披露，我国联合多国编制《信息技术 人工智能 生成式人工智能系统风险应对指南》国际标准，为全球首个针对生成式人工智能治理的国际标准提案，聚焦深度伪造、模型投毒等共性风险，为形成全球风险管理共识提供支撑。",
+    "analysis": "该信息属官方发布会披露的标准提案进展，具有人工智能治理国际规则塑造意义，但尚处提案阶段，非正式发布或生效标准，不构成强制合规义务。建议持续跟踪其在国际标准组织中的立项与表决进展、参与国范围及风险应对条款设计，评估其对国内生成式人工智能企业跨境合规与风险管理实践的潜在影响，避免将提案误读为已生效规则。",
+    "sourceUrl": "https://www.news.cn/tech/20261124/f75a28861dff4c558ac6ae1d6d2d6f6c/c.html",
+    "sourceUrls": [
+      "https://www.news.cn/tech/20261124/f75a28861dff4c558ac6ae1d6d2d6f6c/c.html"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "国际标准提案（非正式发布）",
+      "issuer": "我国联合多国共同编制，经市场监管总局发布会披露",
+      "legalStatus": "提案阶段，尚未发布或生效",
+      "scope": "生成式人工智能系统，针对深度伪造、模型投毒等全球共性风险",
+      "requirements": "提出生成式人工智能系统风险应对指南，推动全球风险管理共识",
+      "change": "全球首个针对生成式人工智能治理的国际标准提案",
+      "impact": "若推进落地，可能影响生成式人工智能企业的国际风险管理与跨境合规实践"
+    },
+    "priority": "重点关注",
+    "tags": [
+      "深度伪造",
+      "数据投毒"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "pap-c5fdf248268cf10b",
+      "pap-7e5d0473aed7e17e",
+      "thr-9d5e2134217f979a"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-0cc7bbc7dac97b42",
+    "title": "ITU“AI for Good”基础模型评估共享标准讨论",
+    "source": "aiforgood.itu.int",
+    "date": "",
+    "subCategory": "国际组织与多边机制",
+    "summary": "国际电信联盟“AI for Good”平台刊文，介绍专家围绕基础模型评估共享标准的讨论：主张从孤立模型测试转向覆盖工具、记忆、智能体及第三方服务的全生命周期持续评估，强调安全、公平、可控与国际协调，并呼吁让受影响社区参与评估。",
+    "analysis": "该内容为国际组织平台上的专家观点与讨论综述，并非正式标准或监管文件，不具约束力。建议将其作为基础模型评估国际规则走向的观察线索，关注全生命周期评估、第三方与智能体风险、参与式评估等提法是否进入后续正式标准或各国监管文本；引用时须区分专家建议与官方立场，避免误读为已发布规范。",
+    "sourceUrl": "https://aiforgood.itu.int/building-shared-standards-for-foundation-model-evaluation",
+    "sourceUrls": [
+      "https://aiforgood.itu.int/building-shared-standards-for-foundation-model-evaluation"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "专家讨论综述（非正式文件）",
+      "issuer": "国际电信联盟“AI for Good”平台",
+      "legalStatus": "讨论性内容，无法律约束力",
+      "scope": "基础模型评估相关开发者、评估机构、政府及受影响社区",
+      "requirements": "全生命周期持续评估，配套护栏、可观测性与安全控制；重视安全、公平、可控；开展参与式评估",
+      "impact": "暂无直接合规义务，但可能影响未来国际评估标准与监管取向"
+    },
+    "priority": "候选情报",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "sta-d1de865631d68888"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-19b4cf41057b6ed2",
+    "title": "江苏发布“三年行动方案” 推动人工智能与金融“双向奔赴”",
+    "source": "js.news.cn",
+    "date": "",
+    "subCategory": "国内法规与监管",
+    "summary": "江苏发布人工智能与金融融合三年行动方案，聚焦资源配置、服务优化、风险防控、监管治理四大领域，细化15条措施，覆盖全领域全类型应用场景，并强调多方合力构建生态。",
+    "analysis": "该方案属地方性政策部署，涉及金融领域人工智能应用与监管治理，具有一定治理与合规意义。但公开信息未明确发布主体、文号、生效时间及具体安全义务，建议核实原文后再评估其约束力与合规影响，当前宜作候选情报跟踪。",
+    "sourceUrl": "https://js.news.cn/20261121/9ce364254e1c471a8f269b98a5574b7f/c.html",
+    "sourceUrls": [
+      "https://js.news.cn/20261121/9ce364254e1c471a8f269b98a5574b7f/c.html"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "行动方案",
+      "issuer": "江苏（具体发布主体待核实）",
+      "legalStatus": "政策文件（待核实是否正式发布）",
+      "scope": "江苏省人工智能与金融融合相关领域",
+      "requirements": "聚焦资源配置、服务优化、风险防控、监管治理，细化15条措施",
+      "impact": "对当地金融机构及人工智能服务提供者形成政策引导，具体合规义务待原文确认"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-5e465f9b340f5481",
+    "title": "中国发布以人工智能赋能城市治理的指导意见",
+    "source": "english.news.cn",
+    "date": "",
+    "subCategory": "我国国家战略",
+    "summary": "据新华社报道，住房城乡建设部等部门联合发布人工智能赋能城市治理指导意见，要求建设覆盖城市更新、工程监管、住房和市政设施管理的高质量数据集，支持行业大模型与智能体应用，提出到2030年完成一批旗舰创新项目并形成可复制治理模式，属于“人工智能+”行动部署的一部分。",
+    "analysis": "该文件属于我国推动人工智能在公共治理领域战略部署的官方政策文件，具有明确治理应用导向，但公开摘要未披露具体安全义务、监管措施及生效安排。建议持续跟踪正式文本，重点核实数据安全、算法治理、应用准入与责任划分等要求，并区分政策部署与强制性法规，避免将新闻解读等同于正式立法。",
+    "sourceUrl": "https://english.news.cn/20261202/bb54707e10234cb087feb7387dab00a2/c.html",
+    "sourceUrls": [
+      "https://english.news.cn/20261202/bb54707e10234cb087feb7387dab00a2/c.html"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "部门联合发布的指导意见（政策文件）",
+      "issuer": "住房和城乡建设部牵头，多部门联合发布",
+      "legalStatus": "已发布政策文件",
+      "scope": "城市治理领域，涵盖城市更新、工程建设监管、住房和市政设施管理",
+      "requirements": "建设高质量城市治理数据集，支持行业大模型和人工智能体应用，推进人工智能与城市治理深度融合",
+      "change": "作为“人工智能+”行动在城市治理领域的具体部署，推动人工智能应用扩展",
+      "impact": "引导地方和行业主体参与智慧城市人工智能应用，具体合规义务有待正式文本明确"
+    },
+    "priority": "重点关注",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "sta-d1de865631d68888"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-5f619615e6c27227",
+    "title": "欧盟《人工智能法案》执法框架官方说明",
+    "source": "digital-strategy.ec.europa.eu",
+    "date": "",
+    "subCategory": "主要国家与地区",
+    "summary": "欧盟委员会官网发布《人工智能法案》执法框架说明，明确执法由AI办公室、欧洲数据保护监督局及成员国主管机构分工承担；通用人工智能模型提供者须履行透明度、版权合规及最先进模型的安全保障义务；违规最高可处3500万欧元或全球年营业额7%罚款。",
+    "analysis": "该页面为欧盟委员会对既有《人工智能法案》执法安排的官方说明，属执法与监管实施层面的权威披露，而非新立法。分析建议：关注AI办公室与成员国主管机构的职权划分对跨境合规的影响；通用人工智能模型提供者的透明度、版权与系统性风险安全义务是重点合规领域；最高罚款额度体现强监管取向，企业应据此评估在欧部署风险。",
+    "sourceUrl": "https://digital-strategy.ec.europa.eu/en/policies/enforcement-ai-act",
+    "sourceUrls": [
+      "https://digital-strategy.ec.europa.eu/en/policies/enforcement-ai-act"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "官方执法框架说明",
+      "issuer": "欧盟委员会",
+      "legalStatus": "已生效法案的执法实施说明",
+      "scope": "欧盟境内人工智能系统及通用人工智能模型提供者、部署者",
+      "requirements": "通用人工智能模型透明度与版权合规；最先进模型须防范化学、生物、放射、核、失控、网络攻击、有害操纵等系统性风险；违规最高罚款3500万欧元或全球年营业额7%",
+      "change": "明确AI办公室、欧洲数据保护监督局与成员国主管机构的执法分工及处罚机制",
+      "impact": "在欧运营的AI提供者需按义务层级建立合规体系，高风险及通用模型面临较高执法与罚款风险"
+    },
+    "priority": "重点关注",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-aa40a95fb9ed0765",
+    "title": "Evidence & Trends in AI Monitorability",
+    "source": "www.aisi.gov.uk",
+    "date": "",
+    "subCategory": "主要国家与地区",
+    "summary": "英国AI安全研究所发布研究简报，指出前沿AI系统日益以自主智能体形式部署，对齐问题尚未解决，监督与可监控性成为AI安全关键环节。该所通过部署前测试追踪可监控性相关属性，发现多项属性正在减弱，部分速度快于预期，并提及测试期间发生的事故。",
+    "analysis": "该材料为英国AI安全研究所的研究披露，非正式法规或监管文件，但具有官方机构对前沿AI可监控性风险的技术评估意义。建议关注其结论对AI安全治理议程的潜在影响，尤其是智能体自主性上升与监督能力下降之间的张力；不宜将其视为具有约束力的合规义务，后续可跟踪该机构是否据此提出测试标准或政策建议。",
+    "sourceUrl": "https://www.aisi.gov.uk/research/evidence-trends-in-ai-monitorability",
+    "sourceUrls": [
+      "https://www.aisi.gov.uk/research/evidence-trends-in-ai-monitorability"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "研究简报/技术披露",
+      "issuer": "英国AI安全研究所（UK AISI）",
+      "legalStatus": "非约束性研究披露",
+      "scope": "前沿AI模型及自主智能体系统的部署前测试与运行监督",
+      "requirements": "追踪可监控性相关属性，使用监控器（含LLM监控）审查智能体工具调用、输出及思维链，以在危害发生前阻断行为",
+      "change": "指出多项可监控性属性正在减弱，部分快于预期，并提及测试期间发生的事故",
+      "impact": "提示开发者与监管方需加强智能体运行监督与事后调查能力，可能影响未来AI安全测试与治理讨论"
+    },
+    "priority": "重点关注",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "sta-d1de865631d68888"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-0dcac889ff19b62f",
+    "title": "英国AISI：AI系统可监控性正在减弱",
+    "source": "www.aisi.gov.uk",
+    "date": "",
+    "subCategory": "主要国家与地区",
+    "summary": "英国AI安全研究所（AISI）发布博客，指出AI系统日益以智能体形式执行长链条自主任务，开发者尚无法保证其行为符合预期，测试中已出现偏离案例。AISI称其2026年5月报告曾预警监督基础可能被侵蚀，此后对前沿模型部署前测试显示支撑可监控性的多项属性正在减弱，部分快于预期。",
+    "analysis": "该文属研究机构技术披露，非正式法规，但直接指向AI安全监管的核心能力——可监控性与事后审计。建议关注其提出的“以AI监控AI”路径的局限，以及可监控性弱化对现有合规评估、事故调查和执法取证的影响；可作为我国AI安全治理与前沿模型测试标准研究的参考，但不宜视为具有约束力的监管要求。",
+    "sourceUrl": "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor",
+    "sourceUrls": [
+      "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "研究机构博客/技术披露",
+      "issuer": "英国AI安全研究所（AISI）",
+      "legalStatus": "非规范性研究披露",
+      "scope": "前沿AI模型及以智能体形式部署的AI系统",
+      "requirements": "强调对AI智能体使用过程的监督、行为追踪与事故后溯源，提出以AI监控AI的路径",
+      "change": "指出支撑可监控性的属性正在减弱，部分快于预期",
+      "impact": "可能影响AI安全评估、事故调查与监管取证能力，对合规监测机制构成挑战"
+    },
+    "priority": "重点关注",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "sta-d1de865631d68888"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-91bff7c24d5e9c7c",
+    "title": "阿联酋政府发布Agentic AI政府服务部署框架与统一指南",
+    "source": "u.ae",
+    "date": "",
+    "subCategory": "主要国家与地区",
+    "summary": "阿联酋政府官网披露，国家Agentic AI委员会发布政府服务设计统一指南，并设框架要求到2028年50%政府部门、服务与运营使用Agentic AI。指南强调AI助手理解需求、执行授权操作、保护隐私并在需要时提供人工支持，同时提出提升公务员AI技能与建立治理框架。",
+    "analysis": "该材料属官方平台披露的战略部署与操作指南，非正式立法。建议关注其治理框架、隐私保护与人工兜底要求，以及50%量化目标对政府AI采购与合规的牵引作用；需核实文件法律性质与生效状态，不宜视为具约束力法规。",
+    "sourceUrl": "https://u.ae/en/about-the-uae/digital-uae/digital-technology/Agentic-AI-for-Government-Services",
+    "sourceUrls": [
+      "https://u.ae/en/about-the-uae/digital-uae/digital-technology/Agentic-AI-for-Government-Services"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "政府战略框架与统一指南",
+      "issuer": "阿联酋国家Agentic AI委员会",
+      "legalStatus": "政策框架/指南（非正式法规）",
+      "scope": "阿联酋政府实体及其政府服务与运营",
+      "requirements": "使用Agentic AI需建立治理框架，保护用户隐私，必要时提供人工支持，并提升政府雇员AI技能",
+      "change": "首次设定2028年50%政府领域使用Agentic AI的量化目标并发布统一服务设计指南",
+      "impact": "推动政府服务重构与AI采购，要求政府实体落实治理、隐私与人工监督合规安排"
+    },
+    "priority": "重点关注",
+    "tags": [
+      "智能体安全",
+      "隐私保护"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "sta-ae69b03931b73b0e",
+      "thr-11b3fe56d04ec796",
+      "pap-3dc917ad25dbe2d7"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-f25d22046aa445ea",
+    "title": "北京发布具身智能机器人创新发展行动计划：六大工程含安全治理",
+    "source": "english.beijing.gov.cn",
+    "date": "",
+    "subCategory": "我国国家战略",
+    "summary": "北京市发布具身智能机器人创新发展行动计划，部署六大工程，涵盖具身智能技术跃升、京津冀产业链协同、技术创新能力提升、规模化应用推广、产业生态引领及安全治理优先。计划聚焦视觉-语言-动作模型、世界模型与强化学习等基础模型突破，并在工作场所安全、应急救援、城市安全等专用领域形成至少10个标杆场景，三年内培育至少15个可复制解决方案。",
+    "analysis": "该文件属地方性产业政策与战略部署，兼具人工智能安全治理导向。其安全意义主要体现在两方面：一是将“安全治理优先”列为六大工程之一，表明具身智能在物理环境中的安全风险已被纳入政策议程；二是专用领域场景直接指向工作场所安全、应急救援与城市安全，涉及机器人在高风险环境中的部署安全。建议关注后续配套的安全标准、测试评估与准入要求，以及基础模型能力提升与安全治理工程之间的衔接。当前公开摘要未披露具体安全义务条款、监管主体与生效时间，合规影响尚待细则明确，暂不宜按正式法规对待。",
+    "sourceUrl": "https://english.beijing.gov.cn/beijinginfo/sci/latesttrends/202611/t20261123_4955532.html",
+    "sourceUrls": [
+      "https://english.beijing.gov.cn/beijinginfo/sci/latesttrends/202611/t20261123_4955532.html"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "地方性行动计划（政策文件）",
+      "issuer": "北京市（具体发布部门未在摘要中明确）",
+      "legalStatus": "已发布（具体状态待核实）",
+      "scope": "具身智能机器人产业，涵盖基础模型研发、京津冀产业链协同、应用场景推广及安全治理",
+      "requirements": "推进视觉-语言-动作模型、世界模型与强化学习等技术突破；在专用领域形成标杆场景与可复制解决方案；将安全治理列为优先工程（具体安全义务未披露）",
+      "impact": "对具身智能企业形成产业引导与场景准入预期，安全治理工程可能带来后续标准与评估要求，具体合规义务待配套细则明确"
+    },
+    "priority": "重点关注",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
   }
 ]

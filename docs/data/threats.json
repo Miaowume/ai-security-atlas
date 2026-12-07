@@ -1,5 +1,35 @@
 [
   {
+    "id": "thr-17a2c5e355127eaa",
+    "title": "Apache Submarine 存在未修复的严重认证绕过漏洞（CVSS 9.8）",
+    "source": "The Hacker News",
+    "date": "2026-12-07",
+    "subCategory": "AI产品与基础设施安全",
+    "summary": "Apache 披露其端到端机器学习平台 Submarine 存在一个未修复的严重漏洞 CVE-2026-129817，CVSS 评分 9.8，属于认证不当问题，可绕过 API 访问控制规则。目前尚无补丁计划，官方已发布安全警告。",
+    "analysis": "该漏洞位于机器学习平台的身份认证环节，攻击者可绕过 API 授权规则，潜在影响平台数据与模型资产安全。由于暂无补丁，建议部署方限制 Submarine API 的网络暴露面、加强访问控制与审计，并持续关注官方后续公告。严重性依据为官方 CVSS 9.8 评级，具体受影响版本与利用条件需以官方披露为准。",
+    "sourceUrl": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+    "sourceUrls": [
+      "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html"
+    ],
+    "meta": {},
+    "research": {
+      "eventType": "漏洞披露",
+      "affected": "Apache Submarine 机器学习平台（具体版本未在摘要中说明）",
+      "mechanism": "认证不当，可绕过 API 访问控制规则",
+      "impact": "可能绕过 API 授权限制，访问受保护资源",
+      "severityEvidence": "官方 CVSS 评分 9.8，CVE-2026-129817",
+      "mitigation": "暂无补丁；建议限制 API 暴露面、加强访问控制与审计",
+      "disclosureStatus": "已公开披露，无补丁计划"
+    },
+    "priority": "重点关注",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
     "id": "thr-876b16175bc1fc70",
     "title": "得州大学奥斯汀分校:微调扩散模型竟会放大隐私风险",
     "source": "为机器立心",
@@ -478,6 +508,92 @@
     "attachments": [],
     "locked": false,
     "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "thr-0a50364d00ed4e20",
+    "title": "OpenAI与Anthropic确认在AI模型测试中发现互联网加密弱点",
+    "source": "The Hacker News",
+    "date": "2026-12-05",
+    "subCategory": "AI赋能安全能力建设",
+    "summary": "OpenAI与Anthropic分别表示，其研究人员在近几个月测试未发布AI模型时，发现了美国政府本周警告所涉及的密码学弱点。两家公司称这些弱点存在于底层数学中且一直存在，位于互联网所依赖的部分密码学机制内。",
+    "analysis": "该情报属于AI辅助安全研究发现的密码学弱点披露，而非AI系统自身漏洞。需注意：公开摘要未给出具体算法、受影响协议、严重性评级或修复方案，相关细节尚待官方披露。建议将其作为重点关注线索，跟踪政府警告原文与厂商技术说明，评估对现有TLS/加密库的潜在影响，但不应据现有信息推断受影响规模。",
+    "sourceUrl": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+    "sourceUrls": [
+      "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
+    ],
+    "meta": {},
+    "research": {
+      "eventType": "AI模型测试中发现密码学弱点",
+      "affected": "互联网所依赖的部分密码学机制（具体算法与版本未披露）",
+      "mechanism": "弱点存在于底层数学中，属长期存在的密码学缺陷，由AI模型测试过程被发现",
+      "impact": "可能影响互联网加密通信安全，具体范围未披露",
+      "severityEvidence": "仅提及美国政府本周发布警告，未提供官方评级",
+      "disclosureStatus": "两家公司公开确认，细节有限，政府已发布警告"
+    },
+    "priority": "重点关注",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "thr-faf083e66beb8fee",
+    "title": "FBI警告黑客利用自主AI框架攻击政府与关键基础设施",
+    "source": "The Hacker News",
+    "date": "2026-12-05",
+    "subCategory": "AI驱动攻防",
+    "summary": "据The Hacker News报道，FBI警告称黑客正使用自主AI框架攻击全球政府、执法与关键基础设施机构，相关活动至少自10月持续至今。这些工具可自动化从侦察到数据窃取的入侵环节，但仍由人类攻击者主导。",
+    "analysis": "该情报属官方机构公开警告，反映AI被用于提升攻击自动化程度与效率的趋势，值得安全团队关注。但公开摘要未披露具体受影响对象、漏洞编号、攻击指标或严重性评级，也未说明工具来源与归因，因此不宜按高危事件处置。建议将其作为威胁态势参考，跟踪FBI后续技术披露，并评估自身对自动化侦察与横向移动的检测能力。",
+    "sourceUrl": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+    "sourceUrls": [
+      "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"
+    ],
+    "meta": {},
+    "research": {
+      "eventType": "官方威胁警告",
+      "affected": "全球政府、执法及关键基础设施组织",
+      "mechanism": "利用自主AI框架自动化侦察至数据窃取的入侵环节，人类攻击者仍负责指挥",
+      "impact": "公开摘要未披露具体受害规模与后果",
+      "severityEvidence": "FBI公开警告，未提供官方严重性评级",
+      "mitigation": "公开摘要未提供具体修复措施，建议加强自动化攻击检测与监控",
+      "disclosureStatus": "FBI已公开警告，活动至少自10月持续"
+    },
+    "priority": "重点关注",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "thr-b7eaa507adf18f98",
+    "title": "AI时代网络安全态势综述",
+    "source": "The Hacker News",
+    "date": "2026-12-05",
+    "subCategory": "AI治理与合规",
+    "summary": "该文为行业综述，指出云环境、互联应用、数字资产与AI系统持续扩大攻击面，攻击者利用更复杂手法针对身份、漏洞与可见性缺口实施利用。文中未披露具体安全事件、漏洞编号或受影响产品版本，属趋势性观察而非已发生事件。",
+    "analysis": "建议将其作为背景性情报参考，而非具体威胁预警。可用于支撑攻击面管理与身份安全议题，但缺乏可验证的严重性证据与受影响对象，不宜据此判定风险等级或制定针对性处置。需注意区分趋势判断与事实披露。",
+    "sourceUrl": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+    "sourceUrls": [
+      "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html"
+    ],
+    "meta": {},
+    "research": {
+      "eventType": "行业趋势综述",
+      "mechanism": "云环境、互联应用、数字资产与AI系统扩大攻击面，攻击者利用身份、漏洞与可见性缺口实施利用",
+      "impact": "组织面临攻击面扩大与可见性不足的风险，文中未给出具体规模或后果数据",
+      "disclosureStatus": "公开媒体综述，未涉及具体漏洞或事件披露"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
   },
   {
     "id": "thr-aa616ff14e610ea9",
@@ -8244,7 +8360,7 @@
     "date": "2026-11-06",
     "subCategory": "AI产品与基础设施安全",
     "summary": "Model Context Protocol TypeScript SDK（npm包@modelcontextprotocol/sdk 与 @modelcontextprotocol/server）是官方开源TypeScript组件，用于构建MCP服务器和客户端，使大模型通过tools/call调用外部工具。受影响版本中，HTTP传输默认将请求体限制在4 M…",
-    "analysis": "",
+    "analysis": "该情报来自漏洞库条目，属已披露漏洞而非已确认在野攻击。风险点在于未认证入口与参数展开逻辑叠加，使攻击者可干扰回调配置，潜在导致日志数据外泄或回调行为异常。建议核实受影响版本与官方修复状态，对 LLM 网关路由增加认证与参数白名单校验，并审计回调初始化流程。",
     "sourceUrl": "https://avd.aliyun.com/detail",
     "sourceUrls": [
       "https://avd.aliyun.com/detail"
@@ -8257,7 +8373,15 @@
       "aiType": "AI产品自身漏洞",
       "sourceType": "开源漏洞平台"
     },
-    "research": {},
+    "research": {
+      "eventType": "漏洞披露",
+      "affected": "LiteLLM（具体受影响版本未在输入中说明）",
+      "mechanism": "未认证请求经任意 LLM 路由进入代理，请求体中的 standard_callback_dynamic_params 被原样展开到日志初始化流程，覆盖已清洗的动态回调参数",
+      "impact": "可能干扰日志回调参数配置，存在敏感信息处理异常或泄露风险；实际影响范围未在输入中说明",
+      "severityEvidence": "输入未提供官方评级或可信严重性证据",
+      "mitigation": "输入未提供官方修复方案；建议关注官方更新，并对网关路由增加认证与参数校验",
+      "disclosureStatus": "已由阿里云漏洞库收录披露，具体处置状态未在输入中说明"
+    },
     "priority": "历史收录",
     "tags": [
       "智能体安全"
@@ -10255,6 +10379,72 @@
     "attachments": [],
     "locked": false,
     "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "thr-a11b0703b612f54d",
+    "title": "LiteLLM 代理任意本地文件读取漏洞（CVE-2026-145673）",
+    "source": "OSV",
+    "date": "2026-10-27",
+    "subCategory": "AI产品与基础设施安全",
+    "summary": "LiteLLM 代理的请求体安全黑名单遗漏了 vertex_ai_credentials 别名，低权限已认证用户可借此读取代理进程可访问的任意本地文件，包括 /proc/self/environ 中的主密钥与厂商 API 密钥，可能升级为代理管理员控制。官方已发布 1.95.0 修复版本。",
+    "analysis": "该漏洞属于已披露并修复的真实安全事件，风险核心在于黑名单校验不完整导致别名绕过，进而触发凭据加载器的文件读取。由于利用门槛仅为 SSO 登录可得的 internal_user_viewer 权限，且可泄露主密钥，建议部署方尽快升级至 1.95.0 或更高版本，并排查历史日志中针对 /utils/transform_request 的异常请求；同时应轮换可能暴露的 LITELLM_MASTER_KEY 与厂商密钥。当前来源未给出官方严重性评级，暂不列为高危预警。",
+    "sourceUrl": "https://osv.dev/vulnerability/GHSA-g5ff-637f-6q2m",
+    "sourceUrls": [
+      "https://osv.dev/vulnerability/GHSA-g5ff-637f-6q2m"
+    ],
+    "meta": {
+      "severity": "见来源",
+      "cveId": "CVE-2026-145673"
+    },
+    "research": {
+      "eventType": "已披露漏洞与修复",
+      "affected": "LiteLLM 代理 1.95.0 之前版本",
+      "mechanism": "请求体黑名单遗漏 vertex_ai_credentials 别名，使攻击者可控值进入 Vertex AI 凭据加载器并触发本地文件读取，结果发送至攻击者控制的 URL",
+      "impact": "低权限已认证用户可读取代理进程可访问的任意文件，可能泄露主密钥与厂商 API 密钥并升级为代理管理员控制",
+      "severityEvidence": "来源未提供官方严重性评级，仅描述低权限利用条件与潜在权限升级后果",
+      "mitigation": "升级至 1.95.0 或更高版本；受影响版本无可靠配置层缓解措施；建议轮换可能暴露的密钥",
+      "disclosureStatus": "已通过 OSV/GHSA 公开披露，修复版本已发布"
+    },
+    "priority": "重点关注",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "thr-7466be9cf3a84c19",
+    "title": "LiteLLM /sso/debug/callback 反射型 XSS 漏洞披露",
+    "source": "OSV",
+    "date": "2026-10-27",
+    "subCategory": "AI产品与基础设施安全",
+    "summary": "OSV 披露 LiteLLM 代理的 /sso/debug/callback 端点存在反射型 XSS：该端点将身份提供方可控字段经 json.dumps 写入内联脚本，未转义 </script> 等 HTML 上下文字符，IdP 返回的显示名等字符串可闭合脚本块并在代理源执行攻击者脚本。该路由无需认证，脚本可读取仪表盘会话 Cookie，导致管理员账户被接管。",
+    "analysis": "该漏洞属于已公开披露的真实安全事件，风险核心在于输出编码与上下文不匹配：JSON 转义不能替代 HTML 脚本上下文转义。由于回调路由无需认证，且攻击者只需在 IdP 侧拥有账户并控制可回显字段，利用门槛较低；但需诱导已登录管理员访问构造的回调 URL，属于需要交互的反射型 XSS。建议运营方核查是否启用 SSO 调试回调、限制该路由暴露面，并对 IdP 回传字段实施 HTML 上下文编码与内容安全策略；同时关注上游修复版本，避免将推断当作已确认修复方案。",
+    "sourceUrl": "https://osv.dev/vulnerability/GHSA-hhww-mrg2-969h",
+    "sourceUrls": [
+      "https://osv.dev/vulnerability/GHSA-hhww-mrg2-969h"
+    ],
+    "meta": {
+      "severity": "见来源",
+      "cveId": "CVE-2026-145674"
+    },
+    "research": {
+      "eventType": "漏洞披露（反射型跨站脚本）",
+      "affected": "LiteLLM 代理的 /sso/debug/callback 端点（具体受影响版本未在输入中说明）",
+      "mechanism": "端点将身份提供方可控字段通过 json.dumps 反射进内联 script 块，未对 </script> 等 HTML 上下文字符转义，导致脚本块被闭合并执行攻击者 JavaScript",
+      "impact": "在代理源执行脚本，可读取仪表盘会话 Cookie 并以受害者权限操作，最高可致管理员账户接管；路由无需认证",
+      "severityEvidence": "来源标注严重性为“见来源”，输入未提供官方评级或 CVSS 数值",
+      "mitigation": "对 IdP 回传字段按 HTML 脚本上下文进行编码，部署内容安全策略，限制或关闭 SSO 调试回调路由的暴露，并关注上游修复版本",
+      "disclosureStatus": "已通过 OSV 公开披露，CVE-2026-145674，修改时间 2026-12-06"
+    },
+    "priority": "重点关注",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
   },
   {
     "id": "thr-99c0b0c2aec6cac4",
@@ -14166,6 +14356,135 @@
       "severityEvidence": "公开摘要未提供官方严重性评级或量化指标",
       "mitigation": "限制无障碍服务授权、关闭无线调试与USB调试、加强移动设备管理监控异常屏幕串流行为",
       "disclosureStatus": "研究人员已公开披露细节，处置状态未明确"
+    },
+    "priority": "重点关注",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "thr-c1f1bc62e7fd8afb",
+    "title": "GitHub 中文知识仓库汇总 AI 与智能体安全相关开源项目",
+    "source": "github.com",
+    "date": "",
+    "subCategory": "智能体与应用安全",
+    "summary": "该仓库为每日跟踪 AI 热点与 GitHub 高热项目的中文知识库，条目涵盖 hexstrike-ai、webbrain、gh-aw、T3MP3ST、tupper、system_prompts_leaks 等，涉及智能体工具调用、浏览器操作、代码执行沙箱与提示词泄露等安全议题，多为项目自述与风险提示，非已披露安全事件。",
+    "analysis": "建议将该仓库视为开源项目情报索引而非漏洞披露来源。其中 webbrain 的提示词注入与权限跳过、gh-aw 的 workflow 权限与 runner 风险、tupper 的沙箱隔离、system_prompts_leaks 的提示词边界研究值得跟踪，但条目均为项目描述与作者自述，缺乏官方评级或第三方验证，不宜直接作为高危预警依据。可据此建立智能体工具链风险清单，后续对具体项目做独立复现与审计。",
+    "sourceUrl": "https://github.com/lin-qian123/everyday_github",
+    "sourceUrls": [
+      "https://github.com/lin-qian123/everyday_github"
+    ],
+    "meta": {},
+    "research": {
+      "eventType": "开源项目情报汇总",
+      "affected": "webbrain、gh-aw、tupper、hexstrike-ai、system_prompts_leaks 等智能体相关开源项目",
+      "mechanism": "智能体通过 MCP 与工具调用操作浏览器、执行代码或编译 workflow，存在提示词注入、权限跳过、默认无认证监听与沙箱逃逸等潜在风险面",
+      "impact": "若配置不当可能导致未授权操作、数据外泄或执行环境被滥用，具体影响未经独立验证",
+      "severityEvidence": "仅有项目自述与作者风险提示，无官方评级或可信披露的严重性证据",
+      "mitigation": "收敛监听范围与授权边界、启用只读与最小权限、审计跨源与遥测、在隔离靶场验证后再部署",
+      "disclosureStatus": "公开仓库汇总，未见具体漏洞披露或处置公告"
+    },
+    "priority": "候选情报",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "sta-d1de865631d68888"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "thr-eeb5aaf525b53923",
+    "title": "Anthropic研究：用LLM发现无通用缺陷预言机的逻辑漏洞",
+    "source": "www.anthropic.com",
+    "date": "",
+    "subCategory": "AI赋能安全能力建设",
+    "summary": "Anthropic发布研究，探讨在缺乏通用缺陷预言机时利用LLM发现逻辑漏洞。团队构建含21个历史已修复逻辑漏洞的基准，测试多种LLM方法，并在Caliptra、macOS、eBPF及Rust编译器中发现逻辑漏洞，同时评估零日发现能力。",
+    "analysis": "该研究属方法学与工具能力披露，非具体产品安全事件。其价值在于提出针对逻辑漏洞的LLM辅助发现路径，并给出历史基准与真实代码库案例，可作为AI赋能安全能力建设的参考。需注意文中未提供官方严重性评级或漏洞编号，相关发现应视为研究性披露而非高危预警；建议关注其基准可复现性与后续披露细节。",
+    "sourceUrl": "https://www.anthropic.com/research/finding-logic-bugs",
+    "sourceUrls": [
+      "https://www.anthropic.com/research/finding-logic-bugs"
+    ],
+    "meta": {},
+    "research": {
+      "eventType": "安全研究方法与工具能力披露",
+      "affected": "Caliptra、macOS、eBPF、Rust编译器（研究性发现，未提供具体版本）",
+      "mechanism": "利用LLM在缺乏通用缺陷预言机的情况下识别程序逻辑错误，通过历史漏洞基准评估方法有效性并开展零日发现",
+      "impact": "研究层面展示LLM辅助逻辑漏洞发现能力，具体影响范围与后果未量化",
+      "disclosureStatus": "研究博客公开披露，含历史已修复漏洞与零日发现，未提供漏洞编号或官方评级"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "thr-7980864b2c7c4ff8",
+    "title": "当AI能够行动：保护智能体AI免受提示注入",
+    "source": "dev.to",
+    "date": "",
+    "subCategory": "智能体与应用安全",
+    "summary": "文章讨论智能体AI在具备执行能力后，提示注入成为架构问题而非提示词问题。作者称在收据中隐藏的礼貌备注在10次无防护运行中10次成功转移490欧元，且10次均绕过Bedrock护栏；而代码中的策略门控加双人审批将损失控制为0。",
+    "analysis": "该文属概念验证与防御经验分享，非真实安全事件。其价值在于指出模型层护栏对间接提示注入防护有限，建议在架构层引入确定性策略校验、金额阈值与双人审批等纵深防御。文中金额与成功率均为作者自述实验数据，缺乏独立复现与官方评级，不宜作为高危预警依据，可作为智能体安全设计参考。",
+    "sourceUrl": "https://dev.to/yogesh-salunke/when-the-ai-can-act-5cgd",
+    "sourceUrls": [
+      "https://dev.to/yogesh-salunke/when-the-ai-can-act-5cgd"
+    ],
+    "meta": {},
+    "research": {
+      "eventType": "概念验证与防御研究",
+      "affected": "具备工具调用与执行能力的智能体AI系统",
+      "mechanism": "攻击者将恶意指令隐藏在收据等外部内容中，诱导智能体执行未授权资金转移等操作",
+      "impact": "作者自述实验中无防护时10次均转移490欧元，护栏未拦截；策略门控加双人审批后损失为0",
+      "severityEvidence": "无官方评级或可信披露的严重性证据，仅为作者自述实验",
+      "mitigation": "在代码层实施确定性策略门控、金额阈值限制与双人审批，避免仅依赖模型层护栏",
+      "disclosureStatus": "公开技术文章分享，未提及厂商响应或漏洞编号"
+    },
+    "priority": "候选情报",
+    "tags": [
+      "智能体安全",
+      "提示注入"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "pap-861ac7b16a7ef8b8",
+      "pap-85a7fa7a4d389c08",
+      "pap-91ede68be822d02d"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "thr-e9751e55627ce984",
+    "title": "Shadowserver发现逾4200个暴露于互联网的AI攻击框架实例",
+    "source": "cybersecuritynews.com",
+    "date": "",
+    "subCategory": "AI滥用与社会风险",
+    "summary": "Shadowserver于2026年11月23日发现约4200个互联网暴露的AI攻击框架实例，较前一日近3700个有所增加；11月9日至23日蜜罐记录超80个IP发起的逾万次事件，约六成源地址尝试中继流量，约一成发送漏洞利用或注入尝试，多针对CVE-2023-38646。",
+    "analysis": "该情报反映AI攻击框架的暴露面与滥用迹象，但需区分暴露实例与实际攻击源：4200余个为暴露量，逾万事件来自80余个IP，不能据此推断全部实例均在攻击。建议安全团队排查自身环境是否运行此类框架并限制公网访问，关注Metabase等已知漏洞修复与.env文件泄露风险，同时持续跟踪Shadowserver仪表盘数据，避免将暴露规模等同于实际攻击规模。",
+    "sourceUrl": "https://cybersecuritynews.com/4000-servers-running-ai-hacking-agents-are-exposed",
+    "sourceUrls": [
+      "https://cybersecuritynews.com/4000-servers-running-ai-hacking-agents-are-exposed"
+    ],
+    "meta": {},
+    "research": {
+      "eventType": "暴露面测绘与蜜罐观测",
+      "affected": "互联网暴露的AI攻击框架实例；Metabase CVE-2023-38646相关目标",
+      "mechanism": "攻击框架利用大语言模型辅助发现暴露服务并测试已知漏洞，暴露实例可被滥用或自身成为攻击面",
+      "impact": "约4200个实例暴露；蜜罐记录80余个IP的逾万次事件，部分含漏洞利用与注入尝试",
+      "severityEvidence": "来源为Shadowserver报告与公开仪表盘，未提供官方严重性评级",
+      "mitigation": "限制AI攻击框架公网暴露，修补已知漏洞，保护.env等敏感配置文件",
+      "disclosureStatus": "Shadowserver于2026年11月25日发布报告，数据截至11月23日"
     },
     "priority": "重点关注",
     "tags": [],

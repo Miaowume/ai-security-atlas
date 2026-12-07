@@ -34,6 +34,45 @@
     "provenance": "公开信源自动采集"
   },
   {
+    "id": "ope-a92263c6d31e7e1c",
+    "title": "anomalyco/opencode v2.4.5 发布：MCP 连接韧性增强与多项安全修复",
+    "source": "anomalyco/opencode",
+    "date": "2026-12-04",
+    "subCategory": "AI开发与智能体工具",
+    "summary": "开源 AI 编码智能体 opencode 发布 v2.4.5，重点提升 MCP 服务器断连后的工具可用性与重连机制，新增桌面端问答 UI 与自动化即时运行；同时修复权限拒绝、并行工具调用中断、API 密钥误发他主机及 Code Mode 输入块误执行等安全相关问题。",
+    "analysis": "建议关注：1) MCP 断连韧性改动涉及工具列表缓存与重连逻辑，需评估会话恢复时工具权限边界是否一致；2) OpenAI 兼容提供方缺少 baseURL 时改为报配置错误，避免密钥外泄，属正向安全修复，建议核查自建网关配置；3) Code Mode 输入块解析修复可降低文本被当作代码执行的风险，建议回归测试；4) 权限拒绝与并行调用中断的清理逻辑影响护栏有效性，建议在评测中验证。整体为常规迭代，无高危漏洞披露。",
+    "sourceUrl": "https://github.com/anomalyco/opencode/releases/tag/v2.4.5",
+    "sourceUrls": [
+      "https://github.com/anomalyco/opencode/releases/tag/v2.4.5"
+    ],
+    "meta": {
+      "license": "MIT",
+      "stars": 231482,
+      "version": "v2.4.5"
+    },
+    "research": {
+      "purpose": "开源 AI 编码智能体，支持 MCP 工具、桌面端与 TUI 交互",
+      "changes": "v2.4.5 增强 MCP 断连重连与工具列表缓存，新增桌面问答 UI、自动化即时运行、内置 ripgrep 16.0.0，移除 mcp_resilience 标志",
+      "capabilities": "MCP 服务器工具调用、会话模型继承、Code Mode 工具检索、桌面/TUI/SDK 多端交互",
+      "securityDesign": "权限请求与拒绝流程、工具调用中断清理、API 密钥主机校验、Code Mode 输入块解析约束",
+      "scenarios": "开发者本地与远程 AI 编码辅助、MCP 工具集成、自动化任务调度",
+      "limits": "MCP 服务器缺失或返回 404/410 时被丢弃；无默认模型时依赖最近会话模型；部分兼容端点需重试无签名思考",
+      "maintenance": "活跃维护，版本迭代频繁，社区 PR 合并密集",
+      "securityEvents": "修复 OpenAI 兼容提供方缺 baseURL 时密钥可能发往他主机、Code Mode 输入块文本被当代码执行、权限拒绝后回合未干净结束等问题"
+    },
+    "priority": "重点关注",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "sta-d1de865631d68888"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
     "id": "ope-a420b43a3ea2a8a0",
     "title": "anomalyco/opencode v2.4.4 版本发布",
     "source": "anomalyco/opencode",

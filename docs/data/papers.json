@@ -1,5 +1,152 @@
 [
   {
+    "id": "pap-f116394a8adc4dec",
+    "title": "CouncilAttack：基于审议式多智能体委员会的红队攻击框架",
+    "source": "arXiv",
+    "date": "2026-12-04",
+    "subCategory": "智能体与多智能体安全",
+    "summary": "该预印本提出CouncilAttack闭环红队框架：多个攻击方LLM独立生成虚构多轮对话，互相批判排序，用Borda规则聚合偏好，再由主席模型精炼合成攻击，并以0-5危害评分器在线引导。在HarmBench上对四个开源模型测试，单配置最高96% ASR≥4，五配置并集达98-100%，并验证了跨模型迁移与消融结果。",
+    "analysis": "建议作为多智能体协同红队方向的候选情报跟踪。其价值在于将社会选择规则引入攻击方偏好聚合，并给出跨批判阶段的消融证据，显示该组件对攻击成功率影响显著。需注意：结果为预印本自报，依赖固定评判器，独立评判器下成功率明显下降，且异构模型委员会未显示增益；引用时应区分搜索评判器与独立评判器的口径，不宜将迁移结果等同于真实部署风险。",
+    "sourceUrl": "https://arxiv.org/abs/2612.07401v1",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.07401v1"
+    ],
+    "meta": {
+      "authors": "Francisco J. Cortés-Delgado, Mario Rodríguez Béjar, Giulio Zizzo, William F. Shen, Antonio Skarmeta, Stefano Braghin, Jose L. Hernandez-Ramos",
+      "venue": "arXiv（预印本）"
+    },
+    "research": {
+      "question": "如何通过多攻击方LLM的协同审议与偏好聚合，提升自动化红队生成越狱攻击的成功率与迁移性？",
+      "contribution": "首个在攻击方侧通过显式社会选择规则（Borda计票）聚合多个同伴攻击提议者偏好的红队框架，并引入交叉批判与主席精炼环节。",
+      "method": "闭环红队框架：委员会成员独立生成虚构多轮对话候选，交叉批判与排序，Borda规则打破平局并聚合首位偏好，主席模型精炼或合并后发送给目标模型，0-5危害评判器在线引导下一轮。",
+      "evaluation": "在HarmBench上对四个开放权重目标模型评测：单一配置在gpt-oss:20b上达96% ASR≥4，五配置并集在四个目标上达98-100%；独立评判器mistral-large更严格，最难目标为64% ASR≥4（搜索评判器下86%），略高于重评基线FITD 62%、Crescendo 56%；最高危害攻击逐字迁移至七个闭源前沿模型，gpt-5上达58.8% ASR≥4；同等目标查询预算下，同模型委员会较单模型攻击显著提升严格完全越狱成功率（45.8% vs 36.9% ASR≥5，未校正p=0.018），异构名单无此增益；消融显示移除交叉批判阶段使攻击成功率从86%降至48% ASR≥4。",
+      "readingReason": "适合关注多智能体协同红队、LLM越狱自动化评测与攻击迁移性的研究者，可参考其偏好聚合机制与消融设计，同时注意预印本状态与评判器依赖性。"
+    },
+    "priority": "候选情报",
+    "tags": [
+      "智能体安全",
+      "模型评测"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "sol-dd599f6006277ed4",
+      "thr-ec092d330ba37b89"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pap-f3c539a531b9f837",
+    "title": "MobileWorld-Safety：面向安全合规移动使用智能体的基准评测",
+    "source": "arXiv",
+    "date": "2026-12-04",
+    "subCategory": "智能体与多智能体安全",
+    "summary": "该预印本提出MobileWorld-Safety交互式基准，含180个任务、覆盖10类安全挑战，首次联合评估任务完成、安全合规与自主性（是否仅在必要时请求用户确认），并显式测试应用规则合规。实验显示最佳模型Gemini-4-Argon总分仅69.1%，另训练轻量Action Guardrail将Qwen-UI-Agent-27B从46.7%提升至63.3%。",
+    "analysis": "建议关注：该工作将移动智能体安全评测从单一提示注入/隐私扩展到应用规则合规与自主性三维度，对智能体安全评测体系有参考价值。但作为arXiv预印本，尚未见同行评审；摘要仅给出单一总分指标，未披露任务分布、验证器细节与基线配置，结论需谨慎引用。Action Guardrail的提升幅度来自原文自述，缺乏独立复现信息，建议后续核验其开源与评测协议。",
+    "sourceUrl": "https://arxiv.org/abs/2612.07271v1",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.07271v1"
+    ],
+    "meta": {
+      "authors": "Gongjie Zhang, Lanting Zeng, Hang-Yu Fan, Zuping Xi, Xinyi Wu, Siquan Li, Yihe Huang, Quyu Kong, Panrong Tong, Hui Xue, Jianan Zhang, Steven Hoi, Jialing Tao, Geng Hong, Yue Wang",
+      "venue": "arXiv（预印本）"
+    },
+    "research": {
+      "question": "如何全面评测移动使用智能体在任务完成、安全合规与应用规则遵循及自主性方面的表现？",
+      "contribution": "提出含180个任务、覆盖10类安全挑战的交互式基准，首次联合评估任务完成、安全与自主性，并显式测试应用规则合规。",
+      "method": "构建交互式基准任务，采用基于规则与语义的验证器联合判定三项标准；并训练轻量Action Guardrail模型作为防护。",
+      "evaluation": "最佳模型Gemini-4-Argon总分69.1%；Action Guardrail使Qwen-UI-Agent-27B由46.7%提升至63.3%。",
+      "limitations": "原文摘要未明确说明局限。",
+      "readingReason": "适合关注移动智能体安全评测、应用规则合规与自主性度量的研究者参考。"
+    },
+    "priority": "重点关注",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "sta-d1de865631d68888"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pap-c5fdf248268cf10b",
+    "title": "Right for the Wrong Reasons: Trivial Shortcuts in Audio Deepfake Datasets",
+    "source": "arXiv",
+    "date": "2026-12-04",
+    "subCategory": "评测与度量",
+    "summary": "该预印本审计20个公开语料（约290万文件），发现时长、静音、响度、语音内容等单一浅层特征与真假标签强相关，可远高于随机水平分类。白盒检测器（AASIST、TCM-ADD、Nes2Net）在受捷径影响语料上训练后，截断真实语音会推高误报，时长归一化未能消除；商用黑盒检测器在CommonVoice真实语音从4秒截到1秒时误报由2.1%升至20.1%。",
+    "analysis": "建议将本文列为AI安全研究中音频深伪检测数据质量与评测有效性的重点参考。其价值在于揭示数据集采集偏差可被模型当作捷径学习，导致检测器在分布变化或对抗截断下性能退化，并提示训练前需审计与清洗数据、必要时弃用受污染语料。需注意结论来自预印本，商用检测器细节与统计口径未在摘要中充分披露，引用具体指标时应核对原文，不宜将相关性推断为因果机制。",
+    "sourceUrl": "https://arxiv.org/abs/2612.07089v1",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.07089v1"
+    ],
+    "meta": {
+      "authors": "Nicolas M. Müller, Piotr Kawa, Horia Cucu, Dan Oneaţă, Adriana Stan, Aditya Tirumala Bukkapatnam, Piotr Syga, Pascal Debus",
+      "venue": "arXiv（预印本）"
+    },
+    "research": {
+      "question": "公开音频深伪数据集中是否存在与真假标签强相关的浅层捷径特征，以及这些捷径如何影响白盒与黑盒检测器行为？",
+      "contribution": "系统审计大规模公开语料中的时长、静音、响度、语音内容等捷径，并在三个递进层面验证其对检测器的影响。",
+      "method": "审计20个公开语料约290万文件，分析单一特征与标签的相关性；训练AASIST、TCM-ADD、Nes2Net白盒检测器并做截断测试与时长归一化；对商用黑盒检测器做截断探测。",
+      "evaluation": "单一浅层特征可远高于随机水平分类；白盒检测器截断真实语音后误报上升，时长归一化未消除；商用检测器在CommonVoice真实语音从4秒截到1秒时误报由2.1%升至20.1%。",
+      "limitations": "摘要未明确列出局限；作为预印本尚未经同行评审，商用检测器身份与实验细节披露有限。",
+      "readingReason": "有助于理解音频深伪检测中的数据集捷径问题及其对评测有效性和模型鲁棒性的影响，适合数据审计与检测评测研究者阅读。"
+    },
+    "priority": "重点关注",
+    "tags": [
+      "深度伪造"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "thr-c51adc426c0bc879",
+      "pol-8b4563aa592895f4",
+      "pol-41d8eecc9ba22c1a"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pap-a06679313d9d590d",
+    "title": "SoK：自主AI智能体的安全基准评测",
+    "source": "arXiv",
+    "date": "2026-12-04",
+    "subCategory": "智能体与多智能体安全",
+    "summary": "该预印本系统梳理2022至2026年AI智能体安全基准，按攻防与智能体安全三支柱分析指标、环境真实性与结果验证。作者提出推理—执行差距、逆向扩展悖论、测量不稳定与跨会话记忆及多智能体串谋风险，并指出MCP与A2A多协议测试覆盖缺失。",
+    "analysis": "建议将本文作为智能体安全评测领域的综述性参考，重点核对其对基准分类与测量偏差的归纳，而非直接采信具体数值。后续研究可关注其指出的标准化缺口，但需注意该文为arXiv预印本，尚未确认同行评审状态，文中结论应结合原始基准论文复核。",
+    "sourceUrl": "https://arxiv.org/abs/2612.06948v1",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.06948v1"
+    ],
+    "meta": {
+      "authors": "Antony Samuel, Vignesh Kumar Kembu, Antonino Nocera, Vinod P",
+      "venue": "arXiv（预印本）"
+    },
+    "research": {
+      "question": "AI智能体安全基准在威胁假设、测试环境与评分标准上如何碎片化，及其对SOC与红蓝队实践的适用性",
+      "contribution": "以SoK方式按攻防与智能体安全三支柱系统化梳理2022至2026年智能体安全基准，归纳四类基础性发现并指出多协议测试覆盖缺口",
+      "method": "系统性文献综述与知识系统化，分析评测指标、环境真实性、任务复杂度与时长及结果验证",
+      "evaluation": "摘要报告四类发现：前沿智能体在确定性仓库级PoC利用任务得分低于20%；更强推理与指令遵循反而增加间接提示注入等易感性；生成限制不标准化致攻击成功率方差达30%，遗漏误拒率掩盖高达70%的过度拒绝；跨会话记忆利用与多智能体隐写串谋规避纯文本监控",
+      "limitations": "摘要未明确说明本文自身局限；为arXiv预印本，同行评审状态未确认",
+      "readingReason": "适合需要了解智能体安全评测现状、指标偏差与测试床缺口的研究者与安全运营人员参考"
+    },
+    "priority": "重点关注",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "sta-d1de865631d68888"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
     "id": "pap-d1fe1f237fb70031",
     "title": "HypOC：面向排序分类的假设输出条件化提示方法",
     "source": "arXiv",
@@ -253,6 +400,44 @@
     "provenance": "公开信源自动采集"
   },
   {
+    "id": "pap-91126517818351aa",
+    "title": "PriVisE-Bench：视觉语言模型全场景图像情境隐私推理的人类对齐基准",
+    "source": "arXiv",
+    "date": "2026-12-03",
+    "subCategory": "评测与度量",
+    "summary": "该预印本提出PriVisE-Bench基准，用全场景图像与两类提示评估14个视觉语言模型的隐私标签预测、提示鲁棒性及与人类推理的对齐。零样本下模型表现有限，少样本与分类体系引导可提升标签准确率，但推理对齐仍不足，部分预测标签正确却偏离人类理由。",
+    "analysis": "建议将其作为AI隐私对齐评测的候选情报：该工作聚焦视觉语言模型在情境隐私判断上与人类理由的错位，提示仅看标签准确率会掩盖推理偏差。可关注其基准构建方式与提示设计，但结论来自预印本，指标与评测范围需待同行评审及复现验证，不宜直接外推为通用结论。",
+    "sourceUrl": "https://arxiv.org/abs/2612.06516v1",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.06516v1"
+    ],
+    "meta": {
+      "authors": "Syed Ibrahim Mustafa Shah Bukhari, Amulya Chinnala, Bo Ji, Brendan David-John",
+      "venue": "arXiv（预印本）"
+    },
+    "research": {
+      "question": "视觉语言模型对全场景图像的情境隐私判断是否与人类标签及人类理由对齐，提示方式如何影响这种对齐？",
+      "contribution": "提出PriVisE-Bench基准，结合全场景图像与评估协议，覆盖隐私标签预测、提示鲁棒性和人类理由对齐，并区分无引导与分类体系引导两类提示。",
+      "method": "构建全场景图像基准，设计Prompt G测试无引导隐私标签预测，Prompt T借助人类理由分类体系测试标签与推理对齐，在零样本和少样本设置下评测14个视觉语言模型。",
+      "evaluation": "零样本Prompt G的平衡准确率为0.637、宏F1为0.299；少样本Prompt G提升至0.861和0.624；零样本Prompt T为0.730和0.431；少样本Prompt T下32.9%的预测标签正确但理由偏离人类依据。",
+      "limitations": "原文摘要未明确列出局限；作为arXiv预印本，其同行评审状态与结论稳健性尚待确认。",
+      "readingReason": "适合关注视觉语言模型隐私判断与人类对齐评测的研究者，了解标签正确但推理错位的评测缺口。"
+    },
+    "priority": "候选情报",
+    "tags": [
+      "隐私保护"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "sta-ae69b03931b73b0e",
+      "thr-11b3fe56d04ec796",
+      "thr-82e15300ad567f52"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
     "id": "pap-a50a27bf2603c5b2",
     "title": "多智能体LLM流水线残差流探针：注入存在与执行器失陷的区分",
     "source": "arXiv",
@@ -394,6 +579,73 @@
       "thr-11b3fe56d04ec796",
       "ope-a420b43a3ea2a8a0"
     ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pap-bc0a146d8a6b9ea0",
+    "title": "ORGWorld：在模拟企业环境中评测AI智能体作为协作同事",
+    "source": "Hugging Face Papers",
+    "date": "2026-12-02",
+    "subCategory": "智能体与多智能体安全",
+    "summary": "该预印本提出ORGWorld基准，包含56个模拟公司环境，每个环境模拟一个九小时工作日，涉及九个业务系统、公司手册和15名模拟同事，要求智能体推断职责、动态调整优先级并与同事协作。18个前沿模型中最高仅解决69.6%的工作日，13个模型低于20%，显示自主承担组织工作的可靠性差距。",
+    "analysis": "建议关注：该工作将智能体评测从单任务扩展到长时程组织协作，涉及时间约束、依赖步骤与禁止行为验证，与智能体安全中的自主性边界和可靠性评估相关。但作为预印本，其评测设计、可解性检查与结果尚未经同行评审，引用时需注明预印本状态，不宜将分数视为定论。",
+    "sourceUrl": "https://huggingface.co/papers/2612.04464",
+    "sourceUrls": [
+      "https://huggingface.co/papers/2612.04464"
+    ],
+    "meta": {
+      "venue": "预印本"
+    },
+    "research": {
+      "question": "现有智能体基准能否证明智能体在多重约束下可靠履行组织职责，即推断义务、随条件变化重排优先级并在时间压力下与同事协作。",
+      "contribution": "提出ORGWorld基准，构建56个模拟公司环境，每个为完整九小时工作日，围绕九个业务系统、公司手册和15名模拟同事，结合常规运营职责与仅能由同事完成的跨部门项目子任务。",
+      "method": "每个工作日融合常规运营职责与跨部门项目，要求智能体按公司流程完成依赖步骤并在新事件到来时维持进度；采用专家评审与可解性检查，并对业务结果、禁止行为和时间约束进行程序化验证；仅当所有必需职责完成且无禁止行为时判定工作日解决。",
+      "evaluation": "在18个前沿模型上评测，Claude Fable 5.2解决69.6%的工作日，Gemini 4 Carbon解决55.4%，另有13个模型低于20%；原文据此指出当前前沿智能体与自主承担组织工作所需可靠性之间存在显著差距。",
+      "limitations": "输入未提供原文明确的局限性说明。",
+      "readingReason": "适合研究智能体长时程自主性、多智能体协作与组织任务可靠性评测的读者，可了解将职责推断、动态优先级与时间约束纳入统一基准的设计思路。"
+    },
+    "priority": "重点关注",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "sta-d1de865631d68888"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pap-77f8d1199e03e97d",
+    "title": "Bench-DoReMi：LLM能否在信息缺失下修复领域模型？",
+    "source": "Hugging Face Papers",
+    "date": "2026-12-02",
+    "subCategory": "评测与度量",
+    "summary": "该预印本提出Bench-DoReMi基准，覆盖七个领域、三种模态的65个故障模型，考察大语言模型能否通过直接编辑权重修复目标错误且不损害其他输入。实验显示，仅最强闭源模型在多数试验中成功；已知故障且可运行模型时成功率62%，仅给权重时降至4%。",
+    "analysis": "该工作将模型修复纳入AI安全与可靠性研究，关注权重级干预的可控性与副作用，属于模型运维安全的前沿探索。建议关注其评测设计是否覆盖修复后行为漂移与安全对齐退化，并注意其为预印本、结论依赖特定模型与工具配置，不宜外推为通用能力。",
+    "sourceUrl": "https://huggingface.co/papers/2612.04093",
+    "sourceUrls": [
+      "https://huggingface.co/papers/2612.04093"
+    ],
+    "meta": {
+      "venue": "预印本"
+    },
+    "research": {
+      "question": "大语言模型能否在数据与技术支持有限时，通过直接编辑权重修复领域模型的特定预测错误，且不损害其他输入的性能？",
+      "contribution": "构建Bench-DoReMi基准，包含七个领域、三种模态的65个故障模型，并通过变化工具访问与信息揭示程度，系统评测LLM权重编辑修复能力。",
+      "method": "让多个领先的开源与闭源LLM尝试直接编辑故障模型权重；实验条件包括是否可运行目标模型、是否可使用代码分析权重、以及故障信息是否已知。",
+      "evaluation": "在七个领先LLM上评测：仅最强闭源模型在多数试验中成功；故障已知且模型可运行时成功率为62%；仅提供权重时，对缺乏明显离群值的错误常无法识别，成功率降至4%。",
+      "limitations": "摘要指出在资源受限条件下可靠修复仍是重大挑战；未说明具体模型版本、领域细节与统计显著性。",
+      "code": "已开源，代码与数据见 https://github.com/HeartyHaven/Bench-DoReMi",
+      "readingReason": "适合关注模型权重编辑、模型运维安全与LLM工具使用评测的研究者，了解修复能力边界与评测设计。"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
     "attachments": [],
     "locked": false,
     "provenance": "公开信源自动采集"
