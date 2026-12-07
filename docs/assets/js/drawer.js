@@ -109,18 +109,8 @@ let limit=30;
         return matchCat && matchQuery;
       });
 
-      const referenceHtml = dim.referenceTable?.length ? `
-        <details open class="mb-5 rounded-xl border border-lineblue bg-slate-50/70 p-3">
-          <summary class="cursor-pointer text-sm font-semibold text-navy">方案分类与成熟度参考</summary>
-          <div class="overflow-x-auto mt-3">
-            <table class="w-full min-w-[720px] text-xs text-left">
-              <thead><tr class="text-slate-500 border-b border-lineblue"><th class="p-2">方案类别</th><th class="p-2">国际代表厂商</th><th class="p-2">国内代表厂商</th><th class="p-2">成熟度</th></tr></thead>
-              <tbody>${dim.referenceTable.map(r=>`<tr class="border-b border-slate-100 align-top"><td class="p-2 font-semibold text-navy">${esc(r.category)}</td><td class="p-2">${esc(r.international)}</td><td class="p-2">${esc(r.domestic)}</td><td class="p-2 whitespace-nowrap">${esc(r.maturity)}</td></tr>`).join('')}</tbody>
-            </table>
-          </div>
-        </details>` : '';
       if (filtered.length === 0) {
-        listEl.innerHTML = referenceHtml + `
+        listEl.innerHTML = `
           <div class="py-12 text-center text-sm text-slate-400">
             未找到符合条件的记录，请尝试切换分类或清空搜索关键词。
           </div>
@@ -129,7 +119,7 @@ let limit=30;
       }
 
       const render = renderers[dim.id];
-      listEl.innerHTML = referenceHtml + `<div class="text-xs text-slate-500 mb-2">${filtered.length} 条记录 · 显示 ${Math.min(limit,filtered.length)} 条</div>`+filtered.slice(0,limit).map(render).join('')+(filtered.length>limit?'<button id="load-more" class="w-full p-3 border border-lineblue rounded-xl text-cobalt text-sm">加载更多记录</button>':'');
+      listEl.innerHTML = `<div class="text-xs text-slate-500 mb-2">${filtered.length} 条记录 · 显示 ${Math.min(limit,filtered.length)} 条</div>`+filtered.slice(0,limit).map(render).join('')+(filtered.length>limit?'<button id="load-more" class="w-full p-3 border border-lineblue rounded-xl text-cobalt text-sm">加载更多记录</button>':'');
       document.getElementById('load-more')?.addEventListener('click',()=>{limit+=30;renderDrawerItems()});
     }
 export function selectDrawerFilterIndex(i){const dim=DIMENSIONS.find(d=>d.id===activeDimId);if(dim)selectDrawerFilter(['全部',...dim.subCategories.filter(c=>dim.items.some(x=>x.subCategory===c))][i]);}
