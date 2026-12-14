@@ -3111,5 +3111,34 @@
     "attachments": [],
     "locked": false,
     "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-51ede3312628fe30",
+    "title": "人工智能安全治理框架3.0（AI Safety Governance Framework 3.0）",
+    "source": "www.cac.gov.cn",
+    "date": "",
+    "subCategory": "我国国家战略",
+    "summary": "国家网信办网站发布《人工智能安全治理框架3.0》英文版，提出统筹发展与安全、分级分类监管、安全测试评估、终端使用管理、关键场景安全应用及监管沙盒等治理措施，属官方治理框架文件，非正式法规。",
+    "analysis": "建议作为我国AI安全治理顶层设计的重要参考：该框架为治理原则与措施集合，非具有强制力的法规，但其中分级分类监管、安全测试评估、终端使用管理、关键场景安全应用及监管沙盒等方向，预示后续立法与监管细则走向。企业宜据此预判合规要求，提前建立AI安全评估与风险管理机制；具体义务仍以正式法规为准。",
+    "sourceUrl": "https://www.cac.gov.cn/rootimages/uploadimg/1791137114683961/1791137114683961.pdf",
+    "sourceUrls": [
+      "https://www.cac.gov.cn/rootimages/uploadimg/1791137114683961/1791137114683961.pdf"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "官方治理框架文件（非正式法规）",
+      "issuer": "国家互联网信息办公室（cac.gov.cn）",
+      "legalStatus": "政策框架/指导性文件，非强制性法规",
+      "scope": "人工智能研发、应用及治理相关主体，涵盖基础设施安全、分级分类监管、安全测试评估、终端使用管理及关键场景应用",
+      "requirements": "统筹发展与安全；推进AI安全立法；完善基础设施安全保护、分级分类监管、AI安全测试评估、终端使用管理、网络安全能力管理及关键场景安全应用；建立灵活动态可控的监管沙盒机制；深化AI安全治理共识",
+      "impact": "为后续AI安全立法与监管细则提供方向指引，企业需关注分级分类监管、安全评估与沙盒机制等合规趋势，但当前不构成直接强制义务"
+    },
+    "priority": "重点关注",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
   }
 ]

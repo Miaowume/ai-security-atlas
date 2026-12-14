@@ -1,5 +1,372 @@
 [
   {
+    "id": "ope-4afc2b1ee8b09a45",
+    "title": "anomalyco/opencode 发布 process-daemon-v0.6.1（@opencode/pty 0.6.1）",
+    "source": "anomalyco/opencode",
+    "date": "2026-12-11",
+    "subCategory": "AI开发与智能体工具",
+    "summary": "开源项目 anomalyco/opencode 发布 process-daemon-v0.6.1，对应 packages/process-daemon 中的 opencode-pty 0.6.1，协议版本为 protocol 9，已以 @opencode/pty@0.6.1 发布至 npm。公开摘要未披露具体变更内容与安全修复信息。",
+    "analysis": "建议关注该版本与 protocol 9 的兼容性及进程守护组件的权限边界；由于公开摘要未说明变更细节，需查阅仓库提交记录与 npm 包内容，确认是否存在终端会话隔离、进程权限或依赖更新相关修复，再评估升级必要性。",
+    "sourceUrl": "https://github.com/anomalyco/opencode/releases/tag/process-daemon-v0.6.1",
+    "sourceUrls": [
+      "https://github.com/anomalyco/opencode/releases/tag/process-daemon-v0.6.1"
+    ],
+    "meta": {
+      "license": "MIT",
+      "stars": 232986,
+      "version": "process-daemon-v0.6.1"
+    },
+    "research": {
+      "purpose": "opencode 项目的进程守护与 PTY 终端组件（packages/process-daemon）",
+      "changes": "发布 opencode-pty 0.6.1，协议版本 protocol 9，npm 包名 @opencode/pty@0.6.1；具体变更未在公开摘要中说明",
+      "capabilities": "提供 PTY 伪终端与进程守护能力，供 opencode 相关工具调用",
+      "securityDesign": "公开摘要未披露安全设计细节",
+      "scenarios": "适用于需要终端会话管理与后台进程守护的 AI 开发与智能体工具场景",
+      "limits": "公开信息有限，具体变更与兼容性影响需查阅仓库与 npm 包确认",
+      "maintenance": "仓库 Star 数约 232986，许可证为 MIT，本次为 process-daemon 组件版本发布",
+      "securityEvents": "公开摘要未提及安全事件或已知风险"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "ope-0bb105bb5b9cfd3e",
+    "title": "anomalyco/opencode 发布 Rust 终端客户端 opencode-native 预览版 0.1.0-preview.6",
+    "source": "anomalyco/opencode",
+    "date": "2026-12-11",
+    "subCategory": "AI开发与智能体工具",
+    "summary": "OpenCode 发布 Rust 编写的终端客户端 opencode-native 预览版 0.1.0-preview.6，复用同一服务端并内置 opencode 2.5.1。本次更新统一子代理弹窗与子会话界面，修复布局、滚动与吞吐问题，改进插件运行时与关闭流程，并优化登录提示。",
+    "analysis": "建议关注该预览版的跨平台可用性与服务端版本兼容风险：官方仅在 Linux x64 实测，macOS、Windows 与 Linux arm64 未验证；若本地 opencode 版本低于 2.5.1，客户端与服务端会互相重启服务，可能导致模型重复执行步骤、命令运行两次。插件宿主空闲 10 秒关闭、关闭等待 11.5 秒后 SIGKILL 等机制值得在安全评估中核查。",
+    "sourceUrl": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.6",
+    "sourceUrls": [
+      "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.6"
+    ],
+    "meta": {
+      "license": "MIT",
+      "stars": 232986,
+      "version": "cli-rs-v0.1.0-preview.6"
+    },
+    "research": {
+      "purpose": "OpenCode 的 Rust 终端客户端，界面与行为类似 opencode TUI，复用同一服务端",
+      "changes": "统一子代理弹窗与子会话界面；修复布局、滚动与吞吐问题；脚本插件迁移至 psychoscript 0.6.0；空闲 Bun 插件宿主 10 秒后关闭；改进登录与 OpenCode Go 提示；内置 opencode 2.5.1",
+      "capabilities": "子代理四标签弹窗、子会话面包屑与状态栏、权限提示与表单上浮、后台任务折叠、内置更新器校验校验和",
+      "securityDesign": "macOS 与 Windows 程序由 Anomaly Innovations 签名，macOS 经 Apple 校验；更新时校验校验和；关闭流程等待完整 11.5 秒后 SIGKILL",
+      "scenarios": "在终端中使用 OpenCode 进行 AI 编码与子代理协作，可与现有 opencode 共存并共享会话与设置",
+      "limits": "仅为预览版，仅在 Linux x64 实测；无 Alpine/musl 构建；需 opencode 2.5.1 及以上以避免服务端版本冲突；Windows SmartScreen 可能告警",
+      "maintenance": "通过 opencode-native update 原地升级，支持 --check 与指定版本；问题反馈至 GitHub issues"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "ope-8df1b288989a1139",
+    "title": "anomalyco/opencode 发布 Rust 终端客户端 opencode-native 0.1.0-preview.5",
+    "source": "anomalyco/opencode",
+    "date": "2026-12-10",
+    "subCategory": "AI开发与智能体工具",
+    "summary": "OpenCode 发布 Rust 编写的终端客户端 opencode-native 预览版 0.1.0-preview.5，新增内置自更新器，校验 SHA256SUMS 并原子替换客户端与捆绑服务端，捆绑服务端升级至 opencode 2.5.1，并修复 Linux 陈旧服务端检测等问题。",
+    "analysis": "建议关注该预览版的自更新安全机制：更新流程依赖 SHA256SUMS 校验并原子替换二进制，但校验和来源与签名验证细节未在发布说明中说明，需核实其信任链。另需注意捆绑服务端版本不一致时可能触发服务端重启，导致模型重复执行步骤、命令可能运行两次，存在副作用风险。当前仅在 Linux x64 实测，macOS、Windows 与 Linux arm64 未经验证，生产环境应谨慎评估。",
+    "sourceUrl": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.5",
+    "sourceUrls": [
+      "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.5"
+    ],
+    "meta": {
+      "license": "MIT",
+      "stars": 232986,
+      "version": "cli-rs-v0.1.0-preview.5"
+    },
+    "research": {
+      "purpose": "OpenCode 的 Rust 终端客户端，外观与行为类似 opencode TUI，复用同一服务端",
+      "changes": "新增内置自更新器（update/upgrade），校验 SHA256SUMS 并原子替换客户端与捆绑服务端；捆绑服务端由 opencode 2.5.0 升级至 2.5.1；修复 Linux 下捆绑服务端被替换时的陈旧检测；优化页脚提示、登录提示与 Code Mode 子调用显示",
+      "capabilities": "终端交互客户端；内置自更新（支持 --check 与指定版本）；与 opencode 共享会话、设置和后台服务端；支持 Linux x64、Linux arm64、macOS、Windows 构建",
+      "securityDesign": "自更新时校验 SHA256SUMS 并原子替换二进制；macOS 与 Windows 程序由 Anomaly Innovations 签名，macOS 另经 Apple 公证检查",
+      "scenarios": "在项目目录中运行终端 AI 编码助手；与现有 opencode 并行使用并共享会话；通过内置更新器保持客户端与服务端版本一致",
+      "limits": "预览版，仅在 Linux x64 实测，其他平台未验证；无 Alpine/musl 构建；macOS 首次启动需联网；Windows SmartScreen 可能告警；服务端版本不一致时可能重启服务端并导致命令重复执行；artifacts 实验特性不可回退",
+      "maintenance": "发布预览版 0.1.0-preview.5，捆绑服务端同步至 2.5.1，问题反馈指向 GitHub Issues",
+      "securityEvents": "未披露安全事件；已知风险为服务端版本不一致时可能重复执行命令，以及自更新校验和信任链未在说明中详述"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "ope-b575c139034b0721",
+    "title": "anomalyco/opencode v2.5.1 发布：桌面性能、模型选择同步与多项安全修复",
+    "source": "anomalyco/opencode",
+    "date": "2026-12-09",
+    "subCategory": "AI开发与智能体工具",
+    "summary": "开源 AI 编程代理工具 opencode 发布 v2.5.1，优化桌面标签栏性能与多客户端模型选择同步，修复 OpenAI 结构化拒绝、MCP 资源过滤、blob 哈希迁移重试及 Windows 命令参数换行等问题。",
+    "analysis": "建议关注该版本对模型拒绝结果、MCP 资源暴露和 Windows 命令执行的修复，评估升级对代理工具链稳定性与安全边界的影响；同时留意 MIT 许可与高 Star 社区维护情况，结合自身部署验证兼容性。",
+    "sourceUrl": "https://github.com/anomalyco/opencode/releases/tag/v2.5.1",
+    "sourceUrls": [
+      "https://github.com/anomalyco/opencode/releases/tag/v2.5.1"
+    ],
+    "meta": {
+      "license": "MIT",
+      "stars": 232986,
+      "version": "v2.5.1"
+    },
+    "research": {
+      "purpose": "开源 AI 编程代理与多客户端协作工具",
+      "changes": "v2.5.1 优化桌面标签栏性能、同步其他客户端的模型与代理选择，修复 OpenAI 结构化拒绝、MCP ui:// 资源过滤、blob 哈希迁移重试、provider 设置类型及 Windows 命令参数换行等问题",
+      "capabilities": "支持桌面、TUI 与多客户端会话协作，集成模型与代理选择、MCP 应用资源、Code Mode 子调用及 blob 哈希迁移",
+      "securityDesign": "将 OpenAI 结构化拒绝标记为内容过滤结果，避免 MCP ui:// 资源进入模型资源列表，限制 provider 设置类型，并在 Windows 上对含换行参数的命令失败处理",
+      "scenarios": "AI 编程代理日常开发、多客户端会话协作、MCP 应用集成及 Windows 桌面环境使用",
+      "limits": "公开摘要未披露完整安全审计与兼容性测试范围，升级前需在目标环境验证",
+      "maintenance": "仓库为 MIT 许可，Star 数约 232986，v2.5.1 包含多项社区 PR 修复与改进",
+      "securityEvents": "公开摘要未提及已披露安全事件；修复项涉及模型拒绝处理、MCP 资源暴露和 Windows 命令执行边界"
+    },
+    "priority": "重点关注",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "sta-ac85334c3f0fe3af",
+      "sta-7c5a81de4e930001",
+      "sta-730d4049f3af915c"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "ope-1dabf892749d70fc",
+    "title": "anomalyco/opencode v2.5.0 发布：插件策略收紧与远程 MCP 连接池化",
+    "source": "anomalyco/opencode",
+    "date": "2026-12-09",
+    "subCategory": "AI开发与智能体工具",
+    "summary": "开源 AI 编码工具 opencode 发布 v2.5.0，收紧 plugin.use 策略以校验 npm 实际安装来源，远程 MCP 服务器改为跨目录共享连接，并修复 Copilot 模型加载、托管配置解析及 Bedrock 签名等问题。",
+    "analysis": "建议重点关注 plugin.use 策略变更：Git/URL 插件需精确 allow 规则，通配符不再匹配，deny * 下将被阻断，升级前应审计插件清单。远程 MCP 连接池化降低连接数但需评估共享连接隔离性；托管配置改为从机器环境解析，可能影响多用户部署。",
+    "sourceUrl": "https://github.com/anomalyco/opencode/releases/tag/v2.5.0",
+    "sourceUrls": [
+      "https://github.com/anomalyco/opencode/releases/tag/v2.5.0"
+    ],
+    "meta": {
+      "license": "MIT",
+      "stars": 232986,
+      "version": "v2.5.0"
+    },
+    "research": {
+      "purpose": "开源 AI 编码与智能体工具，支持多目录、MCP 服务器、Copilot 模型与桌面/TUI 客户端。",
+      "changes": "v2.5.0 收紧 plugin.use 策略，按 npm 实际安装来源校验别名、路径与 Git 源；远程 MCP 服务器跨目录共享连接，可设 pool:false 退出；新增 Copilot Auto 档位与全服务器会话搜索。",
+      "capabilities": "多目录会话管理、远程 MCP 连接池、Copilot 模型接入、Code Mode 工具搜索与 fetch、桌面与 TUI 媒体查看、SDK 配对会话。",
+      "securityDesign": "plugin.use 策略校验 npm 实际安装包，Git/URL 插件需精确 allow 规则，别名按真实包名检查，无法解析的 spec 在存在 deny 时被阻断；托管配置从机器环境解析；artifact 发布权限提示显示目标位置。",
+      "scenarios": "多目录 AI 编码工作流、远程 MCP 工具集成、Copilot 模型调用、桌面端会话检索与插件管理。",
+      "limits": "Git/URL 插件通配符不再生效，升级需补充精确 allow 规则；连接池共享可能影响多目录隔离；实验性 MCP app 端点默认关闭。",
+      "maintenance": "v2.5.0 包含多项修复与改进，涉及 Copilot 模型加载、托管配置解析、Bedrock 区域签名、视频任务状态处理及桌面搜索稳定性。",
+      "securityEvents": "未披露已发生安全事件；本次为策略收紧与安全相关修复。"
+    },
+    "priority": "重点关注",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "sta-ac85334c3f0fe3af",
+      "sta-7c5a81de4e930001",
+      "sta-730d4049f3af915c"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "ope-5bae8999d9a61c50",
+    "title": "anomalyco/opencode 发布 Rust 终端客户端 opencode-native 预览版 cli-rs-v0.1.0-preview.4",
+    "source": "anomalyco/opencode",
+    "date": "2026-12-09",
+    "subCategory": "AI开发与智能体工具",
+    "summary": "OpenCode 推出 Rust 编写的终端客户端 opencode-native 预览版，复用同一服务端并内置 opencode 2.5.0。新增全会话媒体查看器、折叠滚动位置保持、低详细度视口填充等改进；仅 Linux x64 实测，其余平台未验证，需手动更新。",
+    "analysis": "建议关注该预览版的跨平台可用性与服务端版本兼容风险：客户端与服务端版本不一致时可能重启服务并导致模型重复执行步骤、命令运行两次；macOS/Windows 首次启动需联网校验签名，SmartScreen 可能告警。项目为 MIT 许可、Star 数极高，社区活跃，但预览版未自更新，需人工替换目录。建议在隔离环境验证后再用于生产，并跟踪后续正式版与安全修复。",
+    "sourceUrl": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.4",
+    "sourceUrls": [
+      "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.4"
+    ],
+    "meta": {
+      "license": "MIT",
+      "stars": 232986,
+      "version": "cli-rs-v0.1.0-preview.4"
+    },
+    "research": {
+      "purpose": "OpenCode 的 Rust 终端客户端，外观与功能对齐 opencode TUI，复用同一服务端",
+      "changes": "新增全会话媒体查看器（<leader>i）、折叠长摘要组时保持滚动位置、低详细度下自动加载页面填充视口；内置服务端由 opencode 2.4.6 升级至 2.5.0",
+      "capabilities": "终端交互界面、全会话图片/附件/生成图像/提及视频的媒体查看器、时间线跳转、详细度切换、与服务端共享会话与设置",
+      "securityDesign": "macOS 与 Windows 程序由 Anomaly Innovations 签名，macOS 另经 Apple 校验；首次启动需联网验证；未提及额外安全机制",
+      "scenarios": "在项目目录中启动终端客户端与 OpenCode 服务端交互，适合偏好 Rust 原生终端体验的用户",
+      "limits": "预览版，仅在 Linux x64 实测，macOS/Windows/Linux arm64 未验证；无 Alpine/musl 构建；不支持自更新，需手动下载替换；与服务端版本不一致时可能重启服务并导致命令重复执行；artifacts 实验功能降级后不可见",
+      "maintenance": "发布预览版 cli-rs-v0.1.0-preview.4，内置 opencode 2.5.0；问题反馈至 GitHub issues 并注明使用 opencode-native",
+      "securityEvents": "未披露安全事件；已知风险为版本不一致导致服务重启与步骤重复执行，以及 Windows SmartScreen 对低使用量程序的告警"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "ope-f5e54490fa2dff0e",
+    "title": "anomalyco/opencode v2.4.6 发布：音视频读取、自动恢复与企业远程访问禁用策略",
+    "source": "anomalyco/opencode",
+    "date": "2026-12-08",
+    "subCategory": "AI开发与智能体工具",
+    "summary": "开源AI编码智能体工具opencode发布v2.4.6，新增Gemini原生接口音视频内联读取与滚动预算、附件超限自动裁剪恢复、桌面端内联附件@提及，并加入企业策略禁用远程配对与隧道，同时修复PDF密码保护、图像MIME校验及令牌环境变量泄漏等问题。",
+    "analysis": "建议重点关注：该版本强化了企业远程访问管控（experimental.server.pair策略）与子进程令牌隔离（剥离OSC7577_TOKEN），对部署安全有直接价值；音视频内联读取扩大了攻击面，需评估媒体预算与MIME校验的健壮性。自动恢复机制可能掩盖供应商侧拒绝原因，建议在审计日志中保留原始错误。升级前应验证企业策略配置与本地访问兼容性。",
+    "sourceUrl": "https://github.com/anomalyco/opencode/releases/tag/v2.4.6",
+    "sourceUrls": [
+      "https://github.com/anomalyco/opencode/releases/tag/v2.4.6"
+    ],
+    "meta": {
+      "license": "MIT",
+      "stars": 232986,
+      "version": "v2.4.6"
+    },
+    "research": {
+      "purpose": "开源AI编码智能体与多模型会话工具，支持桌面端、TUI与ACP编辑器集成",
+      "changes": "新增Gemini原生路由音视频内联读取与滚动媒体预算；附件超限自动裁剪恢复；桌面端内联附件@提及；企业策略禁用远程配对与隧道；Code Mode引擎升级至0.15.0；移除model_speeds实验特性",
+      "capabilities": "音视频文件读取、自动媒体与载荷恢复、内联附件提及、子代理模型指定、MCP懒加载、会话搜索与压缩",
+      "securityDesign": "企业托管策略可禁用server.pair以阻断配对链接、非回环请求与远程隧道；CLI启动时剥离OSC7577_TOKEN；图像魔数嗅探与base64校验；密码保护PDF发送前拦截；Windows辅助程序签名",
+      "scenarios": "企业内AI编码助手部署、多模态提示处理、桌面端附件工作流、ACP编辑器集成",
+      "limits": "音视频读取仅限Gemini原生API路由；远程访问禁用依赖企业策略配置；自动恢复可能隐藏供应商拒绝细节",
+      "maintenance": "活跃维护，v2.4.6包含大量改进与修复，仓库Star约23.3万，MIT许可",
+      "securityEvents": "修复子进程环境令牌泄漏、图像MIME误标与畸形载荷、密码保护PDF导致后续轮次失败等问题"
+    },
+    "priority": "重点关注",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "sta-ac85334c3f0fe3af",
+      "sta-7c5a81de4e930001",
+      "sta-730d4049f3af915c"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "ope-5ae6b108356d8dae",
+    "title": "anomalyco/opencode 发布 Rust 终端客户端 opencode-native 预览版 cli-rs-v0.1.0-preview.3",
+    "source": "anomalyco/opencode",
+    "date": "2026-12-08",
+    "subCategory": "AI开发与智能体工具",
+    "summary": "OpenCode 推出 Rust 编写的终端客户端 opencode-native 预览版，复用同一服务端并随包附带 opencode 2.4.6。该版本优化会话历史内存、后台标签与子代理回收、空闲流式渲染及导出差异视图性能，并改进 artifact_publish 权限提示与服务器选举可靠性。",
+    "analysis": "建议关注该预览版的跨平台验证状态与升级兼容性：仅 Linux x64 实测，macOS/Windows/arm64 未验证；与旧版 opencode 混用可能触发服务端重启并导致模型重复执行步骤。artifact_publish 权限提示改进有助于降低误发布风险，但 artifacts 实验功能回退不兼容。建议在隔离环境测试后再用于生产，并跟踪后续 cli-rs 版本修复。",
+    "sourceUrl": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.3",
+    "sourceUrls": [
+      "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.3"
+    ],
+    "meta": {
+      "license": "MIT",
+      "stars": 232986,
+      "version": "cli-rs-v0.1.0-preview.3"
+    },
+    "research": {
+      "purpose": "OpenCode 的 Rust 终端客户端，外观与行为类似 opencode TUI，复用同一服务端。",
+      "changes": "新增有界会话历史与即时 Home、后台标签和未查看子代理回收、零帧空闲流式与更低 CPU、更轻量的提示/导出/差异/插件处理，以及 artifact_publish 权限展示和服务器选举可靠性修复。",
+      "capabilities": "终端交互式 AI 编码会话、会话历史滑动窗口、后台标签与子代理管理、导出与复制转录、差异查看、插件支持。",
+      "securityDesign": "artifact_publish 权限会显示目标与可见性；服务器选举在停止旧服务器前检查目标注册是否变化；macOS/Windows 程序由 Anomaly Innovations 签名，macOS 另经 Apple 检查。",
+      "scenarios": "在 Linux/macOS/Windows 终端中使用 OpenCode 进行 AI 辅助编码，与现有 opencode 共享会话、设置和后台服务器。",
+      "limits": "预览版仅在 Linux x64 实测，macOS、Windows 和 Linux arm64 未验证；不支持 Alpine/musl；不自动更新；与旧版 opencode 混用可能重启服务器并导致命令重复执行；artifacts 实验功能回退不兼容。",
+      "maintenance": "发布 cli-rs-v0.1.0-preview.3，随包附带 opencode 2.4.6；问题反馈指向 GitHub Issues 并注明使用 opencode-native。",
+      "securityEvents": "未披露具体安全事件；已知风险包括预览版跨平台未验证、旧版服务端混用导致重复执行，以及 SmartScreen 对低使用量程序的警告。"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "ope-697a096a56eea4a6",
+    "title": "anomalyco/opencode 发布 Rust 终端客户端 opencode-native 预览版 cli-rs-v0.1.0-preview.2",
+    "source": "anomalyco/opencode",
+    "date": "2026-12-08",
+    "subCategory": "AI开发与智能体工具",
+    "summary": "OpenCode 发布 Rust 编写的终端客户端 opencode-native 预览版，复用同一后台服务，优化内存占用与启动速度，修复媒体查看器快捷键冲突。仅 Linux x64 实测，其他平台未验证；需配套 opencode 2.4.6 及以上，且不自动更新。",
+    "analysis": "建议关注该预览版的平台兼容性与升级风险：客户端与后台服务版本不一致时可能重启服务并导致命令重复执行；macOS/Windows 首次启动需联网校验签名，SmartScreen 可能告警。安全研究可重点评估其权限与表单加载、会话共享机制及本地服务暴露面。",
+    "sourceUrl": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.2",
+    "sourceUrls": [
+      "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.2"
+    ],
+    "meta": {
+      "license": "MIT",
+      "stars": 232986,
+      "version": "cli-rs-v0.1.0-preview.2"
+    },
+    "research": {
+      "purpose": "OpenCode 的 Rust 终端客户端，外观与功能类似 opencode TUI，复用同一后台服务",
+      "changes": "相比 preview.1 降低内存占用、加快打开速度，优化媒体解码与列表渲染，修复全屏媒体查看器下快捷键冲突",
+      "capabilities": "终端交互界面、媒体查看器、模型列表、权限与表单处理、会话与设置共享",
+      "securityDesign": "macOS 与 Windows 程序由 Anomaly Innovations 签名，macOS 经 Apple 校验；首次启动需联网验证",
+      "scenarios": "在项目目录中运行终端 AI 编程助手，与现有 opencode 并行使用并共享会话",
+      "limits": "仅 Linux x64 实测，macOS、Windows、Linux arm64 未验证；不支持 Alpine/musl；不自动更新；需 opencode 2.4.6 及以上",
+      "maintenance": "预览版发布，问题反馈至 GitHub issues 并注明使用 opencode-native",
+      "securityEvents": "版本不一致时可能重启后台服务，模型可能重复执行步骤导致命令运行两次"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "ope-0a792d8997a1dc48",
+    "title": "anomalyco/opencode 发布 Rust 原生终端客户端 opencode-native 预览版",
+    "source": "anomalyco/opencode",
+    "date": "2026-12-08",
+    "subCategory": "AI开发与智能体工具",
+    "summary": "OpenCode 发布 Rust 编写的终端客户端 opencode-native 0.1.0-preview.1，复用同一服务端并随包附带 opencode 2.4.6。支持 Linux、macOS、Windows 多架构，macOS 与 Windows 程序由 Anomaly Innovations 签名；需注意版本不一致时服务端重启可能导致命令重复执行。",
+    "analysis": "建议关注该预览版的客户端与服务端版本协同机制：当本地 opencode 版本低于 2.4.6 时，双方会各自重启服务端，可能造成模型重复执行步骤、命令运行两次，属于需在自动化场景中评估的可靠性风险。另需注意客户端不自更新、需手动替换整个目录，以及 artifacts 实验特性在版本回退时不可见。建议在测试环境验证多客户端并发与版本混用行为，并跟踪后续 cli-rs-v 版本的安全修复与签名校验情况。",
+    "sourceUrl": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.1",
+    "sourceUrls": [
+      "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.1"
+    ],
+    "meta": {
+      "license": "MIT",
+      "stars": 232986,
+      "version": "cli-rs-v0.1.0-preview.1"
+    },
+    "research": {
+      "purpose": "OpenCode 的 Rust 原生终端客户端，外观与交互对齐现有 opencode TUI，并复用同一服务端。",
+      "changes": "首个预览版 cli-rs-v0.1.0-preview.1，随包附带 opencode 2.4.6，提供 Linux/macOS/Windows 多架构构建。",
+      "capabilities": "终端交互式使用 OpenCode，与现有 opencode 共享会话、设置和后台服务端，可在两者间切换。",
+      "securityDesign": "macOS 与 Windows 程序由 Anomaly Innovations 签名，macOS 版本经 Apple 校验；首次启动 macOS 需联网验证。",
+      "scenarios": "在项目目录中通过终端使用 OpenCode 进行 AI 辅助开发，适合希望使用原生 Rust 客户端且保留现有会话的用户。",
+      "limits": "预览版，无 Alpine/musl 构建；客户端不自更新，需手动下载替换整个目录；与旧版 opencode 混用时服务端会各自重启，可能导致命令重复执行；artifacts 实验特性在回退到 2.4.5 时不可见。",
+      "maintenance": "预览阶段，问题反馈需在 GitHub issues 中注明使用 opencode-native；更新需下载 tag 以 cli-rs-v 开头的最新版本。",
+      "securityEvents": "未披露具体安全事件；已知风险为版本不一致时服务端重启可能引发步骤重复执行。"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
     "id": "ope-f88583af9921af79",
     "title": "NVIDIA garak v0.18.0 发布：意图探测扩展与风险分类映射",
     "source": "NVIDIA/garak",

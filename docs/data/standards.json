@@ -1,5 +1,185 @@
 [
   {
+    "id": "sta-7c5a81de4e930001",
+    "title": "IETF NaaS智能体端到端协商生命周期自动化草案",
+    "source": "IETF Datatracker",
+    "date": "2026-12-13",
+    "subCategory": "国际标准(ISO/ITU/3GPP/ETSI)",
+    "summary": "IETF Datatracker发布draft-janz-nmrg-naas-agentic-negotiation-00，属互联网草案而非正式标准。草案提出以认知软件智能体在服务消费者与提供者间持续自动协商，覆盖意图、报价、协议及在役变更，并映射既有标准规范。",
+    "analysis": "该草案处于个人/工作组早期提案阶段，尚未进入正式标准流程，不能视为已发布标准。技术范围聚焦NaaS动态带宽、时延与可用性下的智能体协商架构及意图实例生命周期管理，强调复用既有标准而非新协议。建议持续跟踪NMRG工作组采纳与版本演进，评估其在网络自动化与智能体互操作标准布局中的潜在影响。",
+    "sourceUrl": "https://datatracker.ietf.org/doc/draft-janz-nmrg-naas-agentic-negotiation-00/",
+    "sourceUrls": [
+      "https://datatracker.ietf.org/doc/draft-janz-nmrg-naas-agentic-negotiation-00/"
+    ],
+    "meta": {
+      "org": "IETF",
+      "level": "国际标准/互联网草案",
+      "status": "Internet-Draft（非正式标准）",
+      "standardId": "draft-janz-nmrg-naas-agentic-negotiation"
+    },
+    "research": {
+      "standardId": "draft-janz-nmrg-naas-agentic-negotiation",
+      "workingGroup": "IETF NMRG",
+      "stage": "Internet-Draft（00版，非正式标准）",
+      "technicalScope": "NaaS服务消费者与提供者间由认知软件智能体执行的端到端持续自动协商，涵盖意图、报价、协议与在役变更，以及意图实例生命周期、稀缺驱动定价与闭环再协商",
+      "alignment": "映射既有标准规范，强调基于标准基础而非新协议发明，可作为NaaS自动化与智能体协商方向的标准布局参考"
+    },
+    "priority": "候选情报",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "thr-c8bae5d6cd1b8ccf",
+      "thr-6446adf13b74c543"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sta-ac85334c3f0fe3af",
+    "title": "IETF WIMSE 草案：AI Agent 凭证的证据绑定（draft-thaha-wimse-agent-evidence-binding-05）",
+    "source": "IETF Datatracker",
+    "date": "2026-12-13",
+    "subCategory": "国际标准(ISO/ITU/3GPP/ETSI)",
+    "summary": "IETF Datatracker 收录 WIMSE 工作组个人草案第05版，将 AIMS 最小字段映射到 SCITT Agent Execution Evidence 配置，定义绑定工作负载凭证与持久化 Agent、治理策略及证据服务的声明，并给出 in-toto 谓词类型与 HTTP 字段以关联调用与证据。该文为互联网草案，非正式标准。",
+    "analysis": "建议作为候选情报跟踪：该草案处于个人提交的 Internet-Draft 阶段，尚未进入工作组采纳或标准发布流程，技术范围聚焦 AI Agent 身份与执行证据的可追溯绑定，与 WIMSE AIMS 配套。布局机会在于提前评估 SCITT/in-toto 证据链与国内智能体身份认证、审计日志标准的映射关系；需持续关注是否被 WIMSE 采纳、版本演进及是否形成正式标准，当前不宜视为已发布标准。",
+    "sourceUrl": "https://datatracker.ietf.org/doc/draft-thaha-wimse-agent-evidence-binding-05/",
+    "sourceUrls": [
+      "https://datatracker.ietf.org/doc/draft-thaha-wimse-agent-evidence-binding-05/"
+    ],
+    "meta": {
+      "org": "IETF",
+      "level": "国际标准/互联网草案",
+      "status": "Internet-Draft（非正式标准）",
+      "standardId": "draft-thaha-wimse-agent-evidence-binding"
+    },
+    "research": {
+      "standardId": "draft-thaha-wimse-agent-evidence-binding",
+      "workingGroup": "IETF WIMSE（Workload Identity in Multi-System Environments）",
+      "stage": "Internet-Draft 第05版（个人草案，非正式标准）",
+      "technicalScope": "将 WIMSE AIMS 最小字段映射至 SCITT Agent Execution Evidence 配置；定义绑定工作负载凭证与持久化 Agent、治理策略、预期证据服务及可选保证声明的声明；定义 in-toto 谓词类型以承载执行回执；描述服务在请求时校验保证并准入 Agent 调用；定义关联调用与调用方证据的 HTTP 字段。",
+      "alignment": "与 WIMSE AIMS 配套，涉及 AI Agent 身份凭证与执行证据绑定、审计可追溯性；可作为智能体身份认证与审计日志标准布局的参考，需跟踪是否被工作组采纳及后续版本。"
+    },
+    "priority": "候选情报",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "thr-c8bae5d6cd1b8ccf",
+      "thr-6446adf13b74c543"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sta-730d4049f3af915c",
+    "title": "IETF OPSAWG：MCP用于AIOps的问题陈述与差距分析（draft-zhang-opsawg-mcp-aiops-gap-02）",
+    "source": "IETF Datatracker",
+    "date": "2026-12-12",
+    "subCategory": "国际标准(ISO/ITU/3GPP/ETSI)",
+    "summary": "IETF OPSAWG的互联网草案（第02版）分析AI代理接入现有网络管理平面（NETCONF/YANG、RESTCONF、gNMI、SNMP、CLI）时的问题，并从协议机制、信息模型、能力发现与互操作、安全与可观测性四个维度梳理与MCP的差距。范围限于诊断与巡检流程，不提出解决方案或协议扩展，属非正式标准。",
+    "analysis": "该草案处于个人/工作组互联网草案阶段，非正式标准，仅做问题陈述与差距分析，未提出协议扩展，因此不构成标准立项或发布信号。技术范围聚焦AI代理在诊断与巡检场景下的管理接口缺口，明确将原子配置、保护倒换等确定性功能留给现有协议栈，边界清晰。建议持续跟踪OPSAWG是否将其纳入工作组采纳流程，并关注后续版本是否出现解决方案或扩展提案；当前不宜将其视为MCP标准化进展，可作为AIOps管理接口需求侧的情报参考。",
+    "sourceUrl": "https://datatracker.ietf.org/doc/draft-zhang-opsawg-mcp-aiops-gap-02/",
+    "sourceUrls": [
+      "https://datatracker.ietf.org/doc/draft-zhang-opsawg-mcp-aiops-gap-02/"
+    ],
+    "meta": {
+      "org": "IETF",
+      "level": "国际标准/互联网草案",
+      "status": "Internet-Draft（非正式标准）",
+      "standardId": "draft-zhang-opsawg-mcp-aiops-gap"
+    },
+    "research": {
+      "standardId": "draft-zhang-opsawg-mcp-aiops-gap",
+      "workingGroup": "IETF OPSAWG",
+      "stage": "Internet-Draft（第02版，非正式标准）",
+      "technicalScope": "AI代理接入现有网络管理平面（NETCONF/YANG、RESTCONF、gNMI、SNMP、CLI）的问题陈述，及与MCP在协议机制、信息模型、能力发现与互操作、安全与可观测性四方面的差距分析；范围限于诊断与巡检流程，不提出解决方案或协议扩展",
+      "nextStep": "跟踪OPSAWG是否采纳及后续版本是否提出解决方案或协议扩展",
+      "alignment": "可作为AIOps管理接口需求侧情报，反映AI代理原生管理接口的标准化讨论起点，但当前无标准布局落地信号"
+    },
+    "priority": "候选情报",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "thr-c8bae5d6cd1b8ccf",
+      "thr-6446adf13b74c543"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sta-7e97bba19d76614a",
+    "title": "W3C/GS1 研讨会报告：面向人类与AI代理的电子商务",
+    "source": "W3C",
+    "date": "2026-12-10",
+    "subCategory": "国际标准(ISO/ITU/3GPP/ETSI)",
+    "summary": "W3C发布与GS1联合举办的“面向人类与AI代理的电子商务”研讨会报告，会议于2026年9月8-9日在苏黎世及线上举行。报告聚焦AI代理参与电商交易的相关议题，但公开摘要未披露具体技术范围、参与单位及后续标准化节点。",
+    "analysis": "该报告属W3C与GS1联合研讨会的成果输出，主题涉及AI代理在电子商务中的交互与交易，与AI安全及代理互操作标准布局相关。但当前公开信息仅为报告发布公告，未说明是否形成正式标准项目、工作组或草案，也未披露参与单位与立场。建议持续跟踪W3C后续是否据此启动标准化工作，并关注GS1在商品标识与AI代理交互方面的衔接，评估其对AI代理身份、授权与交易安全标准布局的潜在影响。",
+    "sourceUrl": "https://www.w3.org/news/2026/w3c-gs1-workshop-report-e-commerce-for-humans-and-ai-agents/",
+    "sourceUrls": [
+      "https://www.w3.org/news/2026/w3c-gs1-workshop-report-e-commerce-for-humans-and-ai-agents/"
+    ],
+    "meta": {},
+    "research": {
+      "workingGroup": "W3C/GS1 联合研讨会",
+      "stage": "研讨会报告发布",
+      "technicalScope": "面向人类与AI代理的电子商务",
+      "alignment": "涉及AI代理参与电商交易，可能影响AI代理互操作与交易安全相关标准布局，但尚未形成正式标准项目"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sta-faec90e75dc3a061",
+    "title": "IETF互联网草案：面向AI代理可调用商业端点的Well-Known URI配置",
+    "source": "IETF Datatracker",
+    "date": "2026-12-06",
+    "subCategory": "国际标准(ISO/ITU/3GPP/ETSI)",
+    "summary": "IETF发布draft-soden-wellknown-mcp-commerce-00互联网草案，定义从/.well-known/mcp.json获取的Server Card信息性配置，通过_meta下com.beaconspec/commerce扩展携带商业身份、地理位置、行业分类、供给类型与能力类别，便于AI代理筛选和引导交互。",
+    "analysis": "该草案处于个人提交的00版互联网草案阶段，非正式标准，尚无工作组采纳或公开立场。技术范围聚焦MCP Server Card的商业扩展与代理发现机制，属AI代理互操作与商业端点发现方向。建议持续跟踪是否被IETF工作组采纳及后续版本，评估其与MCP生态、代理发现标准的关联布局价值，暂不宜作为标准依据引用。",
+    "sourceUrl": "https://datatracker.ietf.org/doc/draft-soden-wellknown-mcp-commerce-00/",
+    "sourceUrls": [
+      "https://datatracker.ietf.org/doc/draft-soden-wellknown-mcp-commerce-00/"
+    ],
+    "meta": {
+      "org": "IETF",
+      "level": "国际标准/互联网草案",
+      "status": "Internet-Draft（非正式标准）",
+      "standardId": "draft-soden-wellknown-mcp-commerce"
+    },
+    "research": {
+      "standardId": "draft-soden-wellknown-mcp-commerce",
+      "workingGroup": "IETF（互联网草案，未明确工作组）",
+      "stage": "Internet-Draft 00版（非正式标准）",
+      "technicalScope": "定义/.well-known/mcp.json的Server Card信息性配置，在_meta的com.beaconspec/commerce键下增加商业扩展，携带商业身份、地理位置、行业分类、供给类型与能力类别，供AI代理筛选与引导交互",
+      "alignment": "与MCP生态及AI代理发现机制相关，可作为代理可调用商业端点发现方向的跟踪对象，布局价值待工作组采纳情况确认"
+    },
+    "priority": "候选情报",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "thr-c8bae5d6cd1b8ccf",
+      "thr-6446adf13b74c543"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
     "id": "sta-d1de865631d68888",
     "title": "MCP for AIOps: Problem Statement and Gap Analysis（IETF互联网草案）",
     "source": "IETF Datatracker",

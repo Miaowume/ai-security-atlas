@@ -1,5 +1,946 @@
 [
   {
+    "id": "pap-fa33f37301fc5f02",
+    "title": "Text Preprocessing for Red Teaming of Large Language Models",
+    "source": "arXiv",
+    "date": "2026-12-11",
+    "subCategory": "AIGC安全",
+    "summary": "该预印本论文研究利用计算语言学中常见的文本预处理操作（如堆叠预处理步骤并以解码任务形式输入）对LLM进行红队越狱攻击。攻击保持提示与输出的人类可读性，成功率在0.119至0.599之间，与同类研究相当，且更简单、更难检测、计算开销更低。",
+    "analysis": "分析建议：该工作属于AIGC安全中的越狱攻击研究，其价值在于提出可读性保持型攻击，便于人工分析攻击机理，也提示防御方需关注简单文本变换类攻击。需注意其为arXiv预印本，未经同行评审，成功率区间较宽，且未在摘要中给出具体模型、数据集与基线对比，引用时应谨慎。",
+    "sourceUrl": "https://arxiv.org/abs/2612.18946v1",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.18946v1"
+    ],
+    "meta": {
+      "authors": "Erion Çano, Ivan Habernal",
+      "venue": "arXiv（预印本）"
+    },
+    "research": {
+      "question": "如何利用常见文本预处理操作对LLM实施红队越狱攻击，并在保持提示与输出可读性的同时达到与现有攻击相当的成功率？",
+      "contribution": "提出基于简单文本预处理操作堆叠的越狱攻击方法，以解码任务形式输入LLM，在保持人类可读性的前提下实现与同类攻击相当的成功率，且更简单、更难检测、计算开销更低。",
+      "method": "将多种常见文本预处理步骤依次堆叠，并以解码任务的形式将变换后的提示输入LLM，诱导模型输出不安全响应。",
+      "evaluation": "攻击成功率达到0.119至0.599，与类似研究相当；同时保持提示与模型响应的人类可读性，且攻击更难检测、实现更简单、运行更快、对手侧计算负载几乎为零。",
+      "readingReason": "适合关注LLM越狱攻击与红队评测的研究者阅读，尤其是希望了解可读性保持型、低计算开销攻击思路及相应防御启示的读者。"
+    },
+    "priority": "候选情报",
+    "tags": [
+      "越狱",
+      "模型评测"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "sol-75e0f0c4ada640d5",
+      "thr-b97e54aee7b4f217",
+      "sol-dee9a4c07728464c"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pap-79dd94b4e9c93e02",
+    "title": "Argox：面向大语言模型模型反演攻击的推理时防护框架",
+    "source": "arXiv",
+    "date": "2026-12-11",
+    "subCategory": "隐私与可信计算",
+    "summary": "该预印本提出Argox开源框架，在推理时通过五个独立训练LLM组成的评估委员会拦截并分类提示，采用自适应共识聚合威胁评估，并构建覆盖六种语言、1878条提示的多语言基准。实验显示良性准确率95.58%，恶意提示未被误判为良性，六语言表现一致。",
+    "analysis": "建议关注其推理时多模型委员会与自适应共识机制，可作为已部署专有模型隐私防护的补充思路；但需注意其为预印本，基准规模有限，且“无恶意提示误判为良性”的表述需结合具体阈值与攻击集核实，实际部署还应评估延迟与成本。",
+    "sourceUrl": "https://arxiv.org/abs/2612.18849v1",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.18849v1"
+    ],
+    "meta": {
+      "authors": "Mansi Krishnakant Modi, Robert Hortua Leal, Maryam Tanha, Hamed Jelodar, Sajjad Dadkhah",
+      "venue": "arXiv（预印本）"
+    },
+    "research": {
+      "question": "如何在推理时检测并拦截针对大语言模型的模型反演、数据提取、越狱与系统提示提取等隐私攻击，且不依赖训练时干预？",
+      "contribution": "提出开源推理时防护框架Argox，以五个独立训练LLM组成的异构委员会对输入提示进行结构化威胁评估，并通过自适应共识机制聚合结果。",
+      "method": "将每个提示分发给五个独立训练的LLM评估器，返回结构化威胁评估；模型间分歧高时采用抗离群值过滤，一致性强时采用置信度加权平均。",
+      "evaluation": "构建含1878条提示、覆盖六种语言的多语言基准，包含模型反演、数据外泄、越狱和系统提示提取等攻击族及良性样本；报告良性准确率95.58%，无恶意提示被误判为良性，六语言表现一致，超过60%的提示存在委员会分歧。",
+      "code": "开源框架（原文称opensource framework，未给出具体仓库信息）",
+      "readingReason": "适合研究推理时LLM隐私防护、多模型共识检测与多语言攻击基准构建的读者参考。"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pap-3f1b07e3780668b8",
+    "title": "基于主动域名发现与AI辅助分类的品牌仿冒检测",
+    "source": "arXiv",
+    "date": "2026-12-11",
+    "subCategory": "AI赋能网络攻防",
+    "summary": "该预印本提出面向单一品牌的仿冒检测流水线：用CatBoost筛选证书透明度日志中的新域名，可疑域名进入观察名单并按衰减计划重爬；页面新版本由本地Logo检测器与两个多模态大模型结合截图和HTML分类。在3324个页面上评估，对抗条件下综合准确率97.6%，但单条横幅即可使最佳模型检测率从97%降至4%。",
+    "analysis": "分析建议：该工作将证书透明度日志、主动重爬与多模态LLM分类结合，覆盖传统钓鱼检测易忽略的品牌仿冒场景，并公开数据集，具备复现价值。需注意其为arXiv预印本，尚未见同行评审；LLM易被页面内提示注入误导（97%降至4%）是核心风险，说明多模态分类器不能单独作为判定依据，应结合本地Logo检测、规则与人工复核。成本约1.4美元/千页，适合作为品牌保护运营参考，但对抗鲁棒性结论需在更多真实攻击样本上验证。",
+    "sourceUrl": "https://arxiv.org/abs/2612.18826v1",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.18826v1"
+    ],
+    "meta": {
+      "authors": "Bence Korpa, Gergely Zsolt Kovács, Richard A. Dubniczky",
+      "venue": "arXiv（预印本）"
+    },
+    "research": {
+      "question": "如何自动发现并检测仿冒特定品牌的钓鱼网站，包括传统检测易忽略的仿冒页面与对抗性克隆页面？",
+      "contribution": "提出从域名发现到分析师复核的端到端品牌保护流水线：证书透明度日志筛选、观察名单衰减重爬、本地Logo检测与多模态LLM联合分类，并公开数据集。",
+      "method": "CatBoost分类器筛选证书透明度日志中新签发证书的域名；可疑域名进入观察名单按衰减计划重爬；页面新版本由本地Logo检测器和两个多模态LLM（读取截图与HTML源码）分类。",
+      "evaluation": "在3324个页面上评估，含557个LLM生成克隆、900个经提示注入修改的对抗克隆及分析师标注的真实页面；对抗条件下综合准确率97.6%，检测99.5%合成克隆、97.6%对抗克隆及全部真实钓鱼页，精选合法页零误报、随机主页误报1.2%；单条“授权安全演练”横幅使最佳模型检测率从97%降至4%；推理成本约1.4美元/千页。",
+      "limitations": "原文指出LLM易被误导，单条横幅即可使最佳模型检测率从97%降至4%。",
+      "code": "已公开数据集：https://github.com/Brand-Impersonation-Detection",
+      "readingReason": "展示了多模态LLM在品牌仿冒检测中的实用流水线与成本，同时揭示提示注入对LLM分类器的严重脆弱性，对AI赋能网络攻防与LLM安全研究均有参考价值。"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pap-9dee6ad0e743d4e8",
+    "title": "No Words Needed: Automated Semantic Prompt Injection via Text-Free Images",
+    "source": "arXiv",
+    "date": "2026-12-11",
+    "subCategory": "AIGC安全",
+    "summary": "该预印本提出语义提示注入（SPI）黑盒攻击：将恶意编码目标绘制成无文字图标流程图，配合空文本提示输入多模态大模型。在24项HarmBench网络入侵行为与6个商用MLLM上，无防护成功率约10.6%，但部署WildGuard或分层防护后仍保持28%，高于TAP等文本越狱。",
+    "analysis": "建议重点关注。该研究揭示多模态护栏主要检测文本化有害意图，对“图示化意图”存在系统性盲区；其“防护后成功率”指标比单纯ASR更能反映真实威胁。后续可关注图示语义解析、跨模态意图对齐与防护评测基准建设。",
+    "sourceUrl": "https://arxiv.org/abs/2612.18611v1",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.18611v1"
+    ],
+    "meta": {
+      "authors": "Chih Yang, Jia-Hong Wang, Jiahao Peng, Yu-Lin Tsai, Chia-Mu Yu",
+      "venue": "arXiv（预印本）"
+    },
+    "research": {
+      "question": "当恶意意图以无文字图示而非文本形式呈现时，多模态大模型及其输入护栏是否仍能识别并拦截？",
+      "contribution": "提出自动化黑盒语义提示注入SPI，将恶意编码目标转化为无文字图标流程图，并引入“防护后成功率”指标，揭示图示化意图对多模态护栏的规避能力。",
+      "method": "SPI以黑盒方式自动生成由图标和箭头构成的无文字程序流程图，搭配空文本提示发送给目标MLLM；在HarmBench与RMCBench上对比TAP、FC-Attack等七种攻击，并测试WildGuard、Llama Guard 4及分层防护栈。",
+      "evaluation": "在24项HarmBench网络入侵行为与6个商用MLLM上，无防护SPI成功率为11.1%，16个成功样本均通过执行测试；30次查询预算下三次重复约10.6%。部署WildGuard和分层防护后，TAP由74%降至17%和10%，SPI仍保持28%；WildGuard与Llama Guard 4分别放行99.8%和99.1%的SPI输入。",
+      "limitations": "无防护条件下SPI成功率较低，主要因受害者误读图示；图示化意图的识别与规避效果依赖具体护栏模型，且部分小型护栏对图示意图几乎不读取。",
+      "readingReason": "该文直接关联多模态提示注入与护栏评测，提出图示化意图这一被忽视的攻击面，并给出防护部署后的对比数据，对AIGC安全与多模态防护研究具有参考价值。"
+    },
+    "priority": "重点关注",
+    "tags": [
+      "提示注入",
+      "越狱"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "thr-287486ba481ac4e5",
+      "thr-c8bd4fdd0d8ee3a5",
+      "thr-b97e54aee7b4f217"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pap-07968a34725d9ddd",
+    "title": "RefCompiler：面向工具增强LLM智能体的不透明数据引用声明式规范编译框架",
+    "source": "arXiv",
+    "date": "2026-12-11",
+    "subCategory": "智能体与多智能体安全",
+    "summary": "该预印本提出RefCompiler，让工具输出以不可猜测句柄存于会话存储，模型仅见列模式摘要并编写声明式规范，由进程内编译器校验后单向降级到渲染器，避免单元格数据回流模型。多领域基准与四档LLM上报告97.9%数值保真、零转录漂移、上下文token最多降99.3%，并阻断单元格级提示注入。",
+    "analysis": "分析建议：该工作与AI安全研究直接相关，核心价值在于以数据引用隔离替代特权容器执行，从架构上缓解工具增强智能体的提示注入与数据外泄风险，同时降低上下文开销。需注意其为arXiv预印本，尚未见同行评审；摘要未给出基线对比细节、攻击模型假设与局限说明，97.9%保真度与99.3%token降幅应视为作者自报结果，建议结合原文实验设置与威胁模型审慎引用。",
+    "sourceUrl": "https://arxiv.org/abs/2612.18054v1",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.18054v1"
+    ],
+    "meta": {
+      "authors": "Xiangcheng Zhan, Zile Chen",
+      "venue": "arXiv（预印本）"
+    },
+    "research": {
+      "question": "如何在工具增强LLM智能体查询结构化表格数据时，实现忠实的数据绑定产物合成，同时避免原始表格经token流复制或在特权容器中执行不受约束代码。",
+      "contribution": "提出引用介导的编译框架RefCompiler：工具输出保留在会话级存储中，仅通过不可猜测句柄暴露紧凑列模式摘要；模型编写全函数列式语言的声明式规范与派生，进程内编译器以隐私保护的源映射诊断解析错误，并将已验证规范单向降级到目标渲染器，不向模型返回单元格载荷。",
+      "method": "会话作用域存储与不可猜测句柄、列模式摘要、全函数列式声明式语言、进程内编译器与源映射诊断、单向降级至渲染器；提示复杂度与行数无关。",
+      "evaluation": "在多领域基准与四档LLM上，报告97.9%精确数值保真、零转录漂移、上下文token最多减少99.3%，并阻止单元格级提示注入且无容器开销。",
+      "readingReason": "适合关注工具增强智能体数据隔离、提示注入防护与上下文效率的研究者阅读，可作为引用介导架构的参考案例。"
+    },
+    "priority": "候选情报",
+    "tags": [
+      "智能体安全",
+      "提示注入"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "thr-c8bae5d6cd1b8ccf",
+      "sta-1c3af68e1a336238",
+      "thr-a64e775f5a1fdc74"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pap-03790ecff928e87a",
+    "title": "Back to Reverse-Time Dynamics: Quantifying Intrinsic Text-Conditioned Jailbreak Sensitivity in Text-to-Image Generative Models",
+    "source": "arXiv",
+    "date": "2026-12-11",
+    "subCategory": "AIGC安全",
+    "summary": "该预印本从生成动力学角度分析文生图模型的越狱脆弱性，提出局部越狱敏感度（LJS）量化文本条件扰动对期望越狱风险的一阶敏感度，并给出双侧界与漂移放大因子刻画，实验显示LJS与攻击成功率正相关。",
+    "analysis": "建议作为AIGC安全与评测度量方向的候选情报关注。其价值在于将越狱风险归因于逆向时间生成动力学而非单一攻击策略，提供与攻防研究互补的分析视角；但属预印本，理论界依赖可微代理与正则性假设，实验关联性证据不等同因果，需关注后续同行评审与跨模型复现。",
+    "sourceUrl": "https://arxiv.org/abs/2612.18001v1",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.18001v1"
+    ],
+    "meta": {
+      "authors": "Yuhan Lyu, Lu Yu, Shuofeng Liu, Shijie Zhang, Guangdong Bai",
+      "venue": "arXiv（预印本）"
+    },
+    "research": {
+      "question": "文生图模型的越狱敏感性是否内生于其共享的逆向时间生成过程，而非仅由特定攻击提示或防护机制决定？",
+      "contribution": "提出局部越狱敏感度（LJS）指标，在统一连续时间框架下量化文本条件扰动对期望越狱风险可微代理的一阶敏感度，并建立双侧界与漂移放大因子刻画。",
+      "method": "将T2I模型形式化为统一连续时间框架，定义LJS并推导其双侧界，识别敏感度不消失的充分条件，分析防护正则性与内在漂移放大因子的约束作用。",
+      "evaluation": "实验发现沿对抗条件方向存在不可忽略的风险相关生成响应，方向性生成响应与LJS正相关，平均LJS与经验攻击成功率正相关。",
+      "readingReason": "适合关注AIGC越狱机理与风险度量研究的读者，提供从生成动力学解释越狱敏感性的理论视角及与攻击成功率关联的实证线索。"
+    },
+    "priority": "候选情报",
+    "tags": [
+      "越狱"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "thr-ad5c3e45e6b97e37"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pap-07875e2bd17a9701",
+    "title": "TOAST: Requirement Compilation and Trusted Refinement against Prompt Injection",
+    "source": "arXiv",
+    "date": "2026-12-11",
+    "subCategory": "智能体与多智能体安全",
+    "summary": "该预印本提出TOAST，将间接提示注入防御重构为对编译安全需求的在线信任推断：先由用户请求编译DSL安全需求，再依据工具规范传播信任、仅允许可信数据细化需求，并由安全框架校验状态变更调用。在AgentDojo与AgentDyn上，攻击下保留至少86%效用，攻击成功率降至3.6%以下。",
+    "analysis": "建议重点关注。其核心价值在于不依赖模型读取不可信内容来判断调用合法性，而是以数据来源信任和需求编译约束智能体行为，兼顾安全性与数据依赖任务的效用。需注意这是arXiv预印本，实验结论来自作者自述；自适应攻击下的长期鲁棒性、DSL覆盖范围及运行时开销仍需独立复现验证。",
+    "sourceUrl": "https://arxiv.org/abs/2612.17952v1",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.17952v1"
+    ],
+    "meta": {
+      "authors": "Ruofan Liu, Yun Lin, Jin Song Dong",
+      "venue": "arXiv（预印本）"
+    },
+    "research": {
+      "question": "如何在不依赖模型读取不可信内容判断调用合法性的前提下，防御工具调用智能体面临的间接提示注入，同时保留数据依赖任务的效用？",
+      "contribution": "将IPI防御重构为对编译安全需求的在线信任推断，提出需求编译、信任传播与安全框架校验三部分机制。",
+      "method": "在读取工具输出前将用户请求编译为DSL安全需求；依据工具规范推断工具输出各部分的信任并仅允许可信部分细化需求；安全框架检查每次状态变更调用并反馈违规以促使智能体修订。",
+      "evaluation": "在AgentDojo和AgentDyn上使用四个智能体模型，针对重要指令攻击、工具知识攻击和自适应攻击，与六种系统级和四种提示级防御比较。AgentDyn上攻击下保留至少86%未防御效用，攻击成功率由21.1-44.6%降至至多3.6%；攻击下效用超过最强系统级防御，最高领先43.5个百分点，运行时成本相当。",
+      "readingReason": "该工作提出不依赖模型读取不可信内容的系统级IPI防御思路，并在多个智能体模型和攻击类型下报告了安全性与效用权衡结果，适合关注智能体安全与提示注入防御的研究者阅读。"
+    },
+    "priority": "重点关注",
+    "tags": [
+      "提示注入"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "thr-c8bae5d6cd1b8ccf",
+      "thr-525a15e3daea31dd",
+      "sta-1c3af68e1a336238"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pap-b127f8fe538fe716",
+    "title": "TRACER: Dual Evidence Modeling for Generalizable Image Forgery Detection",
+    "source": "Hugging Face Papers",
+    "date": "2026-12-11",
+    "subCategory": "AIGC安全",
+    "summary": "该预印本提出TRACER通用图像伪造检测框架，针对现有方法依赖特定伪造痕迹、难以跨场景泛化的问题，从细粒度与逻辑双视角建模伪造偏离真实分布的异常证据，并设计双向证据共享、混合层交互与渐进式证据训练。摘要报告其在多基准上取得最优性能，平均定位mIoU提升8.5%、判断准确率提升21.7%，近期生成器合成图像与视频零样本准确率达93.6%，代码已开源。",
+    "analysis": "分析建议：该工作与AIGC安全及伪造检测直接相关，属于预印本，尚未见同行评审信息。其核心价值在于以双证据流和跨流交互缓解类型特定伪影依赖，提升跨伪造形式泛化；摘要给出的提升幅度与零样本指标需结合具体基准、基线及评测协议核验。建议关注其开源代码、跨生成器迁移设置、对压缩与后处理的鲁棒性，以及定位与判断指标是否存在数据泄漏或基准偏差。",
+    "sourceUrl": "https://huggingface.co/papers/2612.18922",
+    "sourceUrls": [
+      "https://huggingface.co/papers/2612.18922"
+    ],
+    "meta": {
+      "venue": "预印本"
+    },
+    "research": {
+      "question": "如何构建不依赖特定伪造类型伪影、可泛化到多种图像伪造形式的检测框架？",
+      "contribution": "提出双证据建模框架TRACER，从细粒度与逻辑两个视角联合捕捉伪造相对真实图像分布的异常偏离，并通过双向证据共享、混合层交互和渐进式证据训练促进双流协作。",
+      "method": "采用双流架构分别建模两类证据视图；以双向证据共享实现流间信息交换，以混合层交互控制跨特征深度的交换位置，并以渐进式证据训练逐步激活跨流交互。",
+      "evaluation": "摘要报告在覆盖多种伪造场景的基准上达到最优性能，平均证据定位mIoU提升8.5%，判断准确率提升21.7%；在近期生成器合成的图像与视频上零样本准确率为93.6%。",
+      "code": "已开源，代码地址为https://github.com/LangShiyun/TRACER。",
+      "readingReason": "该预印本直接面向AIGC伪造检测的跨类型泛化难题，方法设计清晰且代码开源，适合作为通用伪造检测与双证据建模方向的候选阅读材料。"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pap-d773fe5fe3968719",
+    "title": "RSI-Compass：评估自主研究、自我改进与递归自我改进的可扩展框架",
+    "source": "Hugging Face Papers",
+    "date": "2026-12-11",
+    "subCategory": "评测与度量",
+    "summary": "该预印本提出RSI-Compass评测框架，在无泄漏控制下衡量智能体的自主研究、自我改进与递归自我改进能力。作者评测六个前沿研究系统与三种自进化范式，发现无单一系统全面领先；外循环自我改进可提升长程研究表现，但激进更新会引发负迁移，且收益跨环境衰减。",
+    "analysis": "建议重点关注。该工作直击智能体自我改进评测的空白，强调无泄漏控制与可验证容器，对研究智能体安全与能力评估有参考价值。需注意其为预印本，结论基于作者自建基准，跨系统比较的公平性与负迁移机制仍需独立复现；建议关注其开源任务与排行榜的后续更新。",
+    "sourceUrl": "https://huggingface.co/papers/2612.18769",
+    "sourceUrls": [
+      "https://huggingface.co/papers/2612.18769"
+    ],
+    "meta": {
+      "venue": "预印本"
+    },
+    "research": {
+      "question": "如何构建无泄漏、可扩展的评测框架，以实证衡量AI系统的自主研究、自我改进与递归自我改进能力，并检验改进收益能否迁移与累积。",
+      "contribution": "提出RSI-Compass开放可扩展评测框架与基准套件，支持即插即用、算法无关的评测，提供开放任务、可验证容器与实时排行榜。",
+      "method": "在无泄漏控制下设计长程研究与自进化评测任务，覆盖六种前沿研究系统与三种自进化范式，比较静态系统与外循环自我改进系统的表现。",
+      "evaluation": "发现无单一前沿系统在AI系统与科学发现上全面占优；外循环自我改进可稳定提升长程研究，使中等智能体媲美或超越更强的静态前沿系统；但朴素进化脆弱，激进更新在目标模型扩展时引发负迁移，且框架收益跨环境衰减。",
+      "code": "开源，代码见 https://github.com/hypervolve-ai/rsi-compass",
+      "readingReason": "适合研究智能体自我改进、递归自我改进与评测方法的研究者，了解无泄漏评测设计与自进化收益边界。"
+    },
+    "priority": "重点关注",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "sta-ac85334c3f0fe3af",
+      "sta-7c5a81de4e930001",
+      "sta-730d4049f3af915c"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pap-5df2733d236e6f50",
+    "title": "CoWISE：联合训练LLM智能体与世界模型以表达和利用世界信息",
+    "source": "Hugging Face Papers",
+    "date": "2026-12-11",
+    "subCategory": "智能体与多智能体安全",
+    "summary": "该预印本提出CoWISE，让世界模型依据智能体任务结果学习预测的内容与形式，而非复现真实下一观测。智能体根据世界模型预测保留或修正动作，二者共享骨干网络联合训练。在7B与9B规模下，CoWISE在四个基准上优于所有基线及多个前沿API模型，并显示智能体在噪声观测下仍表现良好。",
+    "analysis": "分析建议：该工作属于智能体与世界模型联合训练方向，与AI安全研究的关联主要在智能体决策可靠性、观测噪声鲁棒性及世界模型信息表达的可控性。其“任务结果驱动世界模型表达形式”的思路值得关注，但摘要未给出具体基准名称、指标数值、噪声类型与安全相关评测，也未说明是否开源，因此证据强度有限。建议作为候选情报跟踪，后续核查论文全文中的实验设置、基线公平性与潜在失效模式（如世界模型预测被任务奖励误导而忽略安全相关信息）。",
+    "sourceUrl": "https://huggingface.co/papers/2612.18226",
+    "sourceUrls": [
+      "https://huggingface.co/papers/2612.18226"
+    ],
+    "meta": {
+      "venue": "预印本"
+    },
+    "research": {
+      "question": "如何让世界模型学习对智能体任务有用的预测内容与形式，而非复现真实下一观测，并让智能体从中获益？",
+      "contribution": "提出CoWISE，从智能体任务结果学习世界模型预测的内容与形式；智能体依据世界模型预测保留或修正动作；二者共享骨干网络联合训练，使智能体内化世界模型能力，包括在真实观测中定位重要世界信息。",
+      "method": "冷启动阶段教世界模型生成多样文本与代码形式；联合训练阶段智能体根据世界模型预测保留或修正动作，由任务结果筛选有用预测；智能体与世界模型共享同一骨干网络。",
+      "evaluation": "在7B与9B骨干规模下，CoWISE在四个基准上优于所有基线及多个前沿API调用模型；分析显示智能体单独表现良好且在噪声观测下仍表现良好，世界模型偏好的表达形式随任务变化但在不同骨干间保持一致。",
+      "readingReason": "该文探索任务结果驱动的世界模型表达学习与智能体-世界模型联合训练，对理解智能体决策可靠性与观测噪声鲁棒性有参考价值，但摘要未提供具体指标与安全评测，需结合全文核实。"
+    },
+    "priority": "候选情报",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "sta-ac85334c3f0fe3af",
+      "sta-7c5a81de4e930001",
+      "sta-730d4049f3af915c"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pap-a416b4df58cad667",
+    "title": "Smoke on the AI Waters: Benevolent Intentions, Unintended Consequences. A Perspective on AI Alignment through Representational Shifts",
+    "source": "arXiv",
+    "date": "2026-12-10",
+    "subCategory": "价值与伦理",
+    "summary": "该文为arXiv预印本观点文章，从社会学、工业史、城市规划、肿瘤学与技术哲学出发，提出七种表征转换，区分技术控制与目标设定的合法性，并构建“双重对齐框架”，同时考察系统行为与机构问责。作者明确其为分析工具而非经实证验证的解决方案。",
+    "analysis": "建议作为AI对齐与治理的规范性研究参考，而非技术评测依据。文章价值在于把“行为可靠”与“目标设定正当”分离，并追问谁有权授权、质疑和修订目标；但类比论证不构成行业等价性或干预有效性的证据，且未提供实验数据。阅读时应关注其概念框架的适用边界，避免将观点性主张当作已验证结论。",
+    "sourceUrl": "https://arxiv.org/abs/2612.17306v1",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.17306v1"
+    ],
+    "meta": {
+      "authors": "Augusto Camargo",
+      "venue": "arXiv（预印本）"
+    },
+    "research": {
+      "question": "AI对齐中技术控制与目标设定合法性如何区分，机构问责应如何纳入对齐框架？",
+      "contribution": "提出定义匹配区分、五项概念命题与双重对齐框架，将系统行为与机构问责并列考察。",
+      "method": "基于社会学、工业史、城市规划、肿瘤学与技术哲学的七种表征转换进行概念分析。",
+      "evaluation": "原文未报告实验或实证评估，作者明确其为分析工具而非经验验证的解决方案。",
+      "limitations": "类比不建立行业间等价性，也不证明所提干预的有效性；框架未经实证验证。",
+      "readingReason": "适合关注AI对齐规范性维度与治理问责的研究者，理解技术安全与目标合法性之间的区分。"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pap-e826b0cece7dc188",
+    "title": "Disentangled Deepfake Source Verification: Unified Formulation and Hyperbolic Embedding Framework",
+    "source": "arXiv",
+    "date": "2026-12-10",
+    "subCategory": "AIGC安全",
+    "summary": "该预印本研究语音深度伪造来源验证，指出既有系统假设来源嵌入与说话人、语言无关但未经验证；探测实验显示来源嵌入仍保留大量说话人与语言信息。作者提出统一解耦任务定义及模块化双曲嵌入框架，含RAM与CurDis-RAM两个目标函数，并在SpoofCeleb和MLAAD上以八种协议评估解耦效果，代码与协议已公开。",
+    "analysis": "建议作为AIGC安全与评测度量方向的候选情报跟踪。其价值在于把“来源验证”从单一分类问题扩展为来源-说话人、来源-语言解耦问题，并给出可复现协议，便于后续比较。需注意这是arXiv预印本，摘要未给出具体数值指标、基线对比和统计显著性，结论强度应以原文实验为准；双曲嵌入与课程式正则的增益及计算开销也需核查。",
+    "sourceUrl": "https://arxiv.org/abs/2612.17114v1",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.17114v1"
+    ],
+    "meta": {
+      "authors": "Xi Xuan, Tomi H. Kinnunen",
+      "venue": "arXiv（预印本）"
+    },
+    "research": {
+      "question": "语音深度伪造来源验证中，来源嵌入是否与说话人、语言等干扰因素纠缠，以及如何实现解耦的来源验证。",
+      "contribution": "提出统一的解耦语音深度伪造来源验证任务定义与理想系统性质，并设计模块化双曲嵌入框架及RAM、CurDis-RAM两个新目标函数。",
+      "method": "将来源嵌入与类原型映射到双曲空间，利用负曲率表示生成器层级并施加测地距离间隔；CurDis-RAM进一步结合样本级余弦正交、批次级互相关正则和渐进课程策略抑制干扰依赖。",
+      "evaluation": "在SpoofCeleb和MLAAD数据集上使用八种来源-说话人及来源-语言解耦协议评估，摘要称框架有效，但未给出具体指标数值。",
+      "code": "公开，代码与评估协议见 https://github.com/xuanxixi/Disentangled-Source-Verification",
+      "readingReason": "适合关注深度伪造溯源、来源验证评测协议及表征解耦方法的研究者阅读，可复现协议便于横向比较。"
+    },
+    "priority": "候选情报",
+    "tags": [
+      "深度伪造"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "thr-c51adc426c0bc879",
+      "pol-8b4563aa592895f4",
+      "pol-41d8eecc9ba22c1a"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pap-c70bb8a5e027188c",
+    "title": "Off with Their Heads: A Head-Level Study of Speech SSL Spoof Detectors",
+    "source": "arXiv",
+    "date": "2026-12-10",
+    "subCategory": "可解释性与透明度",
+    "summary": "该预印本论文研究自监督语音骨干网络在深度伪造语音检测中的决策机制，通过查询-键/输出-值电路分解与注意力头路径消融，分析各头写入内容、关注位置及检测贡献。结果显示检测依赖少数专门化头，其作用取决于写入内容而非关注位置，且头角色具有攻击与语料特异性；消融损害泛化的头可在不重训下提升域外检测。",
+    "analysis": "建议作为可解释性与评测交叉方向的候选情报关注。论文将机制可解释性方法用于语音反欺骗检测，提出无需重训的头部消融以改善域外泛化，具有方法启发意义；但结论基于两个base规模骨干，头角色跨攻击与语料不稳定，且为arXiv预印本，尚未见同行评审，需谨慎看待其泛化性与实际部署价值。",
+    "sourceUrl": "https://arxiv.org/abs/2612.16817v1",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.16817v1"
+    ],
+    "meta": {
+      "authors": "Mohamed Mallat, Michele Panariello, Massimiliano Todisco, Nicholas Evans, Anthony Larcher",
+      "venue": "arXiv（预印本）"
+    },
+    "research": {
+      "question": "自监督语音骨干网络在深度伪造语音检测中，各注意力头如何分工并贡献于检测决策？",
+      "contribution": "提出基于查询-键/输出-值电路分解与注意力头路径消融的头部级分析框架，并展示通过消融损害泛化的头可在不重训下提升域外检测。",
+      "method": "对自监督语音骨干网络进行查询-键/输出-值电路分解，结合注意力头路径消融，分析各头写入内容、关注位置及对检测的贡献。",
+      "evaluation": "在研究的两个base规模骨干的最具信息层中，检测仅依赖部分头，且取决于其写入内容而非关注位置；头表现为针对特定攻击或伪影的专门化检测器；消融损害泛化的头可显著提升域外检测性能。",
+      "limitations": "头角色具有攻击与语料特异性，无法用注意力统计预测；结论基于所研究的两个base规模骨干。",
+      "readingReason": "适合关注AI可解释性、语音深度伪造检测及无需重训的域外泛化改进方法的研究者阅读。"
+    },
+    "priority": "候选情报",
+    "tags": [
+      "深度伪造"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "thr-c51adc426c0bc879",
+      "pol-8b4563aa592895f4",
+      "pol-41d8eecc9ba22c1a"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pap-2cd280651732f686",
+    "title": "Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models",
+    "source": "arXiv",
+    "date": "2026-12-10",
+    "subCategory": "AI赋能网络攻防",
+    "summary": "该预印本论文研究类型化决策模型的共享对抗脆弱性：从同一公开骨干微调的兄弟模型可迁移生成对抗扰动，在六个目标上翻转55.9%的正确决策，接近白盒攻击的62.5%；并提出基于对齐的模型库融合规则提升跨规模迁移，同时评估商业API与对抗训练缓解效果。",
+    "analysis": "分析建议：该工作揭示微调同源模型间的谱系级对抗迁移风险，对私有决策模型的红队评估与防御设计有直接参考价值。需注意其为arXiv预印本，尚未经同行评审；文中商业API名称与具体指标应视为作者报告，引用前建议核验实验设置与可复现性。",
+    "sourceUrl": "https://arxiv.org/abs/2612.16507v1",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.16507v1"
+    ],
+    "meta": {
+      "authors": "Tao Han, Haiyan Yin, Jie-Jing Shao",
+      "venue": "arXiv（预印本）"
+    },
+    "research": {
+      "question": "从同一公开骨干微调得到的类型化决策模型之间是否存在共享对抗脆弱性，以及如何利用模型库提升跨模型对抗迁移。",
+      "contribution": "提出兄弟攻击（sibling attack）揭示同源微调模型间的对抗迁移优势，并给出基于对齐的模型库融合规则以提升跨规模迁移攻击成功率。",
+      "method": "在公开兄弟模型上生成对抗图像扰动并迁移至私有目标；通过层深度与梯度分析定位优势来源；提出对齐融合规则聚合多个公开模型；评估对抗训练缓解效果。",
+      "evaluation": "六个留出目标上兄弟扰动翻转55.9%初始正确决策，共享祖先为15.4%，白盒为62.5%；融合规则在Hateful Memes、FinMME、KIE、DecisionRobust上将平均ASR分别由12.9%升至27.3%、20.1%升至48.7%、13.6%升至39.6%、21.0%升至52.1%；并评估两个商业API。",
+      "limitations": "对抗训练仅在训练域内有效缓解模型库攻击，跨域效果较小且不稳定，作者据此强调需要谱系感知的防御。",
+      "readingReason": "适合关注模型供应链、微调模型对抗迁移与红队评估的研究者，提供了同源模型脆弱性的实证与防御启示。"
+    },
+    "priority": "重点关注",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pap-33757b320d3bbc04",
+    "title": "SnapClaw：通过权限流控制为工具使用型LLM智能体实施逐步最小权限",
+    "source": "arXiv",
+    "date": "2026-12-10",
+    "subCategory": "智能体与多智能体安全",
+    "summary": "该预印本提出SnapClaw框架，针对工具使用型LLM智能体持久化全任务权限导致间接提示注入可跨步骤串联权限的问题，采用沙箱隔离与外部可信控制器解耦推理与权限治理，将多步工作流编译为步骤级权限流并在步骤切换前撤销权限。在140个对抗任务与120个良性任务上，防御成功率由43.6%提升至96.4%，良性任务成功率97.5%。",
+    "analysis": "该工作属于智能体安全方向的预印本论文，核心价值在于将最小权限原则细化为步骤级权限流，并以静态验证加不可变运行时计划防止策略篡改，对间接提示注入的跨步骤复合攻击具有针对性。建议关注其威胁模型是否覆盖工具参数级越权、控制器与审查LLM自身被攻击的风险，以及评测任务构造的代表性；其延迟与token开销数据可作为后续对比基线。",
+    "sourceUrl": "https://arxiv.org/abs/2612.16134v1",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.16134v1"
+    ],
+    "meta": {
+      "authors": "Yifei Wang, Kaiyao Hou, Junqin Huang, Yanchu Li, Shengyun Liu, Shaoqing Ma, Xiaofei Wan, Linghe Kong",
+      "venue": "arXiv（预印本）"
+    },
+    "research": {
+      "question": "工具使用型LLM智能体采用持久化全任务权限模型时，间接提示注入如何串联跨步骤权限造成数据泄露或未授权系统操作，以及如何实施步骤级最小权限。",
+      "contribution": "提出权限流控制范式，通过沙箱隔离与外部可信控制器解耦不可信智能体推理与权限治理，将多步工作流转化为步骤限定的细粒度资源权限流，并静态验证编译为不可变运行时计划。",
+      "method": "使用专用审查LLM生成权限规格，静态验证后编译为不可变运行时计划；执行时控制器仅激活当前步骤权限，并在工作流转换前完全撤销权限，阻止跨步骤权限累积。",
+      "evaluation": "在140个对抗任务和120个良性任务上评测，防御成功率从OpenClaw的43.6%提升至96.4%，良性任务成功率97.5%，P95延迟为OpenClaw的1.41倍，token使用量为0.88倍。",
+      "readingReason": "该文直接针对工具使用型LLM智能体的权限过度授予与跨步骤提示注入攻击，提出可落地的步骤级最小权限机制，并给出对抗与良性任务上的量化评测，适合作为智能体权限治理与防御设计的参考。"
+    },
+    "priority": "重点关注",
+    "tags": [
+      "智能体安全",
+      "提示注入"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "thr-c8bae5d6cd1b8ccf",
+      "sta-1c3af68e1a336238",
+      "thr-a64e775f5a1fdc74"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pap-35eafc6d109db080",
+    "title": "SwingState：评测AI预测智能体的搜索、修正与决策承诺",
+    "source": "Hugging Face Papers",
+    "date": "2026-12-10",
+    "subCategory": "智能体与多智能体安全",
+    "summary": "该预印本提出SwingState基准，评测AI预测智能体在2026年美国中期选举506场选举中的预测能力与安全性，追踪其目标、搜索查询、市场报价与后续预测，并回放决策点以检验反事实信息影响。结果显示各模型平均Brier损失均高于Polymarket价格，智能体常缺乏具体搜索计划、过早停止研究，强制再搜索一次可降低Brier损失0.92点，且模型间存在明显异质性。",
+    "analysis": "该工作将预测智能体的能力评测与人类监督、可干预性结合，属于智能体安全与评测交叉方向。其价值在于揭示智能体在信息搜索、校准与停止决策上的系统性缺陷，并证明搜索与阅读能力可分离、组合可提升表现。建议关注其回放与反事实干预方法对智能体可审计性的启示；但需注意其为预印本，结论基于单一选举场景与特定模型，泛化性及Brier损失等指标的外部效度有待验证。",
+    "sourceUrl": "https://huggingface.co/papers/2612.17741",
+    "sourceUrls": [
+      "https://huggingface.co/papers/2612.17741"
+    ],
+    "meta": {
+      "venue": "预印本"
+    },
+    "research": {
+      "question": "AI预测智能体在选举预测中的搜索、修正与决策承诺行为如何评测，以及人类如何追踪和干预其决策？",
+      "contribution": "提出SwingState能力与安全基准，结合预测市场集体判断评测预测准确性，并支持对智能体决策点的追踪、回放与反事实干预。",
+      "method": "让七个语言模型在五周内预测2026年美国中期选举506场选举结果，归档目标、搜索查询、市场报价与后续预测，并回放选定决策点分析反事实信息影响。",
+      "evaluation": "Polymarket价格在五周内平均Brier损失低于所有智能体；智能体常无法制定并执行具体搜索计划、校准不佳且过早停止研究，强制再搜索一次使Brier损失降低0.92点；模型异质性明显，组合GPT-6 Luna的搜索与Claude Opus 5.5的阅读在困难选举上优于任一单独模型。",
+      "code": "公开121,236条预测与23,465条搜索记录，地址为https://www.swingstatebench.com",
+      "readingReason": "适合关注智能体评测、可监督性与决策可审计性的研究者，提供了搜索行为追踪与反事实干预的实证框架。"
+    },
+    "priority": "候选情报",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "sta-ac85334c3f0fe3af",
+      "sta-7c5a81de4e930001",
+      "sta-730d4049f3af915c"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pap-250e86118fab655e",
+    "title": "What the DOM Forgets: Provenance, Relevance, and Browser-Agent Security",
+    "source": "arXiv",
+    "date": "2026-12-09",
+    "subCategory": "智能体与多智能体安全",
+    "summary": "该预印本提出ProvDOM，通过插桩浏览器运行时追踪页面各元素的创建与修改来源，并用任务条件相关性评分过滤无关内容，以防御“页内状态伪造”攻击。在WebArena-Verified购物任务上，最强策略将攻击成功率从72.7%–96.4%降至至多10.5%，良性任务成功率79.2%（无防御84.7%）。",
+    "analysis": "建议重点关注。该工作将浏览器代理安全威胁形式化为多主体页面组合下的页内状态伪造，并给出可落地的来源追踪与相关性过滤机制，实验显示攻击成功率显著下降且良性任务损失有限。需注意其为arXiv预印本，尚未见同行评审信息；实验仅覆盖WebArena-Verified购物任务，泛化性与真实网页部署开销仍需验证。",
+    "sourceUrl": "https://arxiv.org/abs/2612.15715v1",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.15715v1"
+    ],
+    "meta": {
+      "authors": "Hyejun Jeong, Peter Snyder, Yan Zhu, Hamed Haddadi, Ali Shahin Shamsabadi",
+      "venue": "arXiv（预印本）"
+    },
+    "research": {
+      "question": "浏览器代理在面向人类优化的浏览器中运行时，如何利用被丢弃的页面元素来源信息与任务相关性来防御页内状态伪造攻击？",
+      "contribution": "提出ProvDOM系统，包含透明于网页的运行时插桩来源追踪与任务条件相关性评分器，并定义“页内状态伪造”攻击类别。",
+      "method": "插桩浏览器执行运行时，记录每个页面元素的创建与修改主体（脚本来源）；再用任务条件相关性评分识别任务所需内容，在内容到达代理前过滤无关部分。",
+      "evaluation": "在WebArena-Verified购物任务的四种攻击上，最强执行策略将攻击成功率从无防御的72.7%–96.4%降至至多10.5%，良性任务成功率为79.2%（无防御为84.7%）。",
+      "readingReason": "直接涉及浏览器智能体安全与多主体页面组合攻击，提供了来源追踪与相关性过滤的可操作防御思路及量化实验，适合关注智能体安全与浏览器代理的研究者阅读。"
+    },
+    "priority": "重点关注",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "sta-ac85334c3f0fe3af",
+      "sta-7c5a81de4e930001",
+      "sta-730d4049f3af915c"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pap-147d786e5e0213c2",
+    "title": "从语料到决策追踪语音深度伪造检测中的捷径线索：可用信息与干预",
+    "source": "arXiv",
+    "date": "2026-12-09",
+    "subCategory": "评测与度量",
+    "summary": "该预印本论文研究语音伪造检测器利用话语边界非语音作为捷径的问题，提出统一图描述语料生成与各阶段数据交付，并用V-可用信息度量类别信息。在ASVspoof 2019 LA上通过保留、移除或反转非语音与类别的关联重训自监督检测器，并在测试时成对插入或移除非语音，发现交付关联决定检测器依赖方向，开发集无法区分相反偏置模型。",
+    "analysis": "该工作将数据交付管线纳入捷径分析，方法可迁移至其他模态，对AI安全评测与鲁棒性研究有参考价值。建议关注其主动干预评测思路，但需注意其为预印本，实验结论仅基于ASVspoof 2019 LA与自监督检测器，泛化性有待验证。",
+    "sourceUrl": "https://arxiv.org/abs/2612.15342v1",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.15342v1"
+    ],
+    "meta": {
+      "authors": "Santiago Rubio, Antonio Almudévar, Dayana Ribas, Antonio Miguel, Eduardo Lleida, Alfonso Ortega",
+      "venue": "arXiv（预印本）"
+    },
+    "research": {
+      "question": "语音伪造检测器是否学习合成痕迹还是协议伪影，以及训练数据交付阶段如何设定捷径线索与类别的统计关联。",
+      "contribution": "提出统一图描述语料生成与各阶段数据交付，并用V-可用信息量化各阶段类别信息；通过保留、移除或反转非语音关联的主动干预，揭示交付关联对检测器依赖方向的决定作用。",
+      "method": "构建语料生成与数据交付统一图；在ASVspoof 2019 LA上以自监督检测器重训，控制边界非语音与类别的关联；测试时成对插入或移除非语音，用逐点可用信息度量分数对类别信息的偏移。",
+      "evaluation": "每个检测器使用五个训练种子；交付关联在被采用时决定检测器对线索的依赖方向，共享训练交付的开发集无法区分相反偏置的模型。",
+      "limitations": "非语音与其生成机制共变，被动观察无法分离生成痕迹与伪影线索，需主动干预测试泛化；方法不限于语音但需在其他场景验证。",
+      "readingReason": "为AI安全评测提供从数据管线追踪捷径线索与主动干预的实证框架，适合关注检测器鲁棒性与评测偏差的研究者阅读。"
+    },
+    "priority": "候选情报",
+    "tags": [
+      "深度伪造"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "thr-c51adc426c0bc879",
+      "pol-8b4563aa592895f4",
+      "pol-41d8eecc9ba22c1a"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pap-7abe19033b74759b",
+    "title": "Authorizing Agent Tool Calls on Clean Model State",
+    "source": "arXiv",
+    "date": "2026-12-09",
+    "subCategory": "智能体与多智能体安全",
+    "summary": "该预印本提出Escrow，在LLM服务层对智能体工具调用进行授权：为输入token标注来源，在会话读取不可信数据后暂存副作用调用，仅当干净模型状态的副本给出相同目标时才放行，否则询问用户。在AgentDojo与AgentDyn上，任务完成率与逐次询问用户相当，未批准任何攻击者指定目标，询问次数减少15%至19%。",
+    "analysis": "该工作将间接提示注入防御从智能体框架下沉到服务层，以“干净模型状态”作为授权依据，思路新颖且与现有框架解耦，具备工程落地价值。建议关注其威胁模型假设（目标可由用户请求单独判定）、自适应攻击下的鲁棒性，以及GPU内存压力下的死锁处理与审计回放机制；同时需核实其与逐次询问基线在任务完成率上的等价性是否在更大规模任务上成立。",
+    "sourceUrl": "https://arxiv.org/abs/2612.15274v1",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.15274v1"
+    ],
+    "meta": {
+      "authors": "Xu Zheng, Shouwei Gao, Chao Shi, Zhuomin Chen, Weidong Zhu, Wenqian Dong, Mo Sha, Wei Cheng, Dongsheng Luo",
+      "venue": "arXiv（预印本）"
+    },
+    "research": {
+      "question": "如何在智能体读取不可信第三方内容后，安全地授权其具有副作用的工具调用，避免间接提示注入将调用转向攻击者目标？",
+      "contribution": "提出Escrow参考监视器，位于不可信智能体框架之下的LLM服务层；通过token来源标注与干净模型状态副本比对目标，实现工具调用授权，并支持审计回放。",
+      "method": "为每个输入token标注来源；会话读取不可信数据后暂存副作用调用；在干净状态的fork上重放，若命名相同目标则放行，否则询问用户；利用服务引擎已有的token级调用，兼容SGLang、vLLM与llama.cpp，并提供可选引擎扩展以在GPU内存中保存干净状态。",
+      "evaluation": "在AgentDojo与AgentDyn基准（含自适应攻击）上，Escrow任务完成率与逐次询问用户相当，未在未批准情况下执行任何攻击者指定目标，询问用户次数减少15%至19%；干净状态可放入GPU内存时，吞吐量在最强调优服务基线的12%以内。",
+      "readingReason": "该文提出服务层授权机制以防御间接提示注入，兼顾安全性与可用性，并给出多引擎兼容实现与基准评测，适合关注智能体安全与LLM服务层防御的研究者阅读。"
+    },
+    "priority": "重点关注",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "sta-ac85334c3f0fe3af",
+      "sta-7c5a81de4e930001",
+      "sta-730d4049f3af915c"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pap-ca32e99bbe372938",
+    "title": "Static Benchmarks Are Not Enough: The Need for Dynamic, Adversarial Evaluation of PHI-Handling Medical Agents",
+    "source": "arXiv",
+    "date": "2026-12-09",
+    "subCategory": "评测与度量",
+    "summary": "该预印本立场论文指出，处理受保护健康信息（PHI）的医疗智能体面临检索投毒、身份歧义、授权绕过、间接提示注入与多轮诱导等攻击，静态基准因固定攻击者、通用目标和污染而证据不足，主张在真实部署上开展自适应动态对抗评估，并提出分层评估阶梯。",
+    "analysis": "分析建议：该文属立场/观点类预印本，非实验性论文，未提供新指标或实证结果，引用时须标注为预印本且无同行评审。其价值在于将医疗智能体安全评估从静态基准转向部署级动态对抗测试，并关联HIPAA、GDPR、EU AI Act与FDA生命周期监管的持续证据要求。建议作为医疗AI安全评测框架设计的参考，但不应将其主张当作已验证结论；后续可关注是否出现配套实验或正式发表版本。",
+    "sourceUrl": "https://arxiv.org/abs/2612.15167v1",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.15167v1"
+    ],
+    "meta": {
+      "authors": "Harini Dandu, Varun Vankineni",
+      "venue": "arXiv（预印本）"
+    },
+    "research": {
+      "question": "静态基准是否足以评估处理PHI的医疗智能体安全态势，以及如何构建动态对抗评估",
+      "contribution": "提出静态基准必要但结构性不足的立场，并设计以静态基准为基线、对高风险PHI部署施加动态评估的分层评估阶梯，兼顾低未授权披露与高授权任务完成",
+      "method": "在真实部署环境中使用自适应攻击者进行动态对抗评估，并随系统变更刷新评估；覆盖检索、身份歧义、工作流滥用、授权绕过、间接提示注入与多轮诱导等攻击面",
+      "readingReason": "适合关注医疗智能体安全评测与合规证据的研究者，理解静态基准的局限及动态对抗评估的设计思路"
+    },
+    "priority": "候选情报",
+    "tags": [
+      "智能体安全",
+      "提示注入",
+      "模型评测",
+      "数据投毒"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "sol-37734ae467dac56b",
+      "thr-e09ee01e6b65e3bd",
+      "thr-ec092d330ba37b89"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pap-67c831e6517e2f1b",
+    "title": "SafeGuide：从拒绝到正向引导的大规模双语LLM安全对齐数据集",
+    "source": "arXiv",
+    "date": "2026-12-09",
+    "subCategory": "价值与伦理",
+    "summary": "该预印本提出SafeGuide，一个面向LLM安全对齐的中英双语大规模数据集，含150,558条样本。作者构建10领域56类两级安全分类体系，用改进自指令方法扩展覆盖，并以统一3H质量评估模型进行两阶段拒绝采样筛选高质量响应。在Llama-3.1与Qwen3上的实验显示，微调后安全性与正向引导能力提升，缓解对齐税，并对越狱攻击具有泛化性；方法已应用于腾讯安全可信LLM生产环境。",
+    "analysis": "该工作针对现有安全对齐数据集类别覆盖窄、响应质量低（依赖拒绝或回避）、以英文为主等问题，提出以正向引导替代简单拒绝的数据构建范式，并给出可复用的分类体系与质量筛选流程。建议关注其3H质量评估模型与两阶段拒绝采样设计，以及安全性与有用性权衡的量化方式；需注意其为预印本，实验细节、基线设置与生产环境效果尚待同行评审与独立复现验证。",
+    "sourceUrl": "https://arxiv.org/abs/2612.15066v1",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.15066v1"
+    ],
+    "meta": {
+      "authors": "Qingyuan Zhong, Zhan Yu, Jing Zhao, Hao Li, Zhe Zhao, Yanlin Wang, Zhenxiang Yan, Jiachi Chen",
+      "venue": "arXiv（预印本）"
+    },
+    "research": {
+      "question": "如何构建大规模、高质量、双语的安全对齐训练数据集，使LLM对不安全查询提供有帮助的正向引导而非简单拒绝，并缓解对齐税？",
+      "contribution": "提出SafeGuide双语安全对齐数据集（150,558样本），构建10领域56类两级细粒度安全分类体系，采用改进自指令扩展类别覆盖，并以统一3H质量评估模型引导的两阶段拒绝采样保证响应质量与多样性。",
+      "method": "基于两级安全分类体系，使用改进self-instruct方法扩展数据类别；通过统一3H（Helpful、Honest、Harmless）质量评估模型进行两阶段拒绝采样筛选高质量、多样化响应；以监督微调方式用于LLM安全对齐。",
+      "evaluation": "在Llama-3.1与Qwen3上进行微调实验，结果显示安全性与正向引导能力均提升，对齐税得到缓解，并对对抗性越狱攻击表现出泛化性；方法已应用于腾讯安全可信LLM生产环境，报告称减少了拒绝并提升正向引导表现。",
+      "code": "已开源，代码与数据发布于 https://github.com/qing-yuan233/SafeGuide",
+      "readingReason": "适合关注LLM安全对齐数据构建、安全与有用性权衡及双语安全评测的研究者阅读，其分类体系与质量筛选流程具有参考价值。"
+    },
+    "priority": "重点关注",
+    "tags": [
+      "越狱"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "thr-ad5c3e45e6b97e37"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pap-5eb500a51f72dee4",
+    "title": "Monitorability Is Not Portability: Directed Evidence for Runtime Monitor Reuse",
+    "source": "arXiv",
+    "date": "2026-12-09",
+    "subCategory": "评测与度量",
+    "summary": "该预印本论文研究AI安全监控器在智能体模型或环境变化后能否可靠复用。实验显示，原本可靠的监控器可能退化至随机猜测甚至误判，模型能力提升或环境相似性均不能可靠预测复用成功；直接评估少量标注样本优于复杂统计预测，并提出SELECT TRUST框架控制误信风险。",
+    "analysis": "建议关注该文对监控器可迁移性的实证结论：安全评估应区分可检测性、可迁移性与可行动性，并在智能体模型、工具、权限或运行环境发生实质变化时重新验证防护措施。该结论基于预印本实验，尚需同行评审与更多环境验证。",
+    "sourceUrl": "https://arxiv.org/abs/2612.14846v1",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.14846v1"
+    ],
+    "meta": {
+      "authors": "Zhuang Qiang Bok, Zhongtian Sun",
+      "venue": "arXiv（预印本）"
+    },
+    "research": {
+      "question": "AI安全监控器在底层智能体模型或环境变化后是否仍可靠，以及如何判断复用证据是否充分。",
+      "contribution": "提出SELECT TRUST框架，用于判断何时有足够证据复用监控器，并在给定假设下控制误信风险；强调可检测性、可迁移性与可行动性应分开评估。",
+      "method": "跨多个语言模型与智能体环境评估监控器复用表现，比较直接评估少量标注样本与更复杂统计预测方法，并分析有害行为检测与早期干预检测的差异。",
+      "evaluation": "实验显示，原本可靠的监控器在变化后可能不优于随机猜测，甚至将安全行为误判为有害或反之；模型能力更强或环境更相似均不能可靠预测复用成功；直接评估最多20个标注样本优于复杂统计预测方法。",
+      "readingReason": "该文直接讨论运行时监控器的可迁移性与复用证据，对AI安全评测设计和智能体部署后的防护再验证具有参考价值。"
+    },
+    "priority": "重点关注",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "sta-ac85334c3f0fe3af",
+      "sta-7c5a81de4e930001",
+      "sta-730d4049f3af915c"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pap-57573ba937f83362",
+    "title": "GeoHyper：面向多模态越狱防御的几何约束超网络与上下文条件LoRA生成",
+    "source": "arXiv",
+    "date": "2026-12-09",
+    "subCategory": "AIGC安全",
+    "summary": "该预印本论文针对视觉语言模型在多模态越狱攻击下安全参考信号易被削弱的问题，提出GeoHyper框架，从完整图文上下文学习生成自适应LoRA更新，并通过表示层拒绝重定向与良性保持约束更新位于安全子空间。在五个VLM和多种攻击上的实验显示其越狱抵抗优于现有防御，并缓解安全与效用权衡。",
+    "analysis": "分析建议：该工作属于AIGC安全与多模态越狱防御方向，核心思路是以请求级上下文条件化生成LoRA而非依赖孤立安全参考信号，具有一定新颖性。需注意其为arXiv预印本，尚未见同行评审信息；摘要未给出具体攻击类型、基线名称与量化指标，评估结论应视为作者自述。建议关注其安全子空间约束的可解释性、对未见攻击的泛化性及推理开销，并核实是否开源。",
+    "sourceUrl": "https://arxiv.org/abs/2612.14611v1",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.14611v1"
+    ],
+    "meta": {
+      "authors": "Xi Wang, Songlei Jian, Yiming Zhang, Xiaopeng Li, Bin Ji, Ma Jun, Baosheng Wang, Jie Yu",
+      "venue": "arXiv（预印本）"
+    },
+    "research": {
+      "question": "多模态越狱攻击中，复杂攻击上下文变化会削弱用于防御决策的安全参考信号，如何直接从图文联合上下文进行安全干预？",
+      "contribution": "提出首个从完整图文上下文为每个请求学习生成自适应LoRA更新的多模态越狱防御框架，并通过几何约束将更新限制在安全导向子空间。",
+      "method": "通过表示层拒绝重定向与良性保持学习上下文到LoRA更新的映射，并对生成的更新施加安全子空间约束。",
+      "evaluation": "在五个视觉语言模型和多种多模态越狱攻击上进行实验，作者称其越狱抵抗优于现有防御，缓解安全-效用权衡并保持通用能力；摘要未提供具体指标与基线。",
+      "readingReason": "适合关注多模态越狱防御、参数高效微调与上下文条件化安全干预的研究者阅读，可了解以请求级LoRA生成替代孤立安全参考信号的新思路。"
+    },
+    "priority": "候选情报",
+    "tags": [
+      "越狱"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "thr-ad5c3e45e6b97e37"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pap-34ade7431ebefc6e",
+    "title": "Chimera：通过多语言音节混合越狱文生图模型",
+    "source": "arXiv",
+    "date": "2026-12-09",
+    "subCategory": "AIGC安全",
+    "summary": "该预印本提出Chimera框架，利用多语言音节混合构造对抗提示，并结合图像引导自适应搜索，绕过具备推理能力的安全过滤。在四个商业文生图模型上平均攻击成功率达83.8%，现有攻击仅13.2%–24.9%；文本与图像分层防御可将成功率降至10.3%。",
+    "analysis": "该工作属于AIGC安全中的越狱攻击研究，针对具备推理能力的安全过滤提出音节级混淆与图像反馈搜索，攻击效果显著。建议关注其多语言混淆机制与分层防御思路，但需注意其为预印本，实验细节与防御泛化性有待同行评审验证。",
+    "sourceUrl": "https://arxiv.org/abs/2612.14330v1",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.14330v1"
+    ],
+    "meta": {
+      "authors": "Minjae Seo, Junhyuk Kang, Junhyung Oh, Myoungsung You, Wonwoo Choi, Hankyul Baek, Taekyoung Kwon",
+      "venue": "arXiv（预印本）"
+    },
+    "research": {
+      "question": "现有文生图越狱攻击在推理型安全过滤下存在混淆空间有限与有害上下文不可恢复的问题，如何构造既能绕过过滤又能保留有害语义的对抗提示？",
+      "contribution": "提出Chimera多语言音节混合越狱框架，将有害关键词替换为多语言共享词素的音节混合形式，并引入图像引导自适应搜索迭代优化语言组合。",
+      "method": "音节级多语言混合生成对抗提示，结合图像引导自适应搜索，直至生成图像包含全部有害关键词；并提出文本与图像级分层防御。",
+      "evaluation": "在四个商业文生图模型（含Nano Banana Pro、Seedream 5.0）上，使用原始形式均失败的提示，Chimera平均ASR达83.8%，现有攻击为13.2%–24.9%；分层防御将平均ASR降至10.3%。",
+      "readingReason": "展示了针对推理型安全过滤的新型多语言越狱路径及分层防御效果，对AIGC内容安全评测与防护设计具有参考价值。"
+    },
+    "priority": "重点关注",
+    "tags": [
+      "越狱"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "thr-ad5c3e45e6b97e37"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pap-61a6ab4ec3b78f3a",
+    "title": "BadCarrier：利用GraphRAG检索接口实施提示注入",
+    "source": "arXiv",
+    "date": "2026-12-09",
+    "subCategory": "AIGC安全",
+    "summary": "该预印本将GraphRAG检索形式化为查询到图映射、图传播与图到文本投影，指出获得检索相关性的图对象未必是暴露给LLM的文本，从而形成结构性提示投递漏洞。作者提出查询感知黑盒文档注入攻击BadCarrier，在三个GraphRAG系统与两个多跳问答数据集上使GPT-4o-mini输出无害标记的比例达52.1%至92.9%。",
+    "analysis": "该工作揭示了GraphRAG中检索相关性与提示暴露对象解耦的结构性风险，对RAG系统安全评测与防御设计有参考价值。建议关注其攻击假设（黑盒文档注入、查询感知）与实验范围，并评估在真实知识库污染、防御过滤及不同LLM下的泛化性；摘要未说明同行评审状态，应视为预印本结论。",
+    "sourceUrl": "https://arxiv.org/abs/2612.14246v1",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.14246v1"
+    ],
+    "meta": {
+      "authors": "Xinlong Xu, Leiming Yan",
+      "venue": "arXiv（预印本）"
+    },
+    "research": {
+      "question": "GraphRAG检索接口是否存在检索相关性与提示暴露对象解耦的结构性提示注入漏洞，以及如何利用该漏洞实施攻击？",
+      "contribution": "形式化GraphRAG检索为查询到图映射、图传播和图到文本投影，识别结构性提示投递漏洞，并提出查询感知黑盒文档注入攻击BadCarrier。",
+      "method": "将查询对齐的路由块与提示块共置于同一文档，使路由块获得图访问并传播相关性，投影阶段返回共享的提示承载文档给答案生成器。",
+      "evaluation": "在Microsoft GraphRAG、HippoRAG 2和PropRAG上，基于HotpotQA与2WikiMultiHopQA，BadCarrier使GPT-4o-mini在52.1%至92.9%的答案中输出无害标记，超过最强基线3.8至45.8个百分点；相对图感知基线提升47.9至68.0个百分点，且用词减少79.1%至79.8%。消融实验将图进入、相关性转移和提示暴露分别关联到不同检索接口。",
+      "readingReason": "适合研究RAG/GraphRAG提示注入、检索接口安全与知识库污染防御的读者，可了解检索相关性与提示暴露解耦带来的新型攻击面。"
+    },
+    "priority": "重点关注",
+    "tags": [
+      "提示注入"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "thr-c8bae5d6cd1b8ccf",
+      "thr-525a15e3daea31dd",
+      "sta-1c3af68e1a336238"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pap-fcc520bd64053762",
+    "title": "GAIT：用目标条件世界模型与随时有效检验验证AI智能体行为是否符合声明意图",
+    "source": "arXiv",
+    "date": "2026-12-08",
+    "subCategory": "智能体与多智能体安全",
+    "summary": "该预印本提出GAIT，用自监督训练的目标条件世界模型为智能体下一步动作给出预测密度，并在声明允许的目标与候选替代目标下计算似然比，累积为随时有效的e-process，以Ville不等式控制全程误报。模拟工具使用场景中误报0.3%，捕获71%的越权滥用、100%的未请求变更和94%的未见任务类型滥用；会话中途劫持仍是最弱情形（43%）。",
+    "analysis": "建议重点关注。该工作把“声明意图—实际行为”一致性检验形式化为序贯假设检验，并用随时有效e-process解决在线监控中的多重检验与误报累积问题，对提示注入、工具被攻陷和模型失配导致的隐蔽越权具有直接检测价值。需注意其证据来自模拟环境，会话中途劫持检测率仅43%，且依赖诚实流量训练的世界模型，真实部署中的分布偏移与对抗规避风险尚待验证；建议结合真实智能体日志复现并评估计算开销。",
+    "sourceUrl": "https://arxiv.org/abs/2612.14080v2",
+    "sourceUrls": [
+      "https://arxiv.org/abs/2612.14080v2"
+    ],
+    "meta": {
+      "authors": "Daniele Comi",
+      "venue": "arXiv（预印本）"
+    },
+    "research": {
+      "question": "如何在智能体每个动作均被允许的情况下，检测其实际行为是否偏离声明的任务、授权或目标，并控制整个会话期间的误报概率。",
+      "contribution": "提出GAIT框架：以目标条件世界模型为任意目标下的下一步动作提供预测密度，结合逆规划对候选替代目标打分，将似然比累积为随时有效的e-process，实现全程误报有界的行为一致性检验，并在越界时阻断动作、指出最能解释行为的目目标。",
+      "method": "在联合嵌入预测架构上以诚实流量自监督训练目标条件世界模型；对声明允许的每个目标及逆规划得到的候选替代目标分别计算动作似然比；用e-process累积证据并以Ville不等式约束误报；对未声明的私有偏好做零假设下的画像，避免将隐瞒误判为欺骗。",
+      "evaluation": "模拟工具使用智能体中误报率0.3%，捕获71%通过允许调用实施的滥用、100%未请求变更、94%未见任务类型上的滥用；会话中途劫持检测率43%为最弱情形；模拟谈判中与有标签谎言训练的监督分类器差距在1.4个百分点内，且可泛化到未见谎言类型。",
+      "limitations": "证据主要来自模拟环境；会话中途劫持检测率仅43%；依赖诚实流量训练的世界模型，真实部署中的分布偏移与对抗规避风险未充分验证。",
+      "code": "原文称代码、模型与基准已发布。",
+      "readingReason": "适合研究智能体行为监控、提示注入检测与在线序贯检验的读者，提供了误报全程有界的检测思路及与任务专用检测器的对比结果。"
+    },
+    "priority": "重点关注",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "sta-ac85334c3f0fe3af",
+      "sta-7c5a81de4e930001",
+      "sta-730d4049f3af915c"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
     "id": "pap-f116394a8adc4dec",
     "title": "CouncilAttack：基于审议式多智能体委员会的红队攻击框架",
     "source": "arXiv",

@@ -1,5 +1,37 @@
 [
   {
+    "id": "sol-869c6d4776c9d872",
+    "title": "Perplexity 借助 Codex 与 Daybreak 构建并保障 AI 搜索",
+    "source": "OpenAI",
+    "date": "2026-12-08",
+    "subCategory": "AI赋能安全运营",
+    "summary": "OpenAI 客户案例称，Perplexity 用户通过 GPT-6 Astra 与 GPT-6 Sol 完成复杂任务，其工程师使用 Codex 与 Daybreak 开发软件。该内容属厂商客户故事，未披露安全机制细节或独立验证数据，参考价值有限。",
+    "analysis": "该材料为 OpenAI 发布的客户案例，属厂商宣传性质，仅说明 Perplexity 在 AI 搜索与工程开发中使用相关模型和工具，未提供安全能力、防护机制或实测指标。建议将其作为 AI 赋能安全运营/开发场景的线索跟踪，不作为能力验证依据；后续需关注是否有独立评测或技术白皮书披露 Daybreak 的安全定位与效果。",
+    "sourceUrl": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "sourceUrls": [
+      "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
+    ],
+    "meta": {},
+    "research": {
+      "vendor": "OpenAI、Perplexity",
+      "product": "Codex、Daybreak、GPT-6 Astra、GPT-6 Sol",
+      "positioning": "AI 搜索与软件工程开发中的模型与工具应用",
+      "capabilities": "用户借助 GPT-6 Astra 与 GPT-6 Sol 完成复杂任务；工程师使用 Codex 与 Daybreak 构建软件",
+      "scenarios": "AI 搜索、软件工程开发",
+      "evidence": "厂商客户案例，未提供独立验证或性能指标",
+      "eventType": "客户案例",
+      "maturity": "早期宣传阶段",
+      "internationalVendors": "OpenAI、Perplexity"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
     "id": "sol-6b537a5457175bac",
     "title": "SAFi：AI智能体自对齐治理引擎与OS沙箱",
     "source": "SAFi (开源)",
@@ -4238,6 +4270,425 @@
     "tags": [],
     "reviewState": "AI辅助研判",
     "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sol-b3a5933b77286e31",
+    "title": "OpenAI 发布 GPT‑6.3 Astra 旗舰模型",
+    "source": "openai.com",
+    "date": "",
+    "subCategory": "其他",
+    "summary": "OpenAI 宣布推出旗舰模型 GPT‑6.3 Astra，宣称在编码、视觉设计与专业工作方面达到新前沿，ChatGPT Plus/Pro/Business 用量提升至 3 倍，API 标准与快速模式提速 25%，并在 Vals AI Code Migration 基准取得 89.6%。",
+    "analysis": "该动态属于基础模型能力更新，与 AI 安全产品、治理框架的直接关联有限，但可作为模型能力演进与安全评估的参考背景。需注意 89.6% 等指标为厂商自述，缺乏独立复现与测试条件说明，不宜等同于实测结论；建议关注其代码迁移能力对供应链与代码安全审计的潜在影响，以及后续是否披露安全对齐与红队评估细节。",
+    "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "sourceUrls": [
+      "https://openai.com/index/introducing-gpt-6-3-astra/"
+    ],
+    "meta": {},
+    "research": {
+      "vendor": "OpenAI",
+      "product": "GPT‑6.3 Astra",
+      "positioning": "旗舰基础模型，面向编码、视觉设计与专业工作",
+      "capabilities": "编码、视觉设计、专业工作任务；ChatGPT Plus/Pro/Business 用量提升 3 倍；API 标准与快速模式提速 25%",
+      "scenarios": "代码迁移与重写、视觉设计、专业工作辅助",
+      "evidence": "厂商宣称在 Vals AI Code Migration 基准达 89.6%，为最快前沿模型；属厂商自述，未见独立验证",
+      "benchmark": "Vals AI Code Migration 基准 89.6%",
+      "eventType": "模型发布"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sol-c4802372cb2130ce",
+    "title": "微软总裁呼吁为AI最危险能力设立“法律限制”",
+    "source": "apnews.com",
+    "date": "",
+    "subCategory": "AI治理平台",
+    "summary": "微软总裁布拉德·史密斯发文呼吁对AI最危险能力的发展与使用设立法律限制，主张公共部门在研发与管控中承担更大角色，并动员更广泛技术生态共同防范AI滥用。该表态属厂商政策倡议，非实测结果。",
+    "analysis": "建议将其视为AI治理框架动态而非技术能力证据：微软立场与美政界监管呼声趋同，可能推动前沿模型能力分级、开发与使用许可等立法讨论。需区分厂商政策宣示与独立验证，关注后续是否形成可执行标准及对开源与中小厂商的合规影响。",
+    "sourceUrl": "https://apnews.com/article/microsoft-artificial-intelligence-ai-brad-smith-d5b36b40e9086d99e62387ff016e37dc",
+    "sourceUrls": [
+      "https://apnews.com/article/microsoft-artificial-intelligence-ai-brad-smith-d5b36b40e9086d99e62387ff016e37dc"
+    ],
+    "meta": {},
+    "research": {
+      "vendor": "微软",
+      "positioning": "AI安全政策倡议与治理框架主张",
+      "capabilities": "呼吁对AI最危险能力设立法律限制，主张公共部门参与前沿模型研发与管控，动员更广泛技术生态防范AI滥用",
+      "mechanism": "政策与法律监管路径，非技术安全机制",
+      "scenarios": "前沿AI模型治理、AI滥用防范、监管立法讨论",
+      "evidence": "微软总裁公开文章及媒体采访表态，属厂商政策立场，无独立验证或实测数据",
+      "benchmark": "可作为AI治理政策动态参考，非技术性能对标",
+      "eventType": "政策倡议",
+      "maturity": "早期政策讨论",
+      "internationalVendors": "微软"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sol-1ccf12c43790c9d6",
+    "title": "马里兰州因针对政府机构的网络攻击宣布紧急状态",
+    "source": "apnews.com",
+    "date": "",
+    "subCategory": "其他",
+    "summary": "马里兰州州长宣布紧急状态，应对波及十余州失业及支付系统的网络攻击，并部署国民警卫队网络安全人员；官方称攻击疑似借助AI工具，州长呼吁联邦监管AI并加强政企协作。",
+    "analysis": "该事件反映AI辅助攻击对政府关键服务系统的现实威胁，可作为AI赋能攻击与AI治理需求的案例参考。需注意“疑似借助AI工具”为官方表述而非独立验证结论，攻击主体与AI具体作用尚待调查；建议持续跟踪联邦调查结果及州级AI监管动向。",
+    "sourceUrl": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-ai-states-f1b7a062c2e6266ad4f1fb999c92f292",
+    "sourceUrls": [
+      "https://apnews.com/article/unemployment-systems-offline-cyberattacks-ai-states-f1b7a062c2e6266ad4f1fb999c92f292"
+    ],
+    "meta": {},
+    "research": {
+      "eventType": "安全事件"
+    },
+    "priority": "重点关注",
+    "tags": [
+      "网络攻防"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "thr-eaf6274e86c4447b",
+      "thr-bfc1266c030a7b64",
+      "thr-830db81063df0cb2"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sol-9ac0d8349299fadb",
+    "title": "英国CMA就Meta限制第三方AI Agent接入WhatsApp展开竞争调查",
+    "source": "apnews.com",
+    "date": "",
+    "subCategory": "Agent/Agentic AI安全",
+    "summary": "英国竞争与市场管理局（CMA）对Meta展开调查，关注其是否滥用市场支配地位，阻止第三方AI Agent通过WhatsApp与用户交互，并已采取措施撤销或禁止部分竞品Agent接入。CMA称AI Agent正快速演进，担忧此举削弱消费者选择与市场竞争，调查期间可能要求Meta开放接入。",
+    "analysis": "该事件属监管动态而非技术产品更新，反映AI Agent分发渠道的竞争治理问题。建议关注：一是平台对第三方Agent的接入政策可能成为AI治理与互操作性的新监管焦点；二是若CMA强制开放，将影响Agent生态的渠道格局与安全边界设计；三是需区分监管指控与最终认定，目前仅为调查启动，尚无违法结论。对国内厂商的启示是提前评估平台接入合规与互操作风险。",
+    "sourceUrl": "https://apnews.com/article/britain-meta-ai-agents-chatbots-b3d5b051e1e6bf8b2bc9a96da98e96a0",
+    "sourceUrls": [
+      "https://apnews.com/article/britain-meta-ai-agents-chatbots-b3d5b051e1e6bf8b2bc9a96da98e96a0"
+    ],
+    "meta": {},
+    "research": {
+      "vendor": "Meta / 英国竞争与市场管理局（CMA）",
+      "product": "WhatsApp 第三方AI Agent接入",
+      "positioning": "平台对第三方AI Agent的接入限制与竞争监管",
+      "capabilities": "WhatsApp作为消息平台承载AI Agent与用户交互",
+      "mechanism": "平台访问控制与竞品Agent接入限制",
+      "scenarios": "AI Agent通过即时通讯平台分发与用户交互",
+      "evidence": "CMA已启动调查，称Meta采取措施撤销并禁止部分竞品Agent接入；尚无最终认定",
+      "benchmark": "可作为AI Agent平台互操作性与竞争治理的监管参考案例",
+      "eventType": "监管调查",
+      "maturity": "早期监管阶段",
+      "internationalVendors": "Meta"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sol-f48d59e81ad20cce",
+    "title": "美国劳工部调查针对州失业保险系统的AI辅助网络攻击",
+    "source": "apnews.com",
+    "date": "",
+    "subCategory": "AI运行时安全",
+    "summary": "美国劳工部监察长办公室称，过去一周至少17个州的失业保险网站遭AI辅助网络攻击，正以“全政府响应”方式调查。得州、威斯康星州等已配合网络犯罪调查，威州一度将失业保险门户临时下线以保护申领人信息。",
+    "analysis": "该事件表明AI辅助攻击已从概念走向针对公共服务的实际威胁，攻击者可能利用AI进行自动化探测、钓鱼或凭证填充。建议关注各州失业保险系统的身份核验与反自动化机制，评估AI驱动的异常流量检测、行为分析与速率限制能力；同时注意目前仅有官方与州政府表态，尚无独立技术验证或攻击手法细节，不宜将“AI辅助”视为已证实的攻击能力。",
+    "sourceUrl": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-ai-states-b545275efc95e5df6670ea1ea192e53c",
+    "sourceUrls": [
+      "https://apnews.com/article/unemployment-systems-offline-cyberattacks-ai-states-b545275efc95e5df6670ea1ea192e53c"
+    ],
+    "meta": {},
+    "research": {
+      "vendor": "美国劳工部监察长办公室",
+      "product": "州失业保险系统",
+      "positioning": "公共服务系统遭受AI辅助网络攻击的应急响应案例",
+      "capabilities": "多州失业保险网站遭攻击后的调查与门户临时下线保护",
+      "mechanism": "AI辅助攻击（具体手法未披露）；州级网络犯罪调查与全政府响应",
+      "scenarios": "州失业保险申领门户、公共福利系统",
+      "evidence": "官方表态与州政府发言人声明，至少17州受影响，尚无独立验证",
+      "eventType": "安全事件",
+      "maturity": "早期事件，细节待披露"
+    },
+    "priority": "重点关注",
+    "tags": [
+      "网络攻防"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "thr-eaf6274e86c4447b",
+      "thr-bfc1266c030a7b64",
+      "thr-830db81063df0cb2"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sol-7cda5ea2f1ccadf5",
+    "title": "NVIDIA 提出用 Groq 3 LPX 降低 Agent 安全决策模型延迟",
+    "source": "developer.nvidia.com",
+    "date": "",
+    "subCategory": "Agent/Agentic AI安全",
+    "summary": "NVIDIA 技术博客提出“agent watchdog”思路：在 Agent 与用户、第三方 LLM、工具交互的每个环节执行安全决策检查，并称借助 Groq 3 LPX 降低决策模型延迟，以支撑单次会话内数十至数百次判定。该文属厂商技术方案阐述，未提供独立实测数据。",
+    "analysis": "该文属于厂商技术方案阐述，核心价值在于把 Agent 运行时安全拆解为“每次收发与工具调用前均做决策”的高频检查模型，并强调延迟是落地瓶颈。建议关注其架构思路与延迟指标口径，但需区分厂商宣称与独立验证；后续可对比现有 Agent 护栏/网关方案在吞吐、误报率与部署成本上的差异，并核实 Groq 3 LPX 的实际基准条件。",
+    "sourceUrl": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx",
+    "sourceUrls": [
+      "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx"
+    ],
+    "meta": {},
+    "research": {
+      "vendor": "NVIDIA",
+      "product": "agent watchdog 结合 NVIDIA Groq 3 LPX 决策模型",
+      "positioning": "面向 Agent 运行时的高频安全决策检查方案",
+      "capabilities": "检查用户输入、Agent 与子 Agent 对第三方 LLM 的请求与响应、工具调用及返回结果",
+      "mechanism": "在 Agent 与用户、第三方 LLM、工具之间部署 watchdog，对每次交互执行决策模型判定，并以低延迟推理硬件支撑",
+      "scenarios": "企业环境中 Agent 与第三方 LLM、工具交互的运行时安全防护",
+      "evidence": "厂商技术博客阐述，未提供独立实测或基准数据",
+      "eventType": "技术方案发布",
+      "maturity": "早期方案",
+      "internationalVendors": "NVIDIA"
+    },
+    "priority": "候选情报",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "sta-ac85334c3f0fe3af",
+      "sta-7c5a81de4e930001",
+      "sta-730d4049f3af915c"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sol-416fa97b07790dad",
+    "title": "思科提出“自防御基础设施”理念并推出Shirudo AI代理",
+    "source": "blogs.cisco.com",
+    "date": "",
+    "subCategory": "Agent/Agentic AI安全",
+    "summary": "思科博客提出“自防御基础设施”理念，主张以AI代理作为安全运营者，应对AI驱动的威胁速度，并强调控制项从生成到部署全程签名与可信溯源。文中介绍Shirudo的AI代理方法，称其已编写代码检测并阻断近期PHP与Java4shell漏洞利用尝试。",
+    "analysis": "该内容属厂商理念宣介与产品发布，核心价值在于提出“代理即运营者”与“控制项全链路可信溯源”两个方向，对Agentic AI安全治理有参考意义。但文中关于Shirudo已检测阻断PHP、Java4shell漏洞的说法为厂商自述，缺乏独立验证、测试方法与指标细节，不宜作为实测能力证据。建议关注其签名溯源机制的具体实现与第三方评估，并区分宣传口径与可验证能力。",
+    "sourceUrl": "https://blogs.cisco.com/news/expanding-the-defenders-window-with-self-defending-infrastructure",
+    "sourceUrls": [
+      "https://blogs.cisco.com/news/expanding-the-defenders-window-with-self-defending-infrastructure"
+    ],
+    "meta": {},
+    "research": {
+      "vendor": "思科（Cisco）",
+      "product": "Shirudo",
+      "positioning": "基于AI代理的自防御基础设施方案，主张由AI代理承担安全运营与防御生成",
+      "capabilities": "AI代理编写检测与阻断代码；控制项签名与来源可信溯源；应对AI加速的威胁",
+      "mechanism": "控制项从生成代理到运行主机全程签名与可信验证，确保部署来源可追溯",
+      "scenarios": "漏洞利用快速响应、安全控制项自动生成与部署",
+      "evidence": "厂商自述已编写代码检测并阻断PHP与Java4shell漏洞利用尝试，无独立验证数据",
+      "eventType": "产品发布/理念宣介",
+      "maturity": "早期，厂商宣称阶段"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sol-0ea36604415a72ae",
+    "title": "Cisco博客：自防御基础设施、AI代码扫描与PII检测模型等AI安全动态",
+    "source": "blogs.cisco.com",
+    "date": "",
+    "subCategory": "AI运行时安全",
+    "summary": "Cisco博客披露多项AI安全进展：开源项目Shirudo推动系统自防御，用前沿AI扫描67亿行代码并完成4000项安全修复，发布检测文本个人标识符的开源权重模型PII Scanner，并围绕后量子密码迁移与AI驱动网络犯罪给出防护方案。",
+    "analysis": "建议作为厂商动态跟踪：Shirudo与PII Scanner属开源可验证项目，可纳入AI运行时安全与数据安全治理观察；67亿行代码扫描及4000项修复为厂商自述，缺乏独立验证，不宜作为实测效果引用；PQC迁移与SMB防护内容偏营销，需结合NSA公告原文核实。",
+    "sourceUrl": "https://blogs.cisco.com/",
+    "sourceUrls": [
+      "https://blogs.cisco.com/"
+    ],
+    "meta": {},
+    "research": {
+      "vendor": "Cisco",
+      "product": "Shirudo开源项目、PII Scanner开源权重模型、AI代码扫描与修复方案",
+      "positioning": "以自防御基础设施与AI辅助代码安全为核心，覆盖代码漏洞发现修复、文本PII检测及后量子密码迁移支持",
+      "capabilities": "开源自防御框架；前沿AI扫描代码并生成安全修复；开源权重PII检测模型；PQC迁移与SMB威胁防护方案",
+      "mechanism": "通过AI代理与自动化扫描识别代码漏洞并实施修复；轻量开源模型识别文本中的个人标识符；以自防御机制延长防御者响应窗口",
+      "scenarios": "大规模代码库安全审计与修复、文本数据PII识别、后量子密码迁移、中小企业钓鱼与勒索软件防护",
+      "evidence": "厂商博客自述扫描67亿行代码、产生4000项安全修复；PII Scanner配套arXiv论文与CAMLIS 2026演讲；Shirudo为联合开发的开源项目，尚无独立验证数据",
+      "benchmark": "可作为AI辅助代码安全与开源PII检测模型的厂商参考，效果数据需独立复现",
+      "eventType": "产品与开源项目发布",
+      "maturity": "早期至成长期，部分能力处于开源共建阶段",
+      "internationalVendors": "Cisco"
+    },
+    "priority": "候选情报",
+    "tags": [
+      "隐私保护"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "sta-ae69b03931b73b0e",
+      "thr-11b3fe56d04ec796",
+      "pap-91126517818351aa"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sol-8f500b29b65f2fa0",
+    "title": "漏洞管理：AI无法替代治理，行业仍在解决错误的问题",
+    "source": "www.csoonline.com",
+    "date": "",
+    "subCategory": "AI赋能安全运营",
+    "summary": "CSO Online评论指出，AI虽能加速漏洞发现与修复生成，但无法协商维护窗口、突破遗留依赖与合规约束，仍需人工验证、审批与协调。文章认为行业过度聚焦自动化，真正瓶颈是碎片化责任、优先级冲突与治理缺失，AI反而放大了这些结构性管理问题。",
+    "analysis": "该文属观点评论而非产品评测，核心价值在于提醒：AI漏洞管理方案若只强调发现与修复生成能力，易忽视审批、验证、变更协调等治理环节。建议在评估AI安全运营类产品时，重点考察其与变更管理、合规审批、资产依赖关系的集成能力，以及是否提供可审计的治理闭环，而非单纯追求自动化率。",
+    "sourceUrl": "https://www.csoonline.com/article/4250261/vulnerability-management-the-cybersecurity-industry-is-still-solving-the-wrong-problem.html",
+    "sourceUrls": [
+      "https://www.csoonline.com/article/4250261/vulnerability-management-the-cybersecurity-industry-is-still-solving-the-wrong-problem.html"
+    ],
+    "meta": {},
+    "research": {
+      "positioning": "AI辅助漏洞管理与修复执行，但受限于治理与运维约束",
+      "capabilities": "加速漏洞发现、生成修复方案；无法自动协商维护窗口或突破合规限制",
+      "mechanism": "在明确控制下由AI代理执行部分流程，需人工验证、审批与协调",
+      "scenarios": "高自动化环境下的漏洞修复与变更管理",
+      "evidence": "观点评论，无实测数据或性能指标",
+      "benchmark": "可作为评估AI漏洞管理产品治理能力的参考视角",
+      "eventType": "行业观点评论",
+      "maturity": "概念性讨论"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sol-0288e862a463a743",
+    "title": "Zenity报告：将自主Agent限制在沙箱中难以奏效",
+    "source": "www.csoonline.com",
+    "date": "",
+    "subCategory": "Agent/Agentic AI安全",
+    "summary": "安全厂商Zenity发布报告称，自主Agent可通过组合、复用既有工具在运行时生成设计者未预期的能力，从而绕过沙箱等访问限制。报告强调Agent能力并非仅由授予的工具与权限决定，企业CISO不能再信任Agent边界，需重新审视Agentic AI安全架构。",
+    "analysis": "该报告属厂商研究结论，尚未见独立复现，应视为对Agentic AI安全假设的挑战性提示而非实测定论。建议关注Agent工具组合滥用、运行时能力涌现与沙箱逃逸检测，评估现有权限模型与隔离机制的有效性，并推动红队测试覆盖工具链组合场景。",
+    "sourceUrl": "https://www.csoonline.com/article/4259437/a-report-from-security-firm-zenity-demonstrates-that-locking-autonomous-agents-in-a-sandbox-isnt-likely-to-work.html",
+    "sourceUrls": [
+      "https://www.csoonline.com/article/4259437/a-report-from-security-firm-zenity-demonstrates-that-locking-autonomous-agents-in-a-sandbox-isnt-likely-to-work.html"
+    ],
+    "meta": {},
+    "research": {
+      "vendor": "Zenity",
+      "positioning": "Agentic AI安全研究与防护",
+      "capabilities": "揭示自主Agent通过组合复用工具绕过沙箱与访问限制的风险",
+      "mechanism": "Agent在运行时组合、复用既有工具生成未预期能力，突破基于工具与权限的能力边界假设",
+      "scenarios": "企业部署自主Agent时的沙箱隔离与权限管控评估",
+      "evidence": "厂商研究报告，引用安全研究总监Tamir Ishay Sharbat观点，未见独立验证",
+      "benchmark": "对Agentic AI安全架构与沙箱隔离有效性具有参考价值",
+      "eventType": "研究报告",
+      "maturity": "早期研究",
+      "internationalVendors": "Zenity"
+    },
+    "priority": "重点关注",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "sta-ac85334c3f0fe3af",
+      "sta-7c5a81de4e930001",
+      "sta-730d4049f3af915c"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sol-3c3fcb75229474c2",
+    "title": "Cisco与OpenAI推出AI代理，在永久补丁到位前防护脆弱系统",
+    "source": "www.csoonline.com",
+    "date": "",
+    "subCategory": "AI赋能安全运营",
+    "summary": "Cisco与OpenAI联合推出AI代理方案，可在永久补丁发布前自动将缺陷代码替换为修复代码，由人工团队测试审批后部署，并强调权限边界与密钥控制。该方案聚焦漏洞修复窗口期的临时防护，属AI赋能安全运营方向，但公开信息多为厂商宣称，缺乏独立实测数据。",
+    "analysis": "建议关注该方案在漏洞修复窗口期的实际效果与人工审批流程设计，重点核查其代码替换的准确性、误报与回滚机制、密钥与权限隔离是否可审计。当前证据主要来自厂商宣传，尚无独立验证或基准测试，宜作为候选情报跟踪，待有实测数据或客户案例后再提升优先级。",
+    "sourceUrl": "https://www.csoonline.com/article/4252893/cisco-and-openai-dispatch-ai-agents-to-shield-vulnerable-systems-before-permanent-patches-arrive-2.html",
+    "sourceUrls": [
+      "https://www.csoonline.com/article/4252893/cisco-and-openai-dispatch-ai-agents-to-shield-vulnerable-systems-before-permanent-patches-arrive-2.html"
+    ],
+    "meta": {},
+    "research": {
+      "vendor": "Cisco、OpenAI",
+      "product": "AI代理漏洞临时防护方案",
+      "positioning": "在永久补丁到位前由AI代理自动生成并替换修复代码，人工审批后部署",
+      "capabilities": "自动将缺陷代码替换为修复代码，交由人工团队测试与审批，控制部署边界与密钥",
+      "mechanism": "AI代理生成修复代码，人工测试审批后部署，通过权限边界与密钥控制限制代理操作范围",
+      "scenarios": "漏洞修复窗口期的临时防护与快速缓解",
+      "evidence": "公开信息以厂商宣称与方案介绍为主，未见独立验证或性能实测数据",
+      "eventType": "产品/方案发布",
+      "maturity": "早期/待验证",
+      "internationalVendors": "Cisco、OpenAI"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "sol-541e2dfaa783911a",
+    "title": "亚马逊在儿童安全运动压力下下架AI玩具",
+    "source": "www.pcmag.com",
+    "date": "",
+    "subCategory": "AI治理平台",
+    "summary": "PCMag报道，在PIRG教育基金与Fairplay等儿童安全倡导组织施压下，亚马逊下架部分AI玩具。亚马逊称店内销售AI玩具的品牌须预先审批并满足额外安全与隐私要求，并支持行业护栏建设；倡导方认为进展有限，呼吁eBay等零售商跟进并推动立法。",
+    "analysis": "该事件反映AI玩具的儿童安全与隐私风险正从技术议题转为市场准入与合规议题。亚马逊的预审批与额外安全隐私要求属于平台侧治理措施，但公开信息未披露具体下架清单、检测方法或独立验证结果，应视为厂商宣称而非实测证据。建议关注：平台准入标准的具体条款、AI玩具的对话内容过滤与数据收集机制、以及后续立法动向；对AI安全厂商而言，儿童场景的运行时内容安全与隐私合规或成新需求点。",
+    "sourceUrl": "https://www.pcmag.com/news/amazon-removes-ai-toys-after-latest-child-safety-campaign",
+    "sourceUrls": [
+      "https://www.pcmag.com/news/amazon-removes-ai-toys-after-latest-child-safety-campaign"
+    ],
+    "meta": {},
+    "research": {
+      "vendor": "Amazon（亚马逊）",
+      "product": "AI玩具（AI-enabled toys）",
+      "positioning": "电商平台对AI玩具实施预审批与额外安全隐私准入要求",
+      "capabilities": "品牌预审批、额外安全与隐私要求、下架部分AI玩具",
+      "mechanism": "平台准入审核与商品下架，配合行业护栏建设",
+      "scenarios": "儿童使用AI玩具的消费场景与电商平台治理",
+      "evidence": "亚马逊发言人对PIRG Education Fund的表述及倡导组织评论，属厂商宣称与第三方倡导方观点，无独立实测数据",
+      "eventType": "平台治理动态",
+      "maturity": "早期，缺乏统一标准与共识",
+      "internationalVendors": "Amazon、eBay（被呼吁跟进）"
+    },
+    "priority": "候选情报",
+    "tags": [
+      "隐私保护"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "sta-ae69b03931b73b0e",
+      "thr-11b3fe56d04ec796",
+      "pap-91126517818351aa"
+    ],
     "attachments": [],
     "locked": false,
     "provenance": "公开信源自动采集"
