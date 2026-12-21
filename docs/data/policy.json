@@ -1,5 +1,70 @@
 [
   {
+    "id": "pol-c817cd0219f0b867",
+    "title": "英国投资主权AI基础设施以加速与乌克兰的军事创新",
+    "source": "GOV.UK",
+    "date": "2026-12-20",
+    "subCategory": "主要国家与地区",
+    "summary": "英国国防部与英国公司Valarian合作建设安全系统，用于存储和共享敏感军事数据，以推进与乌克兰的军事创新。该信息为官方新闻稿，属战略部署披露，非正式法规，未载明生效时间、具体安全义务或合规要求。",
+    "analysis": "建议将其作为战略部署类情报跟踪：关注英国国防部与Valarian合作的主权AI基础设施项目，重点观察其敏感军事数据存储与共享的安全架构、数据主权安排及后续是否形成正式采购或监管要求。因属新闻稿，不宜视为具有约束力的法规，合规影响需待正式文件确认。",
+    "sourceUrl": "https://www.gov.uk/government/news/uk-invests-in-sovereign-ai-infrastructure-to-accelerate-military-innovation-with-ukraine",
+    "sourceUrls": [
+      "https://www.gov.uk/government/news/uk-invests-in-sovereign-ai-infrastructure-to-accelerate-military-innovation-with-ukraine"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "新闻稿",
+      "issuer": "英国国防部（GOV.UK发布）",
+      "legalStatus": "战略部署披露，非正式法规",
+      "scope": "英国国防部与英国公司Valarian合作的敏感军事数据存储与共享系统",
+      "requirements": "建设安全系统以存储和共享敏感军事数据（公开摘要未列明具体安全义务）",
+      "impact": "属战略部署信息，暂无明确合规义务；后续需关注是否形成正式采购或监管要求"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-c2bcaed0bd15b9c5",
+    "title": "NIST就深度伪造检测取证实践公开征求意见",
+    "source": "US Federal Register",
+    "date": "2026-12-17",
+    "subCategory": "主要国家与地区",
+    "summary": "美国商务部国家标准与技术研究院（NIST）发布信息征询通知，就超级智能驱动技术给取证人员带来的现实挑战、深度伪造检测流程在形成法庭可用分析方面的局限，以及现有或潜在工具、方法与解决方案征求各方意见。该工作对接《美国人工智能行动计划》，拟将“取证证据守护者”（GoFE）深度伪造评估项目发展为正式指南及配套自愿性取证基准。",
+    "analysis": "该文件为信息征询通知，尚非正式法规或强制性标准，但具有明确的治理与监管信号意义：其将深度伪造取证能力建设纳入国家AI战略部署，并计划把评估项目转化为正式指南与自愿性基准。建议持续跟踪后续指南与基准的发布形态、是否转为强制要求，以及其对执法、司法取证机构和检测工具供应商的合规影响；现阶段不宜将其视为已生效的监管义务。",
+    "sourceUrl": "https://www.federalregister.gov/documents/2026/12/17/2026-25733/forensic-practices-in-deepfake-detection",
+    "sourceUrls": [
+      "https://www.federalregister.gov/documents/2026/12/17/2026-25733/forensic-practices-in-deepfake-detection"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "信息征询通知（Notice）",
+      "issuer": "美国商务部国家标准与技术研究院（NIST）",
+      "legalStatus": "征求意见阶段，尚未形成正式法规或强制性标准",
+      "scope": "面向各级政府机构、非政府机构及具备不同经验年限的取证领域相关方征求意见",
+      "requirements": "就超级智能驱动技术对取证人员的操作挑战、深度伪造真实案例经验、现有检测流程在实现法庭可用分析方面的局限，以及可用工具、方法与解决方案提供信息",
+      "change": "拟将“取证证据守护者”（GoFE）深度伪造评估项目发展为正式指南及配套自愿性取证基准，弥合高层级取证基准与一线取证工具之间的差距",
+      "impact": "可能影响执法与司法取证机构的深度伪造检测实践及检测工具供应商的市场准入预期，但当前仅为意见征集，不产生直接合规义务"
+    },
+    "priority": "候选情报",
+    "tags": [
+      "深度伪造"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "pap-3291c4d8beb6c7e0",
+      "pap-e826b0cece7dc188",
+      "pap-c70bb8a5e027188c"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
     "id": "pol-a2a600d4c6035cb1",
     "title": "国家领导人相关讲话｜2026年10月16日，国务院总理李强主持召开国务院常务会议，听取“人工智能…",
     "source": "国家领导人相关讲话",
@@ -3132,6 +3197,89 @@
       "scope": "人工智能研发、应用及治理相关主体，涵盖基础设施安全、分级分类监管、安全测试评估、终端使用管理及关键场景应用",
       "requirements": "统筹发展与安全；推进AI安全立法；完善基础设施安全保护、分级分类监管、AI安全测试评估、终端使用管理、网络安全能力管理及关键场景安全应用；建立灵活动态可控的监管沙盒机制；深化AI安全治理共识",
       "impact": "为后续AI安全立法与监管细则提供方向指引，企业需关注分级分类监管、安全评估与沙盒机制等合规趋势，但当前不构成直接强制义务"
+    },
+    "priority": "重点关注",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-530ecccb81c4effc",
+    "title": "加州州长纽森签署行政令：推进紧急关停、RSI上限与更强加密，为待决立法提供依据",
+    "source": "www.gov.ca.gov",
+    "date": "",
+    "subCategory": "主要国家与地区",
+    "summary": "加州州长纽森发布行政令，召集专家就州AI安全法提出更新建议，并要求州机构加速推进紧急关停机制、RSI（递归自我改进）能力上限及更强加密等事项，为待决立法提供参考。该令属行政部署，非正式法规，但预示加州前沿AI监管将进一步收紧。",
+    "analysis": "建议将其作为重点关注对象：该行政令本身不直接设定企业强制义务，但通过专家建议与机构加速程序，实质影响后续立法方向，涉及紧急关停、RSI能力上限与加密要求等高风险议题。需持续跟踪其配套立法草案、SB 53与SB 813/AB 1405既有框架的衔接，以及是否转化为对前沿模型开发者的可执行合规要求；现阶段不宜将其视为已生效的强制规则。",
+    "sourceUrl": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation",
+    "sourceUrls": [
+      "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "行政令（Executive Order）",
+      "issuer": "加利福尼亚州州长（Governor Newsom）",
+      "legalStatus": "已发布，属行政部署，非正式法规；为待决立法提供依据",
+      "scope": "加州州政府机构及前沿AI相关领域；具体适用对象待配套立法明确",
+      "requirements": "召集专家就州AI安全法提出更新建议；要求州机构加速推进紧急关停机制、RSI能力上限与更强加密等事项",
+      "change": "在既有SB 53（前沿AI透明度法）、SB 813（独立验证机构认证框架）、AB 1405（AI审计师注册）基础上，进一步推动关停、RSI上限与加密等新议题",
+      "impact": "短期不直接产生企业强制合规义务，但将影响加州后续立法走向，前沿模型开发者与AI审计、验证机构需预判潜在合规要求"
+    },
+    "priority": "重点关注",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-f6da04a5da44e188",
+    "title": "《人工智能安全治理框架》2.0版发布",
+    "source": "www.cac.gov.cn",
+    "date": "",
+    "subCategory": "我国国家战略",
+    "summary": "中国网信网发布《人工智能安全治理框架》2.0版，属我国人工智能安全治理的官方框架性文件。输入仅提供标题与来源，未披露发布主体、生效时间、适用对象及具体安全义务，需以原文核实其性质与合规要求。",
+    "analysis": "建议将该文件作为我国AI安全治理框架的更新版本纳入跟踪，重点核实其发布主体、法律效力层级、适用对象（研发者、提供者、使用者等）及相对1.0版的变化；在原文未明确前，不宜将其视为强制性法规或执法依据，应区分框架性指引与正式监管规则，并评估对AI企业安全评估、风险分级与合规体系的影响。",
+    "sourceUrl": "https://www.cac.gov.cn/2025-09/15/c_1759653448369123.htm",
+    "sourceUrls": [
+      "https://www.cac.gov.cn/2025-09/15/c_1759653448369123.htm"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "安全治理框架（2.0版）"
+    },
+    "priority": "重点关注",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-07f65b1b6ab69ec8",
+    "title": "住房城乡建设部等9部门关于实施“人工智能+城市治理”行动的意见",
+    "source": "www.cac.gov.cn",
+    "date": "",
+    "subCategory": "我国国家战略",
+    "summary": "住房城乡建设部、国家发展改革委、中央网信办等9部门联合印发“人工智能+城市治理”行动意见，鼓励京津冀、长三角、粤港澳大湾区等重点城市群率先探索协同治理新模式，构建集成高效、科学会商的联合治理新格局。",
+    "analysis": "该文件属国家层面人工智能与城市治理融合的战略部署，由住建部牵头、网信办等9部门联合发布，体现跨部门协同推进导向。建议关注其后续配套细则中关于数据安全、算法治理、城市治理场景准入及跨区域协同机制的具体要求，评估对地方城市治理平台建设与AI应用合规的影响。",
+    "sourceUrl": "https://www.cac.gov.cn/2026-12/04/c_1798143423712626.htm",
+    "sourceUrls": [
+      "https://www.cac.gov.cn/2026-12/04/c_1798143423712626.htm"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "行动意见（政策文件）",
+      "issuer": "住房城乡建设部、国家发展改革委、中央网信办、教育部、工业和信息化部、财政部、交通运输部、应急管理部、国家数据局",
+      "legalStatus": "发布",
+      "scope": "城市治理领域人工智能应用，重点城市群（京津冀、长三角、粤港澳大湾区等）协同治理",
+      "requirements": "鼓励重点城市群率先探索协同治理新模式，构建集成高效、科学会商的联合治理新格局",
+      "impact": "推动地方城市治理AI应用与跨区域协同，需关注后续数据安全、算法治理等配套合规要求"
     },
     "priority": "重点关注",
     "tags": [],

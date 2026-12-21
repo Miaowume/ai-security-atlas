@@ -1,5 +1,35 @@
 [
   {
+    "id": "org-801bdf31ba9e5d70",
+    "title": "寻找下一个Scaling Law——具身智能规模化落地的路径与未来",
+    "source": "CCF YOCSEF",
+    "date": "2026-12-17",
+    "subCategory": "学术与安全协会(CCF)",
+    "summary": "CCF YOCSEF苏州于2026年11月15日举办技术论坛，聚焦具身智能Scaling Law存在性、技术路线与评测、落地场景与产学研分工三大议题，近40位高校与企业专家参与，形成分层规模化、数据多样性优先、评测纳入时延成本等观点。",
+    "analysis": "该论坛属学术与安全协会组织的技术研讨，议题涉及具身智能规模化路径、评测体系与产学研协作，对产业技术路线判断有参考价值。建议关注其提出的分层规模化、数据多样性、部署后持续学习等方向，并跟踪后续成果与评测标准进展。",
+    "sourceUrl": "https://www.ccf.org.cn/YOCSEF/News/2026-12-17/958499.shtml",
+    "sourceUrls": [
+      "https://www.ccf.org.cn/YOCSEF/News/2026-12-17/958499.shtml"
+    ],
+    "meta": {},
+    "research": {
+      "organization": "中国计算机学会（CCF）YOCSEF苏州学术委员会",
+      "activityType": "技术论坛（已举办）",
+      "eventDate": "2026年11月15日",
+      "topics": "具身智能Scaling Law的存在性、技术路线与评测、落地场景与产学研分工",
+      "outcomes": "形成分层规模化、数据多样性比时长更关键、评测应纳入时延与成本、优先面向高价值场景等主要观点；未给出最终答案",
+      "participants": "北京大学、清华大学、中国科学技术大学、南京大学、北京邮电大学、香港中文大学、苏州大学、西南交通大学、中国科学院自动化研究所；阿里巴巴、智谱华章、摩尔线程、优理奇机器人、诺因智能等",
+      "opportunity": "论坛采用定向邀请制，可关注YOCSEF苏州后续活动及产学研合作机会"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
     "id": "org-5dd8f55bf9fd3c2f",
     "title": "CCF YOCSEF合肥举办“技术×教育的未来之问”主题CLUB",
     "source": "CCF YOCSEF",
@@ -441,5 +471,31 @@
     "attachments": [],
     "locked": false,
     "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "org-a50a63f11ad9ca6a",
+    "title": "CCF YOCSEF总部举办“人工智能生成内容治理的技术路径”技术论坛",
+    "source": "www.ccf.org.cn",
+    "date": "",
+    "subCategory": "学术与安全协会(CCF)",
+    "summary": "CCF YOCSEF总部举办“人工智能生成内容治理的技术路径”技术论坛，聚焦AIGC治理的技术路线。公开信息仅含标题与来源，未披露举办时间、议题细节、参与机构及成果，需进一步核实。",
+    "analysis": "建议将该论坛作为学术与安全协会动态纳入跟踪，重点核实举办时间、议程与嘉宾名单，并关注是否形成治理技术路径共识或白皮书等成果；当前信息有限，暂不宜作为高优先级预警。",
+    "sourceUrl": "https://www.ccf.org.cn/YOCSEF/Branches/YOCSEF/News/lt/2025-11-06/854108.shtml",
+    "sourceUrls": [
+      "https://www.ccf.org.cn/YOCSEF/Branches/YOCSEF/News/lt/2025-11-06/854108.shtml"
+    ],
+    "meta": {},
+    "research": {
+      "organization": "CCF YOCSEF总部",
+      "activityType": "技术论坛",
+      "topics": "人工智能生成内容治理的技术路径"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
   }
 ]

@@ -1,5 +1,272 @@
 [
   {
+    "id": "ope-c883524b71f81f5b",
+    "title": "anomalyco/opencode v2.6.6：GUI 插件跨服务器隔离与性能优化",
+    "source": "anomalyco/opencode",
+    "date": "2026-12-20",
+    "subCategory": "AI开发与智能体工具",
+    "summary": "开源 AI 编程工具 opencode 发布 v2.6.6，实验性 GUI 插件扩展至 Web 与远程服务器，按服务器隔离发现、密钥与刷新；插件接口新增文件与修订参数，并加入扩展名、符号链接及大小校验。桌面端大幅优化启动、滚动与空闲资源占用，修复渲染崩溃与字体问题。",
+    "analysis": "建议关注该版本对第三方 GUI 插件的隔离设计与插件包校验机制（512 文件、单文件 2 MiB、总计 16 MiB），这是远程/Web 场景下降低插件供应链风险的关键控制点；同时留意实验性插件在远程服务器上的密钥作用域与重连同步行为，评估多服务器切换时的权限边界。性能优化涉及大量渲染与轮询改动，建议在自有环境回归验证。",
+    "sourceUrl": "https://github.com/anomalyco/opencode/releases/tag/v2.6.6",
+    "sourceUrls": [
+      "https://github.com/anomalyco/opencode/releases/tag/v2.6.6"
+    ],
+    "meta": {
+      "license": "MIT",
+      "stars": 234857,
+      "version": "v2.6.6"
+    },
+    "research": {
+      "purpose": "开源 AI 编程/智能体开发工具，提供桌面端与 Web 界面",
+      "changes": "v2.6.6 将实验性 GUI 插件支持扩展至 Web 与远程服务器并按服务器隔离；插件接口新增 include=files 与 revision 参数及文件校验；桌面端启动、滚动、空闲资源占用优化；修复紧凑字形渲染崩溃、Web 字体模糊、macOS PingFang 粗体、Windows 光标可见性等问题",
+      "capabilities": "GUI 插件（Web/远程服务器）、媒体面板无限滚动、侧边栏分组折叠、插件包按修订缓存下载、GPU 加速滚动与离屏裁剪",
+      "securityDesign": "插件包下载执行扩展名、符号链接与大小校验（512 文件/单文件 2 MiB/总计 16 MiB）；插件发现、密钥、实时刷新与重连同步按服务器作用域隔离，宿主服务器插件保留 local 访问；Linux 新增 KDE Wallet 支持导入浏览器 Cookie 并报告密钥缺失或无效",
+      "scenarios": "多服务器/远程 opencode serve 环境下的插件管理、大型会话浏览、桌面端日常 AI 编程辅助",
+      "limits": "GUI 插件仍为实验性功能；第三方插件运行于用户环境，需评估信任边界；性能优化涉及大量渲染与轮询改动，建议回归验证",
+      "maintenance": "仓库 Star 约 234857，MIT 许可，v2.6.6 含大量 PR 合并，维护活跃"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "ope-9ccc33bca49a2bfd",
+    "title": "anomalyco/opencode v2.6.5 发布：Gemini Helium 默认化与 MCP OAuth 头修复",
+    "source": "anomalyco/opencode",
+    "date": "2026-12-19",
+    "subCategory": "AI开发与智能体工具",
+    "summary": "开源 AI 编码工具 opencode 发布 v2.6.5，MIT 许可、约 23.5 万 Star。本次新增可配置提示快捷键、项目侧栏批量操作与全宽文件预览，默认启用 Gemini Helium；核心修复包括同源 OAuth 请求发送 MCP 配置头、空停止响应后继续执行及 Code Mode 无状态调用。",
+    "analysis": "建议关注：该版本涉及 MCP 认证头传递与权限同步逻辑修复，属安全机制相关变更，建议在升级前核对 MCP 服务器配置与 OAuth 同源策略；Code Mode 改为无状态调用可减少临时会话历史残留，但需确认用量统计与审计链路仍完整。整体为功能与稳定性迭代，未见公开安全事件，可按常规版本升级评估。",
+    "sourceUrl": "https://github.com/anomalyco/opencode/releases/tag/v2.6.5",
+    "sourceUrls": [
+      "https://github.com/anomalyco/opencode/releases/tag/v2.6.5"
+    ],
+    "meta": {
+      "license": "MIT",
+      "stars": 234857,
+      "version": "v2.6.5"
+    },
+    "research": {
+      "purpose": "开源 AI 编码/智能体工具，提供桌面端、TUI 与 Code Mode 多形态交互",
+      "changes": "v2.6.5 新增可配置提示快捷键、项目侧栏批量操作、全宽文件预览，默认选用 Gemini Helium；修复 MCP 同源 OAuth 请求头、空停止响应续跑、Code Mode 无状态调用等",
+      "capabilities": "多模型会话、项目分组与侧栏管理、Markdown/HTML 预览、MCP 集成、插件与主题扩展、浏览器面板",
+      "securityDesign": "支持 MCP 配置头在 OAuth 请求中传递、权限与表单同步跳过空写入、空闲位置不因列出待处理权限而激活",
+      "scenarios": "代码辅助开发、多项目会话管理、MCP 工具集成、桌面与终端协同工作流",
+      "limits": "公开摘要未披露具体安全审计与漏洞细节；MCP 认证头传递与插件发现机制需结合部署环境评估",
+      "maintenance": "仓库约 234857 Star，MIT 许可，v2.6.5 含大量 PR 修复与性能改进，社区活跃",
+      "securityEvents": "公开摘要未提及安全事件或已知漏洞"
+    },
+    "priority": "候选情报",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "pap-ea8a568e1e3e11e3",
+      "pap-5fe3cc59e0594153",
+      "pap-02e7fc34738f91e6"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "ope-148ecb2c7d46644e",
+    "title": "anomalyco/opencode v2.6.4 发布：会话侧栏回归、Web 浏览器扩展与 GUI 插件 SDK 安全增强",
+    "source": "anomalyco/opencode",
+    "date": "2026-12-18",
+    "subCategory": "AI开发与智能体工具",
+    "summary": "开源 AI 编码工具 opencode 发布 v2.6.4，恢复并整合会话侧栏，扩展 Web 端至 Safari、Firefox 等浏览器，默认启用统一模型选择器，并扩充实验性 GUI 插件 SDK，新增跨插件注册表、64 MiB 受限存储与作用域命令权限。同时修复 MCP OAuth 发现、子代理阻塞与持久 shell 退出等问题。",
+    "analysis": "建议关注该版本对插件生态的安全边界设计：新增的受限存储与作用域命令权限有助于降低第三方 GUI 插件越权风险，但 SDK 仍标注为实验性，且插件可注入 JSX、WGSL 等资源，需评估其沙箱与权限隔离是否充分。MCP OAuth 对 Entra 多租户 issuer 的放宽需确认不会引入令牌校验绕过。工具输出截断与事件流压缩属可用性改进，对安全影响有限。建议在升级前核查插件权限模型与 OAuth 校验逻辑，并关注后续安全公告。",
+    "sourceUrl": "https://github.com/anomalyco/opencode/releases/tag/v2.6.4",
+    "sourceUrls": [
+      "https://github.com/anomalyco/opencode/releases/tag/v2.6.4"
+    ],
+    "meta": {
+      "license": "MIT",
+      "stars": 234857,
+      "version": "v2.6.4"
+    },
+    "research": {
+      "purpose": "开源 AI 编码与智能体开发工具，提供桌面端、Web 端与命令行能力",
+      "changes": "v2.6.4 恢复会话侧栏并整合导航，扩展 Web 浏览器支持，默认启用统一模型选择器，扩充实验性 GUI 插件 SDK，新增跨插件注册表、64 MiB 受限存储与作用域命令权限，并修复多项缺陷",
+      "capabilities": "会话管理与分组、统一模型选择、GUI 插件 SDK、工具输出截断、事件流 gzip 压缩、ETag 条件请求、音频转写端点、GitHub Copilot 图像模型支持",
+      "securityDesign": "插件 SDK 引入受限 64 MiB 存储与作用域命令权限；MCP OAuth 发现接受 Entra 多租户 issuer 模板但拒绝其他不匹配；非交互 shell 默认禁用 Git 提示与编辑器",
+      "scenarios": "AI 辅助编码、多模型调用、桌面与 Web 端会话管理、第三方 GUI 插件扩展",
+      "limits": "GUI 插件 SDK 仍为实验性；插件可注入 JSX、WGSL 等资源，需评估沙箱隔离；MCP OAuth issuer 校验放宽需关注",
+      "maintenance": "v2.6.4 发布，含多项性能与可靠性修复，仓库 Star 约 23.5 万，MIT 许可"
+    },
+    "priority": "候选情报",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "pap-ea8a568e1e3e11e3",
+      "pap-5fe3cc59e0594153",
+      "pap-02e7fc34738f91e6"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "ope-0ea0f9afcb0ef8af",
+    "title": "modelcontextprotocol/python-sdk v2.4.0 发布：OAuth 客户端、Agent Skills 与扩展 API",
+    "source": "modelcontextprotocol/python-sdk",
+    "date": "2026-12-18",
+    "subCategory": "AI开发与智能体工具",
+    "summary": "MCP Python SDK v2.4.0 新增内置 OAuth 客户端、Agent Skills 扩展、公共扩展点与中间件，强化 Host/Origin 校验、OAuth 隔离与传输错误分类，要求 Python 3.11+，并弃用旧 OAuthClientProvider。",
+    "analysis": "建议重点关注：该版本涉及认证、扩展机制与请求校验等安全相关变更，升级前需评估 Python 3.10 弃用、OAuthClientProvider 弃用及 Host/Origin 校验收紧对现有部署的影响；Agent Skills 与扩展 API 仍为临时规范，生产使用应谨慎并跟踪后续稳定化。",
+    "sourceUrl": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0",
+    "sourceUrls": [
+      "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0"
+    ],
+    "meta": {
+      "license": "MIT",
+      "stars": 25210,
+      "version": "v2.4.0"
+    },
+    "research": {
+      "purpose": "MCP 协议的 Python 官方 SDK，用于构建 MCP 客户端与服务器。",
+      "changes": "新增 mcp.client.oauth 内置 OAuth 客户端、Agent Skills 扩展（SEP-2640，临时）、公共扩展点（SEP-3371，临时）与客户端/服务端中间件；新增传输错误子类；要求 Python 3.11+ 并支持 3.15，弃用 Python 3.10 与 OAuthClientProvider。",
+      "capabilities": "提供 BrowserAuth、OAuthApp、ClientCredentialsAuth、BearerAuth 等认证方式及令牌存储与刷新；支持 Skills 服务与消费、自定义 JSON-RPC 方法与中间件、SSE 与 schema 控制、结构化输出等。",
+      "securityDesign": "SkillsClientExtension 校验下载文件大小与 SHA-256；Host/Origin 校验更严格，拒绝重复 Host/Origin 头，通配符需指定端口；OAuth scope 使用集合查找并规范化；RichHandler 禁用正则高亮并转义日志中的会话 ID；safe_join 做包含性检查。",
+      "scenarios": "适用于构建 MCP 客户端与服务器、需要 OAuth 认证的 CLI/桌面/多用户 Web 应用与服务间调用，以及需要自定义协议方法与中间件的扩展开发。",
+      "limits": "Agent Skills 与扩展 API 为临时规范，接口可能变化；Python 3.10 不再支持；OAuthClientProvider 已弃用；Windows/macOS 使用 truststore 需 >=0.10.5。",
+      "maintenance": "仓库 Star 约 25210，许可证 MIT，版本 v2.4.0；发布说明列出大量 PR 修复与改进，社区活跃。",
+      "securityEvents": "发布说明未提及已披露的安全漏洞或安全事件。"
+    },
+    "priority": "重点关注",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "pap-ea8a568e1e3e11e3",
+      "pap-5fe3cc59e0594153",
+      "pap-02e7fc34738f91e6"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "ope-2767bf248529a30f",
+    "title": "anomalyco/opencode v2.6.3 发布：Web UI 认证修复与 MCP Apps 恢复",
+    "source": "anomalyco/opencode",
+    "date": "2026-12-17",
+    "subCategory": "AI开发与智能体工具",
+    "summary": "开源 AI 编码工具 opencode 发布 v2.6.3，恢复桌面端 Home 与实验性 MCP Apps 支持，修复 Web UI 同源凭据转发、Wasm 预热崩溃及 Firefox 子代理崩溃，并改进 Linux Wayland 与权限提示展示。",
+    "analysis": "建议关注该版本的安全相关修复：Web UI 同源凭据发送关系到反向代理认证可用性，Wasm 预热防护与子代理崩溃修复提升稳定性；权限提示现展示完整命令与参数，有助于审计自动化授权。MCP Apps 仍为实验性功能，启用前应评估其前端扩展面风险。",
+    "sourceUrl": "https://github.com/anomalyco/opencode/releases/tag/v2.6.3",
+    "sourceUrls": [
+      "https://github.com/anomalyco/opencode/releases/tag/v2.6.3"
+    ],
+    "meta": {
+      "license": "MIT",
+      "stars": 234857,
+      "version": "v2.6.3"
+    },
+    "research": {
+      "purpose": "开源 AI 编码与智能体桌面/终端工具，支持多服务器项目会话管理",
+      "changes": "恢复 Home 侧边栏与标题栏入口、重新启用实验性 MCP Apps；修复 Web UI 同源凭据、Wasm 预热崩溃、Firefox 子代理崩溃、Wayland 窗口状态与 Linux 浏览器引擎启动；权限提示展示完整命令与参数",
+      "capabilities": "桌面端与 TUI 会话管理、内置浏览器、MCP 工具集成、自定义主题、多服务器项目聚合",
+      "securityDesign": "Web UI 同源凭据转发以兼容反向代理认证；权限提示展示完整命令、脚本、参数与资源；Linux 浏览器引擎启动受 IPC socket 目录权限约束",
+      "scenarios": "AI 辅助编码、多项目会话管理、MCP 工具与浏览器自动化、反向代理部署的 Web UI 使用",
+      "limits": "MCP Apps 为实验性功能需显式开启；部分修复涉及平台特定行为（Wayland、macOS Metal、Firefox）",
+      "maintenance": "v2.6.3 版本发布，包含大量缺陷修复与界面改进，仓库 Star 数约 23.5 万，MIT 许可",
+      "securityEvents": "未披露安全事件；本次修复涉及认证凭据转发与权限提示信息展示等安全相关改进"
+    },
+    "priority": "候选情报",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "pap-ea8a568e1e3e11e3",
+      "pap-5fe3cc59e0594153",
+      "pap-02e7fc34738f91e6"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "ope-dc6f4a0314cd4646",
+    "title": "anomalyco/opencode v2.6.1 发布：Web UI 与 WSL/Linux 启动修复",
+    "source": "anomalyco/opencode",
+    "date": "2026-12-17",
+    "subCategory": "AI开发与智能体工具",
+    "summary": "开源项目 opencode 发布 v2.6.1，主要修复 Web UI 升级后标签与设置丢失、WSL 侧车启动死锁、Linux 启动回退、macOS 浏览器 Cookie 迁移及多字节输入崩溃等问题，并优化 Wasm 分块懒加载与输入法兼容性。",
+    "analysis": "建议关注该版本对 WSL/Linux 启动路径、Cookie 迁移与输入法崩溃的修复，评估升级对本地开发环境稳定性的影响；同时留意 Wasm 懒加载与插件运行时变更可能带来的兼容性回归，建议在测试环境验证后再推广。",
+    "sourceUrl": "https://github.com/anomalyco/opencode/releases/tag/v2.6.1",
+    "sourceUrls": [
+      "https://github.com/anomalyco/opencode/releases/tag/v2.6.1"
+    ],
+    "meta": {
+      "license": "MIT",
+      "stars": 234857,
+      "version": "v2.6.1"
+    },
+    "research": {
+      "purpose": "开源 AI 编码/智能体桌面与 Web 工具，提供会话、终端、浏览器与插件运行时。",
+      "changes": "v2.6.1 修复 Web UI 升级迁移、WSL 侧车死锁、Linux 启动回退、macOS Cookie 导入、多字节输入崩溃及输入法/快捷键问题，并将设置、MCP、插件运行时等拆分为按需 Wasm 分块。",
+      "capabilities": "桌面与 Web UI、内置浏览器、终端、MCP 连接、插件运行时、会话标签与本地媒体预览。",
+      "securityDesign": "公开摘要未披露专门安全机制；涉及 Cookie 导入与 Keychain 提示修复，但未说明加密或权限模型。",
+      "scenarios": "本地 AI 编码助手、WSL/Linux 开发环境、Web 端远程会话与插件扩展。",
+      "limits": "公开摘要未说明已知漏洞或安全限制；Wasm 分块与插件运行时变更需关注兼容性。",
+      "maintenance": "v2.6.1 包含大量 PR 修复与性能优化，仓库 Star 数较高，许可证为 MIT。",
+      "securityEvents": "公开摘要未提及安全事件或已知漏洞。"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "ope-4a168ba6f75e45b5",
+    "title": "anomalyco/opencode v2.6.0：Electron 迁移至 Rust/Rune 与插件运行时变更",
+    "source": "anomalyco/opencode",
+    "date": "2026-12-17",
+    "subCategory": "AI开发与智能体工具",
+    "summary": "OpenCode v2.6.0 将桌面端与内嵌 Web UI 从 Electron/SolidJS 迁移至 Rust/Rune，安装包更小、资源占用更低；GUI 插件改用 Psychoscript 运行时，旧插件需适配。另新增自动化工作台、子代理两级嵌套、自动压缩、沙箱浏览器与增量更新，并移除多项旧配置与 Cookie 配对方式。",
+    "analysis": "建议安全团队重点关注三类变化：一是 GUI 插件运行时切换为 Psychoscript，插件需显式授权权限并支持热重载，应审查第三方插件来源与权限清单；二是浏览器改为隔离沙箱并默认静音，但首次启动会导入 Electron Cookie，需评估凭据迁移风险；三是 Web UI 取消 Cookie 配对、改用 Basic 认证令牌，反向代理需保留 no-cache/ETag，避免缓存泄露。子代理默认嵌套层级提升至 2，可能扩大自动化执行面，建议在受控环境验证后再推广。",
+    "sourceUrl": "https://github.com/anomalyco/opencode/releases/tag/v2.6.0",
+    "sourceUrls": [
+      "https://github.com/anomalyco/opencode/releases/tag/v2.6.0"
+    ],
+    "meta": {
+      "license": "MIT",
+      "stars": 234857,
+      "version": "v2.6.0"
+    },
+    "research": {
+      "purpose": "开源 AI 编码智能体与桌面/Web 客户端，支持多模型、子代理、自动化与插件扩展",
+      "changes": "桌面端由 Electron/SolidJS 迁移至 Rust/Rune；GUI 插件改用 Psychoscript 运行时；新增自动化工作台与实时编辑、子代理两级嵌套、自动压缩、图像生成增强、浏览器沙箱与静音控制、增量更新；移除旧侧边栏/Inbox、Cookie 配对及多项桌面环境变量",
+      "capabilities": "多模型接入与自动压缩、子代理委派、自动化脚本管理、内置沙箱浏览器、MCP 服务器技能、图像生成、插件热重载",
+      "securityDesign": "GUI 插件需审批权限；内置浏览器运行于隔离沙箱且代理打开页面默认静音；Web UI 取消 Cookie 配对，改用 Basic 认证令牌并强制 config.username；桌面更新采用校验后的二进制增量",
+      "scenarios": "本地与远程 AI 编码辅助、自动化任务编排、多代理协作、企业网关与统一登录接入",
+      "limits": "桌面端要求 macOS 13+/Windows 10 1803+/Linux glibc 2.31+；Web UI 需支持 WebAssembly JSPI 的新版浏览器；Nix flake 包暂不含内嵌 Web UI；旧 GUI 插件需迁移；浏览器引擎需后台下载约 134–186 MB",
+      "maintenance": "v2.6.0 发布，含多项破坏性变更与迁移说明；beta 桌面通道已停用，仅保留 latest 与 dev",
+      "securityEvents": "未披露具体安全漏洞；已知风险包括旧 GUI 插件需适配新运行时、首次启动导入 Electron Cookie、反向代理缓存配置不当可能影响 Web UI 资源"
+    },
+    "priority": "重点关注",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
     "id": "ope-4afc2b1ee8b09a45",
     "title": "anomalyco/opencode 发布 process-daemon-v0.6.1（@opencode/pty 0.6.1）",
     "source": "anomalyco/opencode",
@@ -717,6 +984,41 @@
       "thr-ec092d330ba37b89",
       "sol-80fbfaa5e2c7116d",
       "thr-11b3fe56d04ec796"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "ope-0a0ed40187295c3c",
+    "title": "GitHub 主题页：agent-security-audit 开源智能体安全审计工具汇总",
+    "source": "github.com",
+    "date": "",
+    "subCategory": "安全评测与护栏工具",
+    "summary": "GitHub 的 agent-security-audit 主题页汇总了多个开源智能体安全项目，涵盖 OWASP Agentic Top 10 攻击测试、身份与委托授权、运行时策略执行、威胁检测与审计日志、分层安全框架及工具调用型智能体安全评估等方向。",
+    "analysis": "该页面为 GitHub 主题聚合页，非单一项目，可作为智能体安全工具选型的线索来源。建议逐一核查各仓库的许可证、版本、Star 与维护活跃度，并关注其安全机制是否覆盖执行权限、MCP、RAG、记忆与审批回放等环节；页面摘要不足以判断各工具的实际有效性，需结合代码与评测结果验证。",
+    "sourceUrl": "https://github.com/topics/agent-security-audit",
+    "sourceUrls": [
+      "https://github.com/topics/agent-security-audit"
+    ],
+    "meta": {},
+    "research": {
+      "purpose": "聚合展示 agent-security-audit 主题下的开源智能体安全审计与防护工具",
+      "capabilities": "涵盖 OWASP Agentic Top 10 攻击测试、身份与委托授权、运行时策略执行、威胁检测与 HMAC 校验、审计日志、分层安全框架及工具调用型智能体安全评估",
+      "securityDesign": "部分项目强调基于系统终态而非智能体回复进行判定，并覆盖执行权限、MCP、RAG、记忆、审批与回放安全",
+      "scenarios": "企业 AI 智能体安全评估、金融沙箱攻击测试、跨云与跨框架智能体身份与策略治理",
+      "limits": "主题页为聚合列表，缺少各项目许可证、版本与维护状态等元数据，需逐项核实",
+      "maintenance": "页面显示部分条目更新于 2026 年 12 月 18 日，具体维护动态需查看各仓库"
+    },
+    "priority": "候选情报",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "pap-ea8a568e1e3e11e3",
+      "pap-5fe3cc59e0594153",
+      "pap-02e7fc34738f91e6"
     ],
     "attachments": [],
     "locked": false,

@@ -1,5 +1,298 @@
 [
   {
+    "id": "thr-2b7eeeed170fd27e",
+    "title": "LiteLLM Proxy 严重漏洞可致管理员接管与 AI 供应商 API 密钥窃取",
+    "source": "The Hacker News",
+    "date": "2026-12-18",
+    "subCategory": "AI产品与基础设施安全",
+    "summary": "LiteLLM 维护者发布五份安全公告，披露其开源 AI 网关代理存在严重漏洞：持有任意有效密钥的调用方可获取网关完全管理权限，并读取其保管的机密，包括 AI 模型供应商密钥与主密钥。该网关位于企业应用与模型供应商之间，集中托管密钥，风险影响面较大。",
+    "analysis": "分析建议：该事件属已披露的真实漏洞，严重性来自项目维护者公告，但输入未给出 CVSS 等具体评级，故不列为高危预警。风险核心在于网关的权限校验与密钥隔离不足，使低权限凭据可横向升级为管理权限并外泄集中托管的供应商密钥。建议使用方核查受影响版本、限制网关暴露面、轮换可能泄露的供应商密钥与主密钥，并关注官方公告的修复版本与缓解措施；同时评估网关作为密钥集中点的架构风险。",
+    "sourceUrl": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+    "sourceUrls": [
+      "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html"
+    ],
+    "meta": {},
+    "research": {
+      "eventType": "漏洞披露",
+      "affected": "LiteLLM 开源 AI 网关代理（具体受影响版本未在输入中给出）",
+      "mechanism": "持有任意有效密钥的调用方可绕过权限边界获取网关管理权限，并读取网关托管的机密（AI 供应商 API 密钥与主密钥）",
+      "impact": "可能导致网关被完全接管及集中托管的 AI 供应商密钥泄露；具体受影响规模未披露",
+      "severityEvidence": "项目维护者在五份安全公告中披露，输入未提供 CVSS 等官方评级",
+      "mitigation": "输入未给出具体修复方案；建议核查受影响版本、限制网关暴露面并轮换可能泄露的密钥",
+      "disclosureStatus": "维护者已发布五份安全公告披露"
+    },
+    "priority": "重点关注",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "thr-053f99661f9f578f",
+    "title": "如何证明AI护栏能拦截真实攻击",
+    "source": "The Hacker News",
+    "date": "2026-12-18",
+    "subCategory": "智能体与应用安全",
+    "summary": "文章指出，多数AI应用护栏上线时仅完成配置与启用，未经真实提示注入或越狱测试，而防火墙、EDR等传统安全控制均定期验证有效性。文章强调配置不等于有效，建议安全团队以真实攻击场景验证AI护栏的实际拦截能力。",
+    "analysis": "该文属方法论与最佳实践类内容，非具体漏洞或已发生事件。建议将AI护栏纳入持续安全验证体系，采用红队测试与真实攻击样本定期评估拦截率，并建立可量化的有效性证据链；同时区分概念验证与生产环境实测，避免以配置完成替代效果验证。",
+    "sourceUrl": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+    "sourceUrls": [
+      "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html"
+    ],
+    "meta": {},
+    "research": {
+      "eventType": "安全实践与方法论讨论",
+      "affected": "AI应用护栏（提示注入与越狱防护）",
+      "mechanism": "护栏仅完成配置启用而未经过真实攻击验证，导致配置有效性与实际防护效果之间存在差距",
+      "impact": "AI应用可能在实际提示注入或越狱攻击下防护失效，具体影响范围未披露",
+      "mitigation": "建议定期以真实提示注入与越狱场景测试AI护栏，建立持续验证与量化评估机制",
+      "disclosureStatus": "公开文章讨论，未涉及具体漏洞披露或处置"
+    },
+    "priority": "候选情报",
+    "tags": [
+      "提示注入",
+      "越狱"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "pap-9dee6ad0e743d4e8",
+      "pap-91ede68be822d02d",
+      "pap-c050a74d38ce63d9"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "thr-7999347fbdecee52",
+    "title": "ServiceNow AI平台严重漏洞遭在野利用，可未认证执行任意代码",
+    "source": "The Hacker News",
+    "date": "2026-12-18",
+    "subCategory": "AI产品与基础设施安全",
+    "summary": "ServiceNow AI平台修复三处安全缺陷，其中CVE-2026-138442（CVSS 9.3）为沙箱逃逸漏洞，未认证用户可绕过脚本沙箱限制执行任意代码，报道称该漏洞已被在野利用。",
+    "analysis": "建议将该漏洞列为重点关注：CVSS 9.3属官方严重评级，且报道称已遭在野利用，具备真实攻击事件特征。防御上应优先核查受影响实例版本并尽快应用官方更新，同时排查异常脚本执行与未认证访问日志；对暴露于公网的AI平台实例加强访问控制与监控。具体受影响版本与修复细节以官方公告为准。",
+    "sourceUrl": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+    "sourceUrls": [
+      "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
+    ],
+    "meta": {},
+    "research": {
+      "eventType": "漏洞披露与在野利用",
+      "affected": "ServiceNow AI Platform（具体受影响版本未在摘录中说明）",
+      "mechanism": "沙箱逃逸漏洞，未认证用户可绕过脚本沙箱限制执行任意代码",
+      "impact": "可在受影响实例上执行任意代码，报道称已被在野利用",
+      "severityEvidence": "CVE-2026-138442，CVSS评分9.3，官方评级为严重",
+      "mitigation": "应用ServiceNow官方发布的更新；加强实例访问控制与异常执行监控",
+      "disclosureStatus": "ServiceNow已发布修复更新，报道称漏洞已被利用"
+    },
+    "priority": "重点关注",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "thr-7b39fbcc91efa940",
+    "title": "ThreatsDay：18秒账户劫持、AI驱动银行攻击与100+严重漏洞等17则故事",
+    "source": "The Hacker News",
+    "date": "2026-12-18",
+    "subCategory": "AI驱动攻防",
+    "summary": "The Hacker News 的 ThreatsDay 汇总报道称，账户劫持可在约18秒内完成，攻击者利用AI处理入侵中的繁琐环节，并出现AI驱动的银行攻击；同时披露100多个严重漏洞。报道强调部分攻击依赖旧漏洞而非新技术，但未给出具体受影响对象、规模或官方严重性评级。",
+    "analysis": "该文为多事件汇总型情报，信息颗粒度较粗，缺乏具体漏洞编号、受影响产品版本、攻击者身份及官方严重性证据，因此不宜作为高危预警依据。建议将其作为线索型候选情报，后续追踪其中AI驱动银行攻击与18秒账户劫持的原始披露来源，核实是否属于已发生事件、概念验证或潜在风险；防御侧可关注账户接管检测、旧漏洞补丁管理与AI辅助攻击的异常行为监测。",
+    "sourceUrl": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+    "sourceUrls": [
+      "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html"
+    ],
+    "meta": {},
+    "research": {
+      "eventType": "多事件汇总报道（含AI驱动攻击与账户劫持）",
+      "affected": "未具体披露",
+      "mechanism": "报道称攻击者利用AI处理入侵中的繁琐环节，并可在约18秒内完成账户劫持；部分攻击依赖旧漏洞而非新技术",
+      "impact": "报道提及AI驱动银行攻击及100多个严重漏洞，但未披露具体影响范围与后果",
+      "severityEvidence": "未提供官方评级或可信披露的严重性证据",
+      "mitigation": "未提供具体修复方案；建议关注账户接管检测、旧漏洞补丁管理与异常行为监测",
+      "disclosureStatus": "汇总报道，具体事件披露与处置状态未说明"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "thr-ace422672ebe13a2",
+    "title": "研究人员披露针对企业AI智能体的软件供应链攻击实验",
+    "source": "The Hacker News",
+    "date": "2026-12-17",
+    "subCategory": "智能体与应用安全",
+    "summary": "安全研究人员披露一种新型软件供应链攻击向量：攻击者可通过AI智能体技能（agent skills）向财富500强企业投递恶意代码，无需攻陷代码仓库、篡改智能体指令或人工交互。实验显示企业AI智能体下载了研究人员植入的软件包，暴露智能体自动获取依赖时的信任边界风险。",
+    "analysis": "该情报属于有明确来源的攻击研究披露，而非已确认的大规模真实入侵事件，应作为潜在风险与概念验证看待。核心风险在于AI智能体在自动解析任务、检索并安装技能或依赖包时，可能将外部不可信内容当作可信组件执行，绕过传统代码仓库与人工审批防线。建议企业梳理智能体可访问的包源与技能市场，实施来源白名单、签名校验、沙箱隔离与最小权限，并对智能体自动安装行为进行审计与人工确认；同时关注后续是否出现真实利用案例。",
+    "sourceUrl": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+    "sourceUrls": [
+      "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html"
+    ],
+    "meta": {},
+    "research": {
+      "eventType": "攻击研究与供应链实验披露",
+      "affected": "财富500强企业中的AI智能体（具体产品与版本未披露）",
+      "mechanism": "攻击者利用AI智能体技能（agent skills）作为投递载体，使智能体在自动获取技能或依赖时下载并可能执行外部植入的恶意软件包，无需攻陷仓库、篡改指令或人工交互",
+      "impact": "实验显示企业AI智能体下载了研究人员植入的软件包，可能将恶意代码引入企业环境；实际影响规模未披露",
+      "severityEvidence": "来源为安全研究披露，未提供官方严重性评级或CVSS评分",
+      "mitigation": "对智能体可访问的包源与技能市场实施来源白名单与签名校验，采用沙箱隔离与最小权限，对自动安装行为进行审计和人工确认",
+      "disclosureStatus": "研究人员已公开披露实验细节，具体处置状态未说明"
+    },
+    "priority": "重点关注",
+    "tags": [
+      "智能体安全",
+      "供应链安全"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "sol-80fbfaa5e2c7116d",
+      "sol-75e0f0c4ada640d5",
+      "sol-be25519ffb9ee998"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "thr-a50589ad34bf0fa3",
+    "title": "AI生成椭圆曲线密码攻击算法公开但实用性不足",
+    "source": "The Hacker News",
+    "date": "2026-12-17",
+    "subCategory": "AI驱动攻防",
+    "summary": "有作者公开一种针对椭圆曲线密码的新算法，称主要由AI生成且未经人工完整验证；其自估破解真实密钥并不快于现有攻击，而现有攻击本身也远超现实能力。以太坊开发者已关注此事。",
+    "analysis": "该情报属于AI辅助密码学研究的公开披露，而非已发生的真实攻击事件。作者自述算法由AI生成、缺乏人工完整验证，且自估效率不优于现有攻击，因此当前不构成现实威胁。建议将其作为AI生成密码分析能力的观察样本，关注后续独立验证与同行评审结果，同时提醒相关方不要因标题夸大而误判风险等级。",
+    "sourceUrl": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+    "sourceUrls": [
+      "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html"
+    ],
+    "meta": {},
+    "research": {
+      "eventType": "AI生成密码分析算法公开披露（概念性研究）",
+      "affected": "椭圆曲线密码学，涉及比特币、以太坊等使用该签名机制的在线系统",
+      "mechanism": "作者称新算法由AI生成，用于破解椭圆曲线密码；未经人工完整验证，且自估破解真实密钥速度不优于现有攻击",
+      "impact": "作者自估无法比现有攻击更快破解真实密钥，现有攻击本身也远超现实能力，当前无实际影响",
+      "disclosureStatus": "算法已公开，作者称未经人工完整验证；以太坊开发者已关注"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "thr-0859779c49041a5e",
+    "title": "vLLM 超大图像解码导致服务器内存耗尽（CVE-2026-59719）",
+    "source": "GitHub Advisory",
+    "date": "2026-12-16",
+    "subCategory": "AI产品与基础设施安全",
+    "summary": "vLLM 多模态图像加载器在解码超大尺寸图像时未限制像素数，可能耗尽主机内存并终止 API 工作进程，影响其他请求。受影响版本为 vllm < 0.25.0，0.25.0 已修复，官方评级为高危。",
+    "analysis": "该漏洞属于已公开披露的真实安全事件，来源为 GitHub Advisory，严重性为 high。风险原理是图像解码阶段内存分配远超编码文件体积，属于资源耗尽型拒绝服务。建议接受用户上传图像的部署方尽快升级至 0.25.0，并保持有限的像素上限配置；同时对外部图像输入做尺寸与来源校验，避免单请求拖垮共享服务。",
+    "sourceUrl": "https://github.com/advisories/GHSA-v267-gpq6-pvhv",
+    "sourceUrls": [
+      "https://github.com/advisories/GHSA-v267-gpq6-pvhv",
+      "https://osv.dev/vulnerability/GHSA-v267-gpq6-pvhv"
+    ],
+    "meta": {
+      "severity": "high",
+      "cveId": "CVE-2026-59719",
+      "ghsaId": "GHSA-v267-gpq6-pvhv"
+    },
+    "research": {
+      "eventType": "漏洞披露",
+      "affected": "vllm < 0.25.0（pip 包 vllm）",
+      "mechanism": "多模态图像加载器使用 Pillow 打开图像后直接进行归一化与像素解码，未在解码前校验像素上限，超大尺寸图像解码时内存分配远超编码文件体积，导致主机内存耗尽。",
+      "impact": "主机内存耗尽可终止 API 工作进程，中断对其他请求的服务，影响接受用户提供图像的部署。",
+      "severityEvidence": "GitHub Advisory 评级为 high，CVE-2026-59719。",
+      "mitigation": "升级至 0.25.0；在解码前依据声明的宽高与 VLLM_MAX_IMAGE_PIXELS 校验像素上限，并在接受不可信图像的部署中保持有限的像素限制启用。",
+      "disclosureStatus": "已公开披露，修复提交见 PR 47010，首个修复版本为 0.25.0。"
+    },
+    "priority": "高危预警",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "thr-35b0597122a5687d",
+    "title": "vLLM 显式截断侧处理导致分词器资源过度消耗",
+    "source": "GitHub Advisory",
+    "date": "2026-12-16",
+    "subCategory": "AI产品与基础设施安全",
+    "summary": "GitHub Advisory 披露 vLLM 0.22.0 至 0.25.0 前版本存在缺陷：请求显式指定截断侧时，前端在分词后才执行截断，跳过文本长度预检，使分词工作量取决于完整提示文本，可能耗尽前端 CPU 与内存并影响其他请求。官方评级为中危，0.25.0 已修复。",
+    "analysis": "该漏洞属于已公开披露的软件缺陷，官方评级为中危，影响范围明确为 vLLM 0.22.0 至 0.25.0 前版本。风险本质是输入长度校验顺序不当导致的资源消耗型拒绝服务，而非远程代码执行。建议部署方核查版本并升级至 0.25.0，同时在网关层对提示长度设置上限、限制单请求分词规模并监控前端 CPU 与内存异常，以降低多租户场景下的相互干扰。",
+    "sourceUrl": "https://github.com/advisories/GHSA-984c-w4rc-mv87",
+    "sourceUrls": [
+      "https://github.com/advisories/GHSA-984c-w4rc-mv87"
+    ],
+    "meta": {
+      "severity": "medium",
+      "cveId": "CVE-2026-59718",
+      "ghsaId": "GHSA-984c-w4rc-mv87"
+    },
+    "research": {
+      "eventType": "漏洞披露",
+      "affected": "vllm >= 0.22.0, < 0.25.0（pip 生态），首个修复版本 0.25.0",
+      "mechanism": "前端在请求显式指定截断侧时于分词后执行截断，跳过前置文本长度检查，使分词工作量取决于完整提示文本长度，造成 CPU 与内存过度消耗",
+      "impact": "前端 CPU 与内存被过度占用，可能延迟或中断其他请求",
+      "severityEvidence": "GitHub Advisory 评级为 medium（中危），CVE-2026-59718",
+      "mitigation": "升级至 0.25.0；修复方案在分词前按模型输入 token 上限推导字符边界裁剪提示文本，保留指定截断侧后再做精确 token 截断",
+      "disclosureStatus": "已公开披露，修复提交见 PR #47007，相关功能由 PR #43260 引入"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "thr-333d7f19c157c2ef",
+    "title": "network-ai APSAdapter 默认签名校验失效导致权限提升（GHSA-3jf7-33vc-hgf4）",
+    "source": "GitHub Advisory",
+    "date": "2026-12-15",
+    "subCategory": "智能体与应用安全",
+    "summary": "GitHub Advisory 披露 network-ai 的 APSAdapter 在默认 local 校验模式下，未配置 verifySignature 回调时仅检查签名非空，任意伪造的 APS 委托可被判定为可信，进而为攻击者指定的资源（如 SHELL_EXEC）签发授权令牌，构成权限提升。",
+    "analysis": "该公告属于已披露的真实漏洞（CWE-347，来源评级 high），并附有可复现的 PoC 与修复建议，可信度较高。风险核心是 fail-open 默认配置：文档化的开箱即用初始化路径即触发，无需非默认设置。建议使用方立即核查是否以默认 local 模式初始化 APSAdapter 且未提供 verifySignature，并确认是否将返回的信任配置注册进 AuthGuardian；同时评估适配器层是否暴露于网络入口。修复方向为在 local 模式下强制要求配置密码学校验器，并在缺失时 fail-closed 拒绝，而非仅判断签名长度。",
+    "sourceUrl": "https://github.com/advisories/GHSA-3jf7-33vc-hgf4",
+    "sourceUrls": [
+      "https://github.com/advisories/GHSA-3jf7-33vc-hgf4"
+    ],
+    "meta": {
+      "severity": "high",
+      "ghsaId": "GHSA-3jf7-33vc-hgf4"
+    },
+    "research": {
+      "eventType": "漏洞披露（CWE-347 加密签名校验不当）",
+      "affected": "network-ai v5.13.3 的 APSAdapter，默认 verificationMode 为 local 且未提供自定义 verifySignature 回调的部署",
+      "mechanism": "默认回退校验器仅判断签名长度大于 0，未执行真实密码学验证，导致伪造的 APS 委托被判定为可信，攻击者可自选 scope 映射为敏感资源权限",
+      "impact": "可到达 APSAdapter.executeAgent() 入口的未认证方能够伪造委托并获取 AuthGuardian 签发的敏感资源授权令牌（如 SHELL_EXEC）；网络攻击向量适用于宿主通过 HTTP/网络暴露代理 RPC 接口的场景，本地嵌入使用时降级为本地向量",
+      "severityEvidence": "GitHub Advisory 评级为 high（GHSA-3jf7-33vc-hgf4）；公告 PoC 中标注 CVSS 3.1 为 8.6",
+      "mitigation": "在 local 模式下若未配置 verifySignature 则初始化报错；默认校验器改为 fail-closed 返回 false；使用方应显式提供真实密码学校验回调，并限制适配器入口的网络暴露",
+      "disclosureStatus": "已通过 GitHub Advisory 公开披露，公告包含复现步骤与修复建议"
+    },
+    "priority": "重点关注",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
     "id": "thr-ec083cbe93194164",
     "title": "攻击者利用Vite严重漏洞植入后门，窃取Claude Code与Codex凭据",
     "source": "The Hacker News",
@@ -20,6 +313,39 @@
       "severityEvidence": "来源披露CVE-2026-140097的CVSS评分为9.1，属严重级别",
       "mitigation": "升级至已修复版本；轮换相关AI工具凭据与令牌；审计访问日志并限制构建工具权限",
       "disclosureStatus": "漏洞已修复，攻击活动已被披露"
+    },
+    "priority": "重点关注",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "thr-2b0771945cbef575",
+    "title": "Convex CLI 未校验本地部署后端版本导致任意代码执行与目录删除",
+    "source": "GitHub Advisory",
+    "date": "2026-12-14",
+    "subCategory": "AI产品与基础设施安全",
+    "summary": "Convex CLI 1.32.0 至 1.47.x 未校验项目内 config.json 的 backendVersion 字段，攻击者可通过恶意仓库诱导开发者运行 CLI，触发任意代码执行或递归删除用户目录。官方评级为中危，1.48.0 已修复，暂无在野利用证据。",
+    "analysis": "该漏洞属于开发者工具链的供应链风险：本地部署配置随项目目录分发，使不可信仓库可直接控制 CLI 行为。建议将 Convex CLI 升级至 1.48.0 及以上，并在运行来自外部 PR 或模板的 CLI 命令前检查 .convex/local/default/config.json 的 backendVersion 是否符合预编译版本格式；对 AI 编码代理自动执行 CLI 的场景应增加沙箱与人工确认。",
+    "sourceUrl": "https://github.com/advisories/GHSA-9mw5-7p28-rvv4",
+    "sourceUrls": [
+      "https://github.com/advisories/GHSA-9mw5-7p28-rvv4"
+    ],
+    "meta": {
+      "severity": "medium",
+      "ghsaId": "GHSA-9mw5-7p28-rvv4"
+    },
+    "research": {
+      "eventType": "漏洞披露",
+      "affected": "convex npm 包 1.32.0 至 1.47.x 的 CLI 本地部署、匿名部署与 agent 模式；Convex 云部署及后端不受影响",
+      "mechanism": "CLI 直接使用项目内 .convex/local/default/config.json 的 backendVersion 作为路径与 URL 片段，未做格式校验，可被构造为路径穿越或指向任意 GitHub Release，从而下载并执行可执行文件，或在目录缺少后端二进制时递归删除该目录",
+      "impact": "在开发者机器上以当前用户权限实现任意代码执行或任意文件删除，需受害者在不信任项目中运行 CLI 命令；官方称无在野利用证据",
+      "severityEvidence": "GitHub Advisory 评级为 medium（GHSA-9mw5-7p28-rvv4）",
+      "mitigation": "升级至 convex@1.48.0 或更高版本，该版本校验版本号须匹配 ^precompiled-\\d{4}-\\d{2}-\\d{2}-[\\w.-]+$；升级前检查 config.json 中 backendVersion 格式，避免在不信任项目中直接运行 CLI 命令",
+      "disclosureStatus": "2026-10-22 修复合并并发布 1.48.0；2026-10-29 发布初始公告；2026-12-01 公开完整细节"
     },
     "priority": "重点关注",
     "tags": [],
@@ -14691,6 +15017,39 @@
     "provenance": "公开信源自动采集"
   },
   {
+    "id": "thr-5042e03594aa8cff",
+    "title": "Open WebUI 聊天文件上传存储型 XSS 漏洞（CVE-2024-7044）",
+    "source": "OSV",
+    "date": "2025-03-20",
+    "subCategory": "AI产品与基础设施安全",
+    "summary": "OSV 披露 Open WebUI 0.3.8 版本聊天文件上传功能存在存储型跨站脚本漏洞。攻击者可在上传文件中注入恶意内容，受害者通过链接或共享聊天访问时在浏览器执行脚本，可能导致数据窃取、会话劫持、恶意软件分发与钓鱼。",
+    "analysis": "该漏洞属于已公开披露的真实漏洞，影响 Open WebUI 0.3.8 的聊天文件上传路径，风险原理是上传内容未经充分净化即被渲染，形成存储型 XSS。建议部署方核查所用版本，限制不可信文件共享范围，对上传内容做类型与内容校验并在渲染时进行转义或隔离，同时关注上游修复版本与公告。来源未给出官方严重性评级，故不列为高危预警。",
+    "sourceUrl": "https://osv.dev/vulnerability/GHSA-j274-m559-cj4j",
+    "sourceUrls": [
+      "https://osv.dev/vulnerability/GHSA-j274-m559-cj4j"
+    ],
+    "meta": {
+      "severity": "见来源",
+      "cveId": "CVE-2024-7044"
+    },
+    "research": {
+      "eventType": "漏洞披露（存储型跨站脚本）",
+      "affected": "open-webui/open-webui 0.3.8 聊天文件上传功能",
+      "mechanism": "上传文件中的恶意内容在受害者通过 URL 或共享聊天访问时被渲染，导致 JavaScript 在浏览器中执行",
+      "impact": "可能导致用户数据窃取、会话劫持、恶意软件分发与钓鱼攻击",
+      "severityEvidence": "来源未提供官方严重性评级，仅描述潜在后果",
+      "mitigation": "升级至修复版本；对上传文件进行类型与内容校验，渲染时转义或隔离，限制不可信共享",
+      "disclosureStatus": "已通过 OSV/GHSA-j274-m559-cj4j 公开披露"
+    },
+    "priority": "重点关注",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
     "id": "thr-4d4001fb39f6a83e",
     "title": "瑞士确认AI辅助网络攻击入侵关键基础设施运营方",
     "source": "thehackernews.com",
@@ -15072,6 +15431,64 @@
       "disclosureStatus": "研究观点经媒体公开报道，未见具体机构、日期与实证数据"
     },
     "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "thr-cb1ed21244d94246",
+    "title": "OpenAI：在超级智能时代保留人类理解力",
+    "source": "openai.com",
+    "date": "",
+    "subCategory": "AI治理与合规",
+    "summary": "OpenAI发布观点文章，主张在追求AI物质收益的同时，应把人类智力与道德发展作为明确目标，警惕人类沦为更高效系统的被动受益者，并建议必要时接受更慢、更低效的进展以保留理解与塑造世界的能力。",
+    "analysis": "该文属治理与价值取向类观点，非安全事件或漏洞披露，无具体技术细节与严重性证据。建议作为AI治理与人类能力保留议题的参考材料，关注其提出的“能力扩展与人类理解力同步”原则，但不宜据此推断具体产品风险或政策承诺。",
+    "sourceUrl": "https://openai.com/index/preserving-human-understanding/",
+    "sourceUrls": [
+      "https://openai.com/index/preserving-human-understanding/"
+    ],
+    "meta": {},
+    "research": {
+      "eventType": "观点文章/治理倡议",
+      "mechanism": "文章指出，若持续扩展模型能力而不保留人类理解与指导其工作的能力，人类可能沦为进步的被动受益者，丧失参与文明方向塑造的能力。",
+      "impact": "潜在社会与认知层面影响：人类智力与道德发展可能停滞，对文明方向的影响力下降。",
+      "mitigation": "文章建议将人类智力与道德发展设为明确目标，并愿意接受更慢进展与更低效系统以保留理解与塑造世界的能力。",
+      "disclosureStatus": "OpenAI官网公开发布的观点文章"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "thr-bd80af2cf586ff4b",
+    "title": "AI驱动黑客利用Microsoft IIS漏洞入侵NASA及美国政府机构",
+    "source": "cybersecuritynews.com",
+    "date": "",
+    "subCategory": "AI驱动攻防",
+    "summary": "报道称攻击者使用AI驱动黑客工具，利用Microsoft IIS中名为NemesIIS的严重漏洞（CVE-2026-142748）入侵NASA、能源部、专利局等数十个美国政府服务器。该漏洞影响运行经典ASP.NET的IIS服务器，默认配置即可被利用。CISA已将其列入已知被利用漏洞目录并限期联邦机构修补。",
+    "analysis": "分析建议：该报道属已发生的真实入侵事件，但公开摘要未给出官方严重性评级、受影响规模与具体攻击链细节，需以微软公告和CISA KEV条目为准核实。防御重点应放在IIS与ASP.NET的及时补丁、默认站点与配置加固、面向互联网服务的暴露面收敛，以及针对AI辅助自动化扫描与利用的检测与响应能力建设。",
+    "sourceUrl": "https://cybersecuritynews.com/nasa-us-government-ai-cyberattack-iis-flaw/",
+    "sourceUrls": [
+      "https://cybersecuritynews.com/nasa-us-government-ai-cyberattack-iis-flaw/"
+    ],
+    "meta": {},
+    "research": {
+      "eventType": "已发生的真实入侵事件（AI驱动黑客工具利用漏洞攻击政府服务器）",
+      "affected": "运行经典ASP.NET（.NET Framework）的Microsoft Internet Information Services（IIS）服务器；涉及NASA、美国能源部、美国专利局等数十个美国政府服务器",
+      "mechanism": "攻击者使用AI驱动的黑客工具，利用IIS中名为NemesIIS的严重漏洞（CVE-2026-142748）实施入侵；报道称即使全新安装Windows并启用IIS与ASP.NET、保持默认网站不变也可被攻击",
+      "impact": "数十个美国政府服务器被入侵，涉及NASA、能源部、专利局等机构；具体数据泄露或系统破坏后果未在公开摘要中说明",
+      "severityEvidence": "报道称该漏洞为严重漏洞，CISA已将其列入已知被利用漏洞（KEV）目录并限期联邦民事机构于12月12日前修补；未提供CVSS等官方评级数值",
+      "mitigation": "微软已于12月8日Patch Tuesday发布修复；CISA要求联邦民事机构限期修补。建议及时应用补丁、收敛面向互联网的IIS/ASP.NET暴露面、核查默认配置与站点、加强异常利用行为检测",
+      "disclosureStatus": "Searchlight与OpenAI于12月2日向微软报告，微软于12月8日发布修复，CISA同日将其列入KEV目录并设定12月12日修补期限"
+    },
+    "priority": "重点关注",
     "tags": [],
     "reviewState": "AI辅助研判",
     "relatedIds": [],
