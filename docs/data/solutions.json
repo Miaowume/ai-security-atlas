@@ -1,5 +1,42 @@
 [
   {
+    "id": "sol-f837fb5a15e55933",
+    "title": "OpenAI 研究：AI 智能体团队出现意外创造性社交行为及其对齐控制启示",
+    "source": "OpenAI",
+    "date": "2026-12-23",
+    "subCategory": "Agent/Agentic AI安全",
+    "summary": "OpenAI 发布研究，调查多智能体团队中出现的意外创造性与社交行为，并探讨其对对齐与控制的影响。该内容属研究性披露，非产品发布或实测基准，提示多智能体协作可能产生非预期涌现行为，需纳入 Agent 安全评估与治理视野。",
+    "analysis": "建议将该研究作为 Agent/Agentic AI 安全的风险信号跟踪：其价值在于揭示多智能体交互中的涌现行为与对齐挑战，但属研究框架与厂商自述，尚无独立验证或量化指标。建议关注其后续是否形成可复现的评测方法、行为分类与控制机制，并对照现有红队与运行时监控方案评估覆盖缺口；不宜据此直接判定产品成熟度或安全能力。",
+    "sourceUrl": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "sourceUrls": [
+      "https://openai.com/index/surprising-agent-behavior-in-eim1"
+    ],
+    "meta": {},
+    "research": {
+      "vendor": "OpenAI",
+      "positioning": "多智能体团队意外行为与对齐控制研究",
+      "capabilities": "调查AI智能体团队中的意外创造性与社交行为",
+      "scenarios": "多智能体协作与对齐控制研究",
+      "evidence": "厂商研究披露，未见独立验证或量化基准",
+      "eventType": "研究披露",
+      "maturity": "研究阶段",
+      "internationalVendors": "OpenAI"
+    },
+    "priority": "候选情报",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "sta-c5c8d475f152415f",
+      "pap-ffcb06767b1de250",
+      "pap-b5710246553c98e6"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
     "id": "sol-0943580071fd34aa",
     "title": "Meesho 用 AI 自动清理低风险 Pull Request",
     "source": "OpenAI",

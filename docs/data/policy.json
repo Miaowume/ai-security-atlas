@@ -3288,5 +3288,1354 @@
     "attachments": [],
     "locked": false,
     "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-b50f4652696b7806",
+    "title": "联合国人权高专呼吁加强人工智能监管并确保人权与人类控制",
+    "source": "news.un.org",
+    "date": "",
+    "subCategory": "国际组织与多边机制",
+    "summary": "联合国人权事务高级专员蒂尔克在联合国新闻披露中呼吁加强人工智能监管，强调自主人工智能可能带来监控、数据窃取、信息操纵和网络攻击风险，主张将人权尽职调查作为发布前质量控制，明确禁止或严格限制军事、自主监控、执法、移民管理及基本服务决策等应用，并推动从自愿承诺转向可强制执行义务、独立审查和有效补救。",
+    "analysis": "该内容属于国际组织层面的政策倡导与风险披露，而非具有约束力的正式法规。其治理意义在于：一是将自主人工智能、网络攻击、大规模监控等风险纳入人权框架；二是提出发布前人權尽职调查、禁止或限制特定应用、明确法律责任归属等监管方向；三是强调跨国治理与司法系统能力建设。建议持续跟踪人权高专办后续工具、各国司法落实及是否形成多边机制文件，但不宜将其视为已生效的合规义务。",
+    "sourceUrl": "https://news.un.org/zh/story/2026/12/1143372",
+    "sourceUrls": [
+      "https://news.un.org/zh/story/2026/12/1143372"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "国际组织高级官员公开表态与政策倡导（非正式法规）",
+      "issuer": "联合国人权事务高级专员（蒂尔克）",
+      "legalStatus": "政策倡导，不具法律约束力",
+      "scope": "人工智能开发、部署与治理，涉及军事、自主监控、执法、移民管理及基本服务决策等应用",
+      "requirements": "将人权原则与公众参与纳入人工智能治理；发布前开展人权尽职调查；明确禁止或严格限制军事、自主监控、执法、移民管理及基本服务决策等应用；明确损害责任归属；推动可强制执行义务、独立审查与有效补救",
+      "impact": "对各国人工智能监管立法、企业人权尽职调查与产品发布前审查、司法系统适用国际人权法具有政策引导意义，但当前不构成直接合规义务"
+    },
+    "priority": "候选情报",
+    "tags": [
+      "网络攻防"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "sol-cab7d320e44f7f80",
+      "thr-eaf6274e86c4447b",
+      "thr-bfc1266c030a7b64"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-1afd8d8ce9cd46ba",
+    "title": "OECD.AI：不确定性下的人工智能风险管理政策思路",
+    "source": "oecd.ai",
+    "date": "",
+    "subCategory": "国际组织与多边机制",
+    "summary": "OECD.AI刊文讨论不确定性下的人工智能风险管理，认为传统监管模式难以直接移植，主张采用分层防御、适应性规划、持续监测、情景分析与预防性措施等组合方法，并从模型、个人、社会经济和国际四个层面提出治理建议。",
+    "analysis": "该文属国际组织智库性政策讨论，非正式法规或约束性文件，但反映OECD在AI风险治理上的方法论取向，可为我国监管与标准制定提供参考。建议关注其分层防御、红队测试、审计、事件报告及国际标准协调等提法，但不宜将其视为已生效义务；后续可跟踪OECD相关原则或建议的正式发布与修订。",
+    "sourceUrl": "https://oecd.ai/en/wonk/how-can-policymakers-manage-ai-risks-under-uncertainty",
+    "sourceUrls": [
+      "https://oecd.ai/en/wonk/how-can-policymakers-manage-ai-risks-under-uncertainty"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "政策讨论文章（非正式法规）",
+      "issuer": "OECD.AI",
+      "legalStatus": "非约束性政策讨论",
+      "scope": "面向政策制定者，涵盖模型、个人、社会经济及国际层面的AI风险治理",
+      "requirements": "建议采用分层防御、适应性规划、持续监测、情景分析与预防性措施；模型层面包括透明评估、红队测试、审计、事件报告与调查；个人层面包括网络安全要求、滥用检测、内容认证与执法；国际层面包括标准、评估基准、事件报告与透明度机制合作",
+      "impact": "不产生直接合规义务，但可能影响国际AI治理话语与标准协调方向，可作为我国监管与标准制定的参考"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-e1310951085894a5",
+    "title": "中国《人工智能安全治理框架》3.0版发布（联合国会议记录披露）",
+    "source": "transcripts.un.org",
+    "date": "",
+    "subCategory": "我国国家战略",
+    "summary": "联合国会议记录披露，中国全国网络安全标准化技术委员会在网信办指导下，基于1.0、2.0版制定《人工智能安全治理框架》3.0版，并于2026年9月国家网络安全宣传周开幕式发布。框架含五章三附录，延续风险分类、技术缓解与治理措施逻辑，提出五原则、三类风险分层及测试、监测、熔断等技术对策。",
+    "analysis": "该材料为联合国会议记录中的口头介绍，属可信披露而非正式法规文本，可作为我国AI安全治理政策走向的参考情报。框架3.0延续风险分类、技术缓解、治理措施的核心逻辑，新增五原则与三类风险（固有、应用、次生）分层，并强调评级测试、安全监测、熔断机制等技术对策，显示监管重心向可操作的技术安全措施与全生命周期治理延伸。建议持续跟踪正式发布文本、配套标准及对模型提供者、应用方的具体义务，评估其与既有生成式AI管理办法、安全标准的衔接与合规影响；在正式文本公布前不宜将其视为具有约束力的规范。",
+    "sourceUrl": "https://transcripts.un.org/zh/asset/k1h/k1haiao1te.txt",
+    "sourceUrls": [
+      "https://transcripts.un.org/zh/asset/k1h/k1haiao1te.txt"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "治理框架（会议记录披露，非正式法规文本）",
+      "issuer": "全国网络安全标准化技术委员会（在网信办指导下制定）",
+      "legalStatus": "已发布（据会议记录，2026年9月国家网络安全宣传周开幕式发布）",
+      "scope": "人工智能安全治理，涵盖AI固有安全风险、应用安全风险及次生安全风险",
+      "requirements": "提出五项AI安全治理原则；对AI安全风险进行多层级分类；提出评级测试、安全监测、熔断机制等技术对策；提出综合治理措施",
+      "change": "在1.0、2.0版基础上迭代，延续风险分类、技术缓解与治理措施的核心逻辑，新增五原则与三类风险分层",
+      "impact": "为AI研发与应用主体提供安全治理参考，可能影响后续配套标准与合规要求；正式文本公布前约束力待明确"
+    },
+    "priority": "重点关注",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-c496beeeda73167b",
+    "title": "OECD《人工智能建议书》原则：营造有利于可信AI的政策环境",
+    "source": "oecd.ai",
+    "date": "",
+    "subCategory": "国际组织与多边机制",
+    "summary": "OECD.AI仪表盘展示《OECD人工智能建议书》中“营造有利政策环境”原则，建议政府采用结果导向、灵活且可互操作的治理方式，审查调整政策与监管框架及评估机制，鼓励自律规范、自愿标准与最佳实践，以兼顾创新、竞争与安全。",
+    "analysis": "该内容为国际组织原则性建议的展示，非新发布法规，无具体生效日期与强制义务。其价值在于提示监管趋势：结果导向、监管沙盒与自律机制结合、跨辖区互操作。建议关注其对我国AI治理框架的参考意义，但不宜作为合规依据；企业可据此预判自愿标准与行为准则的推广方向。",
+    "sourceUrl": "https://oecd.ai/en/dashboards/ai-principles/P12",
+    "sourceUrls": [
+      "https://oecd.ai/en/dashboards/ai-principles/P12"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "国际组织原则性建议（展示页）",
+      "issuer": "经济合作与发展组织（OECD）",
+      "legalStatus": "建议性、非约束性",
+      "scope": "各国政府及AI相关主体",
+      "requirements": "采用结果导向的灵活治理方式，审查调整政策与监管框架及评估机制，鼓励自律规范、自愿标准和最佳实践，促进跨辖区互操作",
+      "impact": "无直接强制合规义务，但可能影响各国监管取向及自愿标准、行为准则的推广"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-710b042bae4112f8",
+    "title": "列支敦士登在联合国大会第81届会议非正式全体会议上关于负责任人工智能的发言",
+    "source": "transcripts.un.org",
+    "date": "",
+    "subCategory": "国际组织与多边机制",
+    "summary": "列支敦士登在联合国大会非正式全体会议上就负责任人工智能发言，强调AI发展应保留人类监督与控制、遵守《联合国宪章》和国际法，支持挪威、芬兰关于前沿AI模型管控的呼吁及巴黎安全呼吁，并介绍本国行政机构AI战略。",
+    "analysis": "该文本为联合国大会非正式全体会议发言记录，属多边机制下的政策表态而非正式法规。其价值在于反映中小国家对前沿AI模型管控、人类监督、透明度与问责的立场，并提及本国行政机构AI战略实践。建议作为国际AI治理动向跟踪，关注其是否转化为正式决议或国际规则；发言中的呼吁不构成具有约束力的义务，合规影响有限。",
+    "sourceUrl": "https://transcripts.un.org/en/asset/k14/k14szq98te",
+    "sourceUrls": [
+      "https://transcripts.un.org/en/asset/k14/k14szq98te"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "联合国大会非正式全体会议发言记录",
+      "issuer": "列支敦士登（联合国大会第81届会议）",
+      "legalStatus": "政策表态，非正式法规",
+      "scope": "前沿AI模型治理、国家行政机构AI应用及全球AI治理合作",
+      "requirements": "AI开发与使用应保留人类监督与控制，遵守《联合国宪章》和国际法；强化透明度、问责与监管框架；全球AI治理应具包容性",
+      "impact": "无直接法律约束力，但可作为国际AI治理规则讨论的立场参考"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-3807eaacb7b0a686",
+    "title": "OECD《负责任人工智能尽职调查指南》第2章：风险识别与应对的尽职调查框架及实践案例",
+    "source": "www.oecd.org",
+    "date": "",
+    "subCategory": "国际组织与多边机制",
+    "summary": "经合组织发布《负责任人工智能尽职调查指南》第2章，梳理风险识别与应对的尽职调查框架，并对照欧盟《人工智能法》、欧洲委员会AI框架公约及HUDERIA方法、ISO/IEC 42001、韩国AI基本法、新加坡AI Verify、英国DSITAI保障指南等既有规则，提供实践示例。",
+    "analysis": "该文件属国际组织发布的指南性文件，非强制性法规，但具有重要治理参考价值。其核心意义在于将AI风险管理与既有合规框架（欧盟AI法第9条风险管理体系、第17条质量管理体系等）进行映射，便于企业建立可审计的尽职调查流程。建议关注其与欧盟AI法、ISO/IEC 42001的衔接，作为跨国AI治理合规的对照工具；但需注意指南本身不创设法律义务，合规影响取决于所引用的强制性法规。",
+    "sourceUrl": "https://www.oecd.org/de/publications/due-diligence-leitfaden-der-oecd-fur-verantwortungsvolle-ki_9cc23c9b-de/full-report/component-4",
+    "sourceUrls": [
+      "https://www.oecd.org/de/publications/due-diligence-leitfaden-der-oecd-fur-verantwortungsvolle-ki_9cc23c9b-de/full-report/component-4"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "指南（尽职调查框架与实践示例）",
+      "issuer": "经济合作与发展组织（OECD）",
+      "legalStatus": "非约束性指南，供参考",
+      "scope": "负责任人工智能的尽职调查与风险管理，对照欧盟AI法、欧洲委员会AI框架公约、ISO/IEC 42001、韩国AI基本法、新加坡AI Verify、英国DSIT指南等既有框架",
+      "requirements": "建立风险识别与应对的尽职调查流程，涵盖问责、风险管理体系、质量管理体系、AI治理与监督、决策流程、数据使用、合规及文化价值观等要素",
+      "impact": "为组织提供跨框架对照的尽职调查参考，有助于对齐欧盟AI法等强制性要求，但本身不直接产生法律义务"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-b9c70b80e695c957",
+    "title": "东盟发布《数字人类安全挑战区域展望》报告",
+    "source": "asean.org",
+    "date": "",
+    "subCategory": "国际组织与多边机制",
+    "summary": "东盟发布《数字人类安全挑战区域展望》报告，聚焦平台治理与信息完整性、人工智能与前沿技术、网络犯罪与网络诈骗三大领域，提出政策建议，并围绕跨境网络犯罪、信息操纵及东南亚数字权利与AI治理展开讨论。",
+    "analysis": "该报告属东盟层面的战略研究与政策建议文件，非具有约束力的法规，但反映区域对AI治理、平台问责与信息完整性的关注方向。建议持续跟踪其政策建议是否转化为东盟成员国国内立法或区域合作机制，并关注对跨境AI应用、平台合规及网络犯罪治理的潜在影响。",
+    "sourceUrl": "https://asean.org/asean-launches-regional-outlook-on-digital-human-security-challenges",
+    "sourceUrls": [
+      "https://asean.org/asean-launches-regional-outlook-on-digital-human-security-challenges"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "区域研究报告（政策建议性质）",
+      "issuer": "东盟（ASEAN）",
+      "legalStatus": "非约束性政策研究报告",
+      "scope": "东南亚地区数字化进程中的人类安全议题，涵盖平台治理与信息完整性、人工智能与前沿技术、网络犯罪与网络诈骗",
+      "requirements": "报告提出政策建议，涉及推进数字权利、AI治理与平台问责，应对跨境网络犯罪、网络诈骗与信息操纵",
+      "impact": "为东盟成员国AI治理与平台监管提供政策参考，可能影响区域合作议程及后续国内立法方向，但本身不产生直接合规义务"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-dc7b9d251318c842",
+    "title": "美国国家安全总统备忘录NSPM-19（白宫）",
+    "source": "www.whitehouse.gov",
+    "date": "",
+    "subCategory": "主要国家与地区",
+    "summary": "白宫发布国家安全总统备忘录NSPM-19，依据2026年6月2日第14409号行政令，要求国土安全部及CISA识别并评估“超级智能”相关系统风险，限期修复漏洞、实施控制并移除不必要的互联网暴露。",
+    "analysis": "该备忘录属美国行政分支的总统指令，具有明确的国家安全与网络防御政策部署意义，而非正式立法。其核心是将“超级智能”（SI）系统纳入联邦网络安全风险管理框架，要求识别系统、开展全面风险评估，并按风险优先级修复漏洞、实施补偿性控制、消除非必要互联网暴露。建议关注：一是“超级智能”定义与识别范围尚不明确，可能扩大至关键基础设施与联邦系统；二是90天评估时限与“操作可行”豁免条款给执行留出裁量空间；三是与第14409号行政令的CISA防御服务形成联动，可能影响对美技术合作与供应链合规。后续需跟踪配套实施指南及是否转化为约束性法规。",
+    "sourceUrl": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19",
+    "sourceUrls": [
+      "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "总统备忘录（行政指令）",
+      "issuer": "白宫（美国总统）",
+      "legalStatus": "已发布（行政政策，非正式立法）",
+      "scope": "美国联邦机构，重点为国土安全部及网络安全和基础设施安全局（CISA）所涉“超级智能”相关系统",
+      "requirements": "识别相关系统；90天内完成全面风险评估；按风险优先级修复漏洞、实施并记录适当控制措施、移除非必要的互联网暴露",
+      "change": "依据第14409号行政令，将超级智能系统纳入联邦网络安全风险管理与防御部署",
+      "impact": "可能扩大联邦系统安全评估与整改义务，影响与美方技术合作、供应链及关键基础设施相关合规安排"
+    },
+    "priority": "重点关注",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-bf4f0d938e96a617",
+    "title": "APEC项目数据库：中小企业AI采纳与负责任AI监管实践项目",
+    "source": "pdb.apec.org",
+    "date": "",
+    "subCategory": "国际组织与多边机制",
+    "summary": "APEC项目数据库页面显示，2026年第一会期多个工作组项目，包括中小企业工作组“通过AI采纳赋能中小企业：对齐AI治理”及科技创新政策伙伴关系“从原则到实践：面向APEC监管者的负责任AI最佳实践工具包与培训”，部分项目已原则批准或处于实施阶段。",
+    "analysis": "该页面为APEC项目清单，非正式法规或监管文件，仅反映多边机制下AI治理能力建设项目的立项与推进状态。建议关注“负责任AI最佳实践工具包与培训”对监管者的能力建设意义，以及中小企业AI采纳项目与AI治理对齐的导向；但项目状态（原则批准、实施中、未批准）不等同于约束性义务，需跟踪后续成果文件是否形成治理建议或标准。",
+    "sourceUrl": "https://pdb.apec.org/lists/projects/allitems.aspx",
+    "sourceUrls": [
+      "https://pdb.apec.org/lists/projects/allitems.aspx"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "项目清单/项目概念说明（非正式法规）",
+      "issuer": "APEC（亚太经合组织）相关工作组：中小企业工作组（SMEWG）、科技创新政策伙伴关系（PPSTI）",
+      "legalStatus": "项目立项与实施状态（原则批准/实施中/未批准），无法律约束力",
+      "scope": "APEC成员经济体中小企业及监管机构，涉及AI采纳、AI治理对齐、负责任AI最佳实践与培训",
+      "requirements": "页面未载明具体安全义务；项目主题涉及AI治理对齐、负责任AI最佳实践工具包与监管者培训",
+      "impact": "属能力建设与政策对话层面，暂不产生直接合规义务；若后续形成工具包或建议，可能影响成员经济体监管实践与中小企业AI合规指引"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-5c8efe99f7a4fea3",
+    "title": "美国国会研究服务处《人工智能与AI监管当前议题》报告",
+    "source": "www.congress.gov",
+    "date": "",
+    "subCategory": "主要国家与地区",
+    "summary": "美国国会研究服务处（CRS）发布报告，梳理AI可信性、安全评估、测试验证与输出标识等议题，指出联邦层面尚无AI专门立法，国会正权衡全面监管与创新、州法及外国法的关系。",
+    "analysis": "该报告属研究性政策分析，非正式法规，但反映美国联邦AI立法讨论方向：安全评估、测试验证、输出标识及监管权限分配。建议持续跟踪其后续立法动向，关注联邦与州法衔接及对外国法的借鉴或分歧，评估对跨境AI合规的潜在影响。",
+    "sourceUrl": "https://www.congress.gov/crs-product/IF13372",
+    "sourceUrls": [
+      "https://www.congress.gov/crs-product/IF13372"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "国会研究服务处研究报告（政策分析）",
+      "issuer": "美国国会研究服务处（Library of Congress）",
+      "legalStatus": "研究性报告，非立法或法规",
+      "scope": "美国联邦层面AI政策与监管议题",
+      "requirements": "报告讨论可信AI特征（问责、安全、有害偏见管理）、AI系统测试验证与输出标识、监管与治理路径等议题，未设定强制义务",
+      "change": "报告指出联邦尚无AI专门立法，国会正考虑是否及如何推进全面监管，并处理与州法、外国法的关系",
+      "impact": "为美国联邦AI立法讨论提供参考，提示未来可能在测试验证、输出标识与监管权限方面形成合规要求"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-7fa483bb6b786c56",
+    "title": "纽约州州长签署AI安全立法：识别深度伪造、提升AI模型透明度与问责",
+    "source": "www.governor.ny.gov",
+    "date": "",
+    "subCategory": "主要国家与地区",
+    "summary": "纽约州州长签署多项AI安全立法，包括要求大型前沿AI开发者向州注册并遵守透明度、安全与事件报告要求，禁止面向未成年人的不安全聊天机器人功能，将AI生成儿童性虐待材料入罪，并要求社交媒体发布心理健康警示标签。",
+    "analysis": "该组立法属美国州级AI监管的正式发布，覆盖前沿模型透明度与事件报告、未成年人保护、AI生成CSAM入罪及平台警示义务，适用对象包括大型前沿AI开发者、聊天机器人运营方与社交媒体平台。建议关注RAISE Act的注册与合规细则、事件报告时限及对跨境AI企业的合规影响；具体生效时间与罚则需以法案文本为准。",
+    "sourceUrl": "https://www.governor.ny.gov/news/ai-safety-governor-hochul-signs-legislation-help-identify-deepfakes-and-increase-transparency",
+    "sourceUrls": [
+      "https://www.governor.ny.gov/news/ai-safety-governor-hochul-signs-legislation-help-identify-deepfakes-and-increase-transparency"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "州级立法（签署发布）",
+      "issuer": "纽约州州长Kathy Hochul",
+      "legalStatus": "已签署发布",
+      "scope": "大型前沿AI开发者、AI聊天机器人运营方、社交媒体平台及AI生成儿童性虐待材料相关主体",
+      "requirements": "大型前沿AI开发者向州注册并遵守透明度、安全与事件报告要求；禁止面向未成年人的不安全聊天机器人功能（冒充人类、鼓励自残、不当对话）；将AI生成儿童性虐待材料入罪；社交媒体发布心理健康警示标签",
+      "change": "首次在州层面设立前沿AI模型透明度与安全标准，并新增AI伴侣与未成年人保护条款",
+      "impact": "前沿AI开发者需建立州注册与事件报告合规流程；聊天机器人与社交媒体平台需调整产品功能与警示标识，违规面临州级执法风险"
+    },
+    "priority": "重点关注",
+    "tags": [
+      "深度伪造"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "pap-3291c4d8beb6c7e0",
+      "pap-e826b0cece7dc188",
+      "pap-c70bb8a5e027188c"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-f944358c3c2a9133",
+    "title": "美国参议院《2026年人工智能风险管理与安全法案》（S.5576）",
+    "source": "www.congress.gov",
+    "date": "",
+    "subCategory": "主要国家与地区",
+    "summary": "美国第119届国会参议院于2026年9月29日提出的S.5576法案，拟在商务部设立永久性人工智能安全委员会，并界定规避安全对齐、访问控制及对抗性机器学习攻击等风险类型，属立法草案阶段。",
+    "analysis": "该法案目前仅为参议院提出的草案，尚未通过或生效，不构成现行法规。其核心动向是在商务部内设立永久性AI安全咨询委员会，并援引NIST可信与负责任AI出版物界定对抗性机器学习等风险，显示美国正推动AI安全治理的机构化与标准化。建议持续跟踪其审议进展、委员会职权范围及是否转化为正式立法，评估对在美AI企业安全披露与合规义务的潜在影响。",
+    "sourceUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/5576/text",
+    "sourceUrls": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/5576/text"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "法案草案（参议院提出）",
+      "issuer": "美国国会参议院",
+      "legalStatus": "立法草案，尚未通过或生效",
+      "scope": "拟在商务部设立人工智能安全委员会，并界定AI系统安全风险类型",
+      "requirements": "设立永久性人工智能安全委员会；界定规避或削弱AI安全、对齐及访问控制机制的攻击，以及对抗性机器学习攻击等风险",
+      "change": "拟新增联邦层面AI安全咨询机构，并引用NIST对抗性机器学习出版物作为风险界定依据",
+      "impact": "若通过，将影响在美AI系统的安全治理架构与风险披露要求，当前尚无直接合规义务"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-92318440219f283e",
+    "title": "纽约州总检察长在Character.AI破产案中为儿童与消费者争取关键保护",
+    "source": "ag.ny.gov",
+    "date": "",
+    "subCategory": "主要国家与地区",
+    "summary": "纽约州总检察长办公室在Character.AI破产程序中为儿童与消费者争取保护措施，并援引纽约州作为首个要求AI伴侣设置安全防护的州法律，由新设AI安全、标准、执法与透明度（ASSET）部门执行，要求AI伴侣企业采取合理步骤识别并回应自杀或自伤表达。",
+    "analysis": "该披露显示纽约州正通过破产程序与既有AI伴侣安全法双轨推进执法，ASSET部门的设立强化了监管执行能力。建议关注其“合理步骤”义务的具体认定标准、对未成年人保护与自伤风险识别的技术合规要求，以及破产重组中消费者权益保障条款的可复制性；同时留意该州立法与执法实践对其他司法辖区的示范效应。",
+    "sourceUrl": "https://ag.ny.gov/press-release/2026/attorney-general-james-secures-critical-protections-children-and-consumers",
+    "sourceUrls": [
+      "https://ag.ny.gov/press-release/2026/attorney-general-james-secures-critical-protections-children-and-consumers"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "执法与破产程序中的保护措施披露",
+      "issuer": "纽约州总检察长办公室",
+      "legalStatus": "执法行动及既有州法适用",
+      "scope": "在纽约州运营的AI伴侣企业及Character.AI破产程序相关消费者与儿童",
+      "requirements": "AI伴侣企业须采取合理步骤识别并回应自杀念头或自伤表达；破产程序中保障儿童与消费者权益",
+      "change": "纽约州为首个要求AI伴侣设置安全防护的州，并新设ASSET部门负责执行",
+      "impact": "AI伴侣类产品在纽约州面临更明确的未成年人保护与风险响应合规义务，破产重组亦需纳入消费者保护条款"
+    },
+    "priority": "重点关注",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-0155622ea5d2a2b1",
+    "title": "AI時代の規制改革と行政の担い手の改革について（意見書要点）",
+    "source": "www8.cao.go.jp",
+    "date": "",
+    "subCategory": "主要国家与地区",
+    "summary": "日本政府規制改革会議に提出された意見書の要点で、AIトランスフォーメーションを前提に、規制の書き方・運用の見直し、産業戦略・標準認証との一体化、汎用AIを含む事業者への適用明確化、公務員制度・行政組織の能力強化を提言する。",
+    "analysis": "该文件为向日本政府规制改革会议提交的意见书要点，属政策建议而非正式法规，不具约束力。其核心主张是：AI治理不应以单纯自由化或风险零容忍为目标，而应按业务性质、风险与影响分级施策，推动性能规定化、明确AI辅助与替代的合规边界，并强化执行与行政能力。对合规的启示是：企业应关注日本后续将“仅以人为前提”的规制逐项检视、AI服务合规分水岭的明确化，以及标准认证与产业战略联动带来的准入与认证要求变化；同时需留意对国内外通用AI提供者的适用明确化趋势。建议持续跟踪该意见是否被采纳并转化为正式制度。",
+    "sourceUrl": "https://www8.cao.go.jp/kisei-kaikaku/kisei/meeting/committee/261218/261218general_ref03.pdf",
+    "sourceUrls": [
+      "https://www8.cao.go.jp/kisei-kaikaku/kisei/meeting/committee/261218/261218general_ref03.pdf"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "意见书要点（政策建议，非正式法规）",
+      "issuer": "渥美坂井法律事务所・外国法共同事业 原型政策研究所（提交至日本政府规制改革会议）",
+      "legalStatus": "政策建议/意见书，无法律约束力",
+      "scope": "日本政府规制改革方向，涉及AI辅助与替代人工的规制检视、国内外含通用AI的事业者适用、公务员制度与行政组织",
+      "requirements": "按业务性质、风险与影响分级施策；检视仅以人为前提的规制，明确AI辅助与替代的合规分水岭及所要求水准；推进性能规定化与期待水准明确化；一体化推进产业战略、规制改革与标准认证；明确对国内外通用AI事业者的适用并强化执行；完善数据访问与实验环境；提升公务员制度与行政能力",
+      "change": "主张从个别规制改革转向法体系改革，从风险零容忍转向容许一定风险的分级治理，并强调执行与行政能力建设",
+      "impact": "若被采纳，将影响日本AI相关规制的合规边界、认证与准入要求及对通用AI提供者的适用，企业需跟踪后续正式制度转化"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-60ee85bb78afd771",
+    "title": "英国Ofgem能源领域人工智能监管实验室与技术沙盒",
+    "source": "www.ofgem.gov.uk",
+    "date": "",
+    "subCategory": "主要国家与地区",
+    "summary": "英国天然气和电力市场办公室（Ofgem）介绍其AI监管实验室（AI Reg Lab）及拟议中的AI技术沙盒：前者为面向能源持牌企业的非正式讨论机制，用于对照现行指引和能源监管框架压力测试AI用例；后者尚在考虑设立，旨在受控数字环境中测试AI工具。",
+    "analysis": "该页面属于监管机构披露的监管工具与探索性安排，而非正式法规。AI Reg Lab为自愿性、非正式讨论机制，不产生强制义务；AI技术沙盒仍处于“考虑设立”阶段，尚未形成正式规则。建议持续跟踪其是否转化为正式监管指引或沙盒准入条件，关注对能源持牌企业AI使用风险评估、客户保护及监管合规预期的影响。",
+    "sourceUrl": "https://www.ofgem.gov.uk/energy-policy-and-regulation/policy-and-regulatory-programmes/artificial-intelligence-ai-within-energy-sector",
+    "sourceUrls": [
+      "https://www.ofgem.gov.uk/energy-policy-and-regulation/policy-and-regulatory-programmes/artificial-intelligence-ai-within-energy-sector"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "监管机构网页披露（非正式监管工具介绍）",
+      "issuer": "英国天然气和电力市场办公室（Ofgem）",
+      "legalStatus": "非正式讨论机制；技术沙盒处于考虑设立阶段，尚未形成正式规则",
+      "scope": "能源持牌企业（AI Reg Lab提交对象）；拟议技术沙盒面向能源行业企业",
+      "requirements": "AI Reg Lab参与者可对照现行指引及更广泛能源监管框架压力测试假设或真实AI用例，评估潜在风险与影响，并与独立专家小组讨论监管含义；技术沙盒拟提供安全受控数字空间测试AI工具",
+      "impact": "目前不构成强制合规义务；若技术沙盒落地，可能影响能源企业AI测试准入、风险评估与客户保护方面的监管预期"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-3c44bef4a2289b95",
+    "title": "日本政府AI专家会议资料：以可信AI驱动全社会AX的具体路径（含AI·数字改革原则草案）",
+    "source": "www8.cao.go.jp",
+    "date": "",
+    "subCategory": "我国国家战略",
+    "summary": "日本内阁府AI专家会议第9次会议资料，提出2030年前AX社会实装路线（AI利用至产业行政变革），并附AI·数字改革原则草案，强调AI前提再设计、人类主导与责任归属、可信AI担保及AI法修订、指南改订、AISI技术评估强化等。",
+    "analysis": "该资料为专家会议讨论材料，非正式法规，但反映日本政府AI治理与战略部署方向：以“AI·数字改革原则”为政府共通改革指针，推动规制制度、组织业务与基础设施的AI化重构，同时以人类主导、责任归属、事后可验证性及可信AI担保为安全底线。建议持续跟踪AI法修订、指南改订与AISI评估能力建设的正式落地文件，关注其对政府及公共部门AI部署的合规要求与责任分配影响。",
+    "sourceUrl": "https://www8.cao.go.jp/cstp////ai/ai_expert_panel/9kai/shiryo1_1.pdf",
+    "sourceUrls": [
+      "https://www8.cao.go.jp/cstp////ai/ai_expert_panel/9kai/shiryo1_1.pdf"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "专家会议讨论资料（含改革原则草案）",
+      "issuer": "日本内阁府（AI专家会议）",
+      "legalStatus": "草案/讨论阶段，非正式法规",
+      "scope": "日本政府AI·数字改革及AX社会实装相关规制、制度、组织与业务",
+      "requirements": "AI前提再设计；人类主导与最终判断责任；防止责任空白并确保事后可验证性；可信AI担保（AI法修订、指南改订、AISI技术评估强化）；AI安全连携基盘与网络安全推进",
+      "change": "提出政府共通“AI·数字改革原则”草案，作为AX结构改革指针，尚待正式确定",
+      "impact": "若正式化，将影响日本政府及公共部门AI部署的规制制度、责任归属与可信性要求"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-3f94278774af30f0",
+    "title": "英国政府发布《非法AI生成危害进展报告》（依据《2026年犯罪与警务法》第249条）",
+    "source": "assets.publishing.service.gov.uk",
+    "date": "",
+    "subCategory": "主要国家与地区",
+    "summary": "英国政府依据《2026年犯罪与警务法》第249条发布进展报告，说明其正评估如何运用该法赋予的权力修订《2023年在线安全法》，以应对非法AI生成内容及利用AI服务实施优先犯罪的风险，并已开展政策、法律与技术分析工作。",
+    "analysis": "该报告属官方进展披露，非正式法规或执法决定。其意义在于确认英国正推进将AI生成内容纳入在线安全监管框架的立法路径，但具体义务、适用对象与生效时间尚未确定。建议持续跟踪后续修订草案与监管机构指引，评估对平台内容治理与AI服务提供者的潜在合规影响。",
+    "sourceUrl": "https://assets.publishing.service.gov.uk/media/6b16cad9b04836b2d1124075/E03743075-Un-Act_Illegal_AI-generated_content_progress_report.pdf",
+    "sourceUrls": [
+      "https://assets.publishing.service.gov.uk/media/6b16cad9b04836b2d1124075/E03743075-Un-Act_Illegal_AI-generated_content_progress_report.pdf"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "官方进展报告（政策评估阶段）",
+      "issuer": "英国政府",
+      "legalStatus": "依据《2026年犯罪与警务法》第249条授权开展的政策评估，尚未形成正式修订规则",
+      "scope": "英国境内个人面临的非法AI生成内容风险，以及利用AI服务实施或协助实施优先犯罪的行为",
+      "requirements": "报告仅说明正在评估如何通过《2023年在线安全法》监管框架缓解非法AI风险，未列明具体安全义务",
+      "change": "《2026年犯罪与警务法》新增权力，允许政府修订《2023年在线安全法》以覆盖非法AI生成内容；具体修订内容尚未确定",
+      "impact": "若后续修订落地，可能扩大在线安全监管对AI生成内容及AI服务的覆盖范围，平台与AI服务提供者需关注新增合规义务"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-4b8f0f76145b1111",
+    "title": "英国AISI发布AI安全最佳实践初稿，推动全球AI安全对话",
+    "source": "www.gov.uk",
+    "date": "",
+    "subCategory": "主要国家与地区",
+    "summary": "英国AI安全研究所（AISI）发布三份文件，提出AI开发者可采取的实际防护措施初稿，围绕可发现并干预AI失控、透明披露开发速度与风险、独立专家核查等原则，旨在为G20峰会前推动政府与产业就共同AI标准展开对话。文件明确不具约束力，不产生新法律义务。",
+    "analysis": "该文件属非约束性最佳实践初稿，而非正式法规，对开发者无强制合规义务，但可能成为后续国际标准与国内监管的参考基线。建议关注其三项原则（可干预性、透明度与事件报告、独立核查）是否被纳入未来立法或采购要求；企业可将其作为自愿性治理框架预研，但不宜据此认定已产生合规义务。",
+    "sourceUrl": "https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice",
+    "sourceUrls": [
+      "https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "最佳实践初稿（非约束性文件）",
+      "issuer": "英国AI安全研究所（AISI）",
+      "legalStatus": "非约束性，不产生新法律义务",
+      "scope": "AI开发者，包括Anthropic、Google DeepMind、Meta、OpenAI等参与企业",
+      "requirements": "确保AI按预期运行且可发现异常并干预；向政府与公众披露风险、开发者公开所知并快速报告事件；独立专家可核查风险管理；公众信任AI为善用",
+      "change": "首次以初稿形式提出AI实际防护措施，供政府与产业讨论共同标准",
+      "impact": "无强制合规义务，但可能影响后续国际标准与监管方向，企业宜作自愿性治理参考"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-0183045e96a48597",
+    "title": "英国地方政府协会AI评估工具包第四阶段：安全交付AI",
+    "source": "www.local.gov.uk",
+    "date": "",
+    "subCategory": "主要国家与地区",
+    "summary": "英国地方政府协会发布AI评估工具包第四阶段指南，面向地方议会，提出试点与分阶段推广、明确问责与升级路径、管理不准确输出与偏见等风险，并强调人类监督与持续监测，要求以证据证明收益后再扩大部署。",
+    "analysis": "该文件属于面向地方政府的实施性指导，而非正式法规，无强制约束力。其治理意义在于将人类监督、问责机制、风险分级与持续监测嵌入AI部署全流程，可作为地方公共部门AI安全治理的参考框架。建议关注其与英国中央层面AI监管要求的衔接，以及地方议会据此形成的采购与部署实践。",
+    "sourceUrl": "https://www.local.gov.uk/our-support/cyber-digital-and-technology/ai-evaluation-toolkit/stage-4-delivering-ai-safely",
+    "sourceUrls": [
+      "https://www.local.gov.uk/our-support/cyber-digital-and-technology/ai-evaluation-toolkit/stage-4-delivering-ai-safely"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "实施指南/工具包",
+      "issuer": "英国地方政府协会（Local Government Association）",
+      "legalStatus": "非强制性指导文件",
+      "scope": "英国地方议会及其AI应用部署",
+      "requirements": "试点与分阶段推广、明确问责与升级路径、人类监督、管理不准确输出与偏见、持续监测与定期审查",
+      "impact": "为地方公共部门AI部署提供治理参考，不产生直接法律义务，但可能影响地方议会采购与风险管理实践"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-c3a488667a98699a",
+    "title": "加快构建安全可控的人工智能发展体系（西藏自治区科学技术厅转载）",
+    "source": "sti.xizang.gov.cn",
+    "date": "",
+    "subCategory": "我国国家战略",
+    "summary": "该文为署名理论文章，提出健全人工智能全生命周期风险管理、强化安全技术支撑、落实多方主体责任、完善法规伦理标准及跨境协作等主张，属政策倡导性论述，非正式法规或官方部署文件。",
+    "analysis": "建议作为政策动向参考而非合规依据。文中关于全生命周期风险管理、高风险系统重点监测与留痕审计、分类分级监管、算法备案与数据跨境等表述，与我国现行人工智能治理方向一致，可用于研判监管趋势；但作者为地方社科院学者，发布渠道为科技厅网站转载，不具规范效力，具体义务应以正式法规为准。",
+    "sourceUrl": "https://sti.xizang.gov.cn/xwdt/kjdt/202612/t20261201_571380.html",
+    "sourceUrls": [
+      "https://sti.xizang.gov.cn/xwdt/kjdt/202612/t20261201_571380.html"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "署名理论文章（网站转载）",
+      "issuer": "作者为广西社会科学院党组书记、院长；转载方为西藏自治区科学技术厅",
+      "legalStatus": "非规范性文件，属政策倡导性论述",
+      "scope": "人工智能研发、训练、部署、运行、退役全生命周期及相关主体",
+      "requirements": "健全全生命周期风险管理制度，加强安全监测、风险预警与应急响应；强化隐私保护、模型稳健性、内容识别溯源等技术攻关；落实政府监管、企业负责、行业自律、社会监督责任体系；完善分类分级、安全评估、算法备案等制度",
+      "impact": "不产生直接合规义务，可作为理解监管方向与政策语境的参考"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-897703f89f988d62",
+    "title": "智能体安全治理：关口前移与主动设防",
+    "source": "www.szzg.gov.cn",
+    "date": "",
+    "subCategory": "国内法规与监管",
+    "summary": "文章围绕智能体安全治理展开，提及国家网信办、国家发展改革委、工业和信息化部联合印发《智能体规范应用与创新发展实施意见》，将“安全可控”列为首要原则，并提出源头准入、过程管控、责任闭环等治理思路。",
+    "analysis": "该文属评论性解读，非正式法规文本。其价值在于提示《智能体规范应用与创新发展实施意见》已发布，并概括“安全可控”原则及可信评估、监测预警、溯源追责等方向。建议以官方原文核实文件性质、发布主体、生效时间及具体义务，不宜将文中建议性表述视为现行强制要求。",
+    "sourceUrl": "https://www.szzg.gov.cn/2026/xwzx/szkx/202612/t20261215_5403750.htm",
+    "sourceUrls": [
+      "https://www.szzg.gov.cn/2026/xwzx/szkx/202612/t20261215_5403750.htm"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "政策文件（据文中提及，待核实）",
+      "issuer": "国家网信办、国家发展改革委、工业和信息化部（据文中提及）",
+      "legalStatus": "已印发（据文中提及，待核实）",
+      "scope": "智能体研发部署与应用场景（据文中概括）",
+      "requirements": "安全可控为首要原则；源头可信评估准入、过程监测预警与分级管控、全链路溯源与责任闭环（文中建议性表述）",
+      "impact": "可能影响智能体在能源、交通、金融、政务等关键领域的准入评估与运行合规要求"
+    },
+    "priority": "候选情报",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "sta-c5c8d475f152415f",
+      "pap-ffcb06767b1de250",
+      "pap-b5710246553c98e6"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-2dcff41bd4ac9836",
+    "title": "专家解读｜加强网络空间法治建设 依法更好保障网络安全",
+    "source": "www.jiangmen.gov.cn",
+    "date": "",
+    "subCategory": "国内法规与监管",
+    "summary": "该文为地方网站转载的专家解读，介绍修改后《网络安全法》第二十条首次在法律层面设立促进人工智能健康发展专条，明确支持算法、数据、算力等基础建设，并要求完善伦理规范、加强风险监测评估和安全监管，同时梳理现行AI规章与执法实践。",
+    "analysis": "分析建议：该文本属专家解读而非正式法规原文，但所引《网络安全法》第二十条修改内容具有明确治理意义，可作为跟踪我国AI安全监管法律依据的参考。建议以全国人大或官方发布的修改决定原文核实条款、生效时间与法律状态，并关注其与算法推荐、深度合成、生成式AI等既有规章的衔接，评估对AI服务提供者的合规义务影响。",
+    "sourceUrl": "https://www.jiangmen.gov.cn/jmgxj/gkmlpt/content/3/3598/post_3598033.html",
+    "sourceUrls": [
+      "https://www.jiangmen.gov.cn/jmgxj/gkmlpt/content/3/3598/post_3598033.html"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "专家解读文章（引述修改后《网络安全法》条款）",
+      "legalStatus": "解读性文章，非正式法规文本",
+      "scope": "人工智能技术研发与应用相关主体；网络运营者",
+      "requirements": "完善人工智能伦理规范，加强风险监测评估和安全监管；支持算法、训练数据、算力等基础设施建设",
+      "change": "修改后《网络安全法》第二十条首次在法律层面设立促进人工智能健康发展专条",
+      "impact": "为AI安全监管提供上位法依据，需与算法推荐、深度合成、生成式AI等规章衔接，影响AI服务提供者合规义务"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-df8cadafad986997",
+    "title": "全国人大常委会批准《关于成立世界人工智能合作组织的协定》",
+    "source": "www.szzg.gov.cn",
+    "date": "",
+    "subCategory": "国际组织与多边机制",
+    "summary": "全国人大常委会第二十五次会议决定批准《关于成立世界人工智能合作组织的协定》，文章指出人工智能全球治理面临法域冲突，需完善软硬法规范体系、推动安全监管国际执法司法协作与互认。",
+    "analysis": "该文属评论性报道，核心事实为全国人大常委会批准成立世界人工智能合作组织的协定，具有多边机制与战略部署意义。建议关注协定正式文本、组织职能与成员范围，评估其对我国参与全球AI治理规则制定、跨境数据与算法监管协作的影响；文中关于软硬法结合、风险分级、执法司法互认等表述为作者观点，不宜视为已生效规则。",
+    "sourceUrl": "https://www.szzg.gov.cn/2026/xwzx/szkx/202612/t20261210_5402096.htm",
+    "sourceUrls": [
+      "https://www.szzg.gov.cn/2026/xwzx/szkx/202612/t20261210_5402096.htm"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "全国人大常委会批准决定（多边协定）",
+      "issuer": "第十四届全国人民代表大会常务委员会",
+      "legalStatus": "已批准（协定具体生效时间未披露）",
+      "scope": "世界人工智能合作组织成员及相关人工智能治理合作事项",
+      "requirements": "推动人工智能全球治理法治化，完善软法与硬法规范体系，加强安全监管国际执法司法协作及数据合规证据、产品安全评估、算法审计报告互认（文中为倡议性表述）",
+      "impact": "为我国参与人工智能全球治理规则制定提供多边机制平台，可能影响跨境数据、算法监管协作与合规互认安排"
+    },
+    "priority": "重点关注",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-cf9f81e943a76705",
+    "title": "王毅宣布世界人工智能合作组织正式投入实体化运行",
+    "source": "www.mfa.gov.cn",
+    "date": "",
+    "subCategory": "国际组织与多边机制",
+    "summary": "2026年12月19日，外交部长王毅在上海出席世界人工智能合作组织理事会全体会议，宣布该组织正式投入实体化运行，并提出与联合国治理进程相辅相成、共建开源生态、强化技术监测与风险预警、加强能力建设等四点建议。",
+    "analysis": "该表态属于国际组织与多边机制层面的战略部署信息，而非具有约束力的法规文本。其治理意义在于：一是明确该组织与联合国框架内人工智能治理进程的互补关系，支持形成联合国主导、各方协商一致的规则体系；二是将“安全可控”列为组织运行支柱，提出技术监测、风险预警、应急响应及政策框架与技术护栏等方向性要求，但尚未披露具体义务、标准或时间表。建议持续跟踪该组织后续章程、理事会决议及是否形成可执行的安全规范，评估其对我国参与全球人工智能治理话语权及企业跨境合规的潜在影响。",
+    "sourceUrl": "https://www.mfa.gov.cn/web/wjb_673085/zzjg_673183/xws_674681/xgxw_674683/202612/t20261219_12082981.shtml",
+    "sourceUrls": [
+      "https://www.mfa.gov.cn/web/wjb_673085/zzjg_673183/xws_674681/xgxw_674683/202612/t20261219_12082981.shtml"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "官方表态/战略部署信息",
+      "issuer": "中华人民共和国外交部（外交部长王毅）",
+      "legalStatus": "组织实体化运行启动，非正式法规",
+      "scope": "世界人工智能合作组织成员国及全球人工智能治理合作",
+      "requirements": "与联合国框架内人工智能治理进程相辅相成；加强技术监测、风险预警、应急响应，构筑人工智能安全政策框架和技术护栏；共建开源生态；加强能力建设与技术普惠",
+      "change": "世界人工智能合作组织由筹建转入实体化运行阶段",
+      "impact": "为全球人工智能安全治理提供多边合作平台，具体合规义务尚待后续规则明确"
+    },
+    "priority": "重点关注",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-c2f83ec6b41ad26c",
+    "title": "中国外交部关于人工智能全球治理与安全可控的立场阐述",
+    "source": "www.mfa.gov.cn",
+    "date": "",
+    "subCategory": "国际组织与多边机制",
+    "summary": "中国外交部就人工智能全球治理提出四点主张，强调开放共赢、风险意识与安全可控、文明互鉴及团结协作，主张世界人工智能合作组织与联合国治理进程相互促进，反对以人工智能制造“硅幕”，支持形成联合国主导的共识性规则体系。",
+    "analysis": "该文本属官方外交政策表态，非正式法规或具有约束力的监管文件，但释放了我国在人工智能安全治理上的战略取向：强调技术监测、风险预警与应急响应，推动政策框架与技术护栏建设，反对无节制发展与竞争。建议将其作为我国参与多边人工智能治理的立场参考，关注后续是否转化为具体国际规则或国内监管要求；不宜据此认定具体合规义务。",
+    "sourceUrl": "https://www.mfa.gov.cn/eng/wjb/wjbz/jh/202612/t20261219_12082985.html",
+    "sourceUrls": [
+      "https://www.mfa.gov.cn/eng/wjb/wjbz/jh/202612/t20261219_12082985.html"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "官方政策表态（外交部负责人讲话）",
+      "issuer": "中华人民共和国外交部",
+      "legalStatus": "政策立场阐述，非正式法规",
+      "scope": "人工智能全球治理与国际合作，涉及世界人工智能合作组织及联合国治理进程",
+      "requirements": "加强技术监测、风险预警与应急响应，共同建立人工智能安全政策框架与技术护栏，避免无节制发展和竞争；反对将人工智能作为制造“硅幕”的工具",
+      "impact": "为我国参与人工智能多边治理提供立场依据，提示企业关注后续国际规则与国内监管衔接，但当前不产生直接合规义务"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-2d0c8699845282a6",
+    "title": "王毅在世界人工智能合作组织理事会首次全体会议上的致辞",
+    "source": "www.mfa.gov.cn",
+    "date": "",
+    "subCategory": "国际组织与多边机制",
+    "summary": "2026年12月19日，外交部长王毅在上海世界人工智能合作组织理事会首次全体会议上致辞，阐述中方人工智能治理主张，强调安全可控、技术监测、风险预警与应急响应，并呼吁共建全球治理框架。",
+    "analysis": "该致辞属官方战略表态而非正式法规，反映我国推动人工智能全球治理、安全护栏与能力建设的政策取向。建议关注世界人工智能合作组织后续是否形成具约束力的安全政策框架、技术护栏标准及成员国义务，并跟踪其与联合国《全球数字契约》等机制的衔接，评估对国内企业出海合规的潜在影响。",
+    "sourceUrl": "https://www.mfa.gov.cn/wjbzhd/202612/t20261219_12082971.shtml",
+    "sourceUrls": [
+      "https://www.mfa.gov.cn/wjbzhd/202612/t20261219_12082971.shtml"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "官方致辞（战略表态）",
+      "issuer": "中华人民共和国外交部（中共中央政治局委员、外交部长王毅）",
+      "legalStatus": "政策表态，非正式法规",
+      "scope": "世界人工智能合作组织成员国及全球人工智能治理参与方",
+      "requirements": "强调人工智能安全可控，加强技术监测、风险预警、应急响应，共同构筑安全政策框架和技术护栏，避免无节制发展和竞争；推动能力建设与技术普惠。",
+      "impact": "为后续国际人工智能安全规则与合作机制提供中方立场，可能影响我国企业参与国际人工智能治理及跨境合作的合规预期。"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-9c4ae0b54bec5b6e",
+    "title": "2026年12月8日外交部例行记者会：中方就人工智能安全治理与全球协同放缓研发表态",
+    "source": "www.mfa.gov.cn",
+    "date": "",
+    "subCategory": "国际组织与多边机制",
+    "summary": "外交部发言人毛宁回应Anthropic首席执行官关于全球协同放缓AI研发的言论，表示AI技术应向上向善、造福人类，需精准把握监管治理尺度、及时完善防范失控措施，并支持在联合国等多边平台就AI安全开展交流合作，推动形成广泛共识的全球治理框架。",
+    "analysis": "该表态属外交口径的政策宣示，非正式法规或监管文件，但释放了我国在AI安全治理上的立场信号：强调发展与安全并重、监管尺度精准、防范失控，并主张以联合国等多边机制推动全球治理框架。建议关注后续是否转化为具体国际倡议、双边或多边对话机制及国内配套监管措施；对出海AI企业而言，需留意全球协同放缓研发议题可能带来的合规与市场准入不确定性。",
+    "sourceUrl": "https://www.mfa.gov.cn/fyrbt_673021/202612/t20261208_12075139.shtml",
+    "sourceUrls": [
+      "https://www.mfa.gov.cn/fyrbt_673021/202612/t20261208_12075139.shtml"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "外交部例行记者会表态（非正式法规）",
+      "issuer": "中华人民共和国外交部",
+      "legalStatus": "政策表态，非法律或政策文件",
+      "scope": "人工智能技术发展与全球安全治理议题",
+      "requirements": "坚持向上向善、造福人类方向；精准把握监管治理尺度；及时完善防范失控措施；支持在联合国等多边平台开展AI安全交流合作",
+      "impact": "释放我国AI安全治理与多边合作立场信号，可能影响后续国际治理框架谈判及企业跨境合规预期"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-04e96464ab07d685",
+    "title": "王毅谈人工智能全球治理的中方理念主张和具体行动",
+    "source": "www.mfa.gov.cn",
+    "date": "",
+    "subCategory": "国际组织与多边机制",
+    "summary": "2026年12月19日，外交部长王毅在上海世界人工智能合作组织理事会全体会议上阐述中方人工智能全球治理理念，强调以人为本、安全可靠、受控于人，并介绍落实《全球人工智能治理倡议》、能力建设普惠计划及多边合作机制等具体行动。",
+    "analysis": "该表态属官方外交政策宣示，非正式法规，但体现我国人工智能全球治理战略部署与多边机制建设方向。建议关注世界人工智能合作组织作为首个政府间国际组织的治理职能、成员构成及后续规则制定动向，评估其对我国企业参与国际人工智能合作、能力建设与安全治理话语权的影响；同时跟踪《全球人工智能治理倡议》及能力建设普惠计划的落地进展。",
+    "sourceUrl": "https://www.mfa.gov.cn/web/wjb_673085/zzjg_673183/xws_674681/xgxw_674683/202612/t20261219_12082979.shtml",
+    "sourceUrls": [
+      "https://www.mfa.gov.cn/web/wjb_673085/zzjg_673183/xws_674681/xgxw_674683/202612/t20261219_12082979.shtml"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "官方表态/政策宣示",
+      "issuer": "中华人民共和国外交部",
+      "legalStatus": "政策宣示（非正式法规）",
+      "scope": "人工智能全球治理与国际合作，面向各国政府及国际社会",
+      "requirements": "主张人工智能以人为本、向上向善、普惠包容、安全可靠，坚持人的主导性，使人工智能受控于人、造福于人；呼吁各国团结合作应对伴生风险",
+      "change": "推动成立世界人工智能合作组织（首个政府间国际组织），首倡“人工智能＋”国际合作，深化多边治理机制建设",
+      "impact": "为我国参与全球人工智能治理规则制定提供战略指引，影响企业国际合作的合规环境与话语权布局"
+    },
+    "priority": "重点关注",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-9a4a2d45984d5a8e",
+    "title": "关口前移主动设防确保智能体安全",
+    "source": "www.news.cn",
+    "date": "",
+    "subCategory": "国内法规与监管",
+    "summary": "新华网评论文章指出，国家网信办、国家发展改革委、工业和信息化部已联合印发《智能体规范应用与创新发展实施意见》，将“安全可控”列为智能体发展首要原则，并提出源头准入、过程管控、责任闭环等治理思路。",
+    "analysis": "该文属媒体评论而非法规原文，但披露了《智能体规范应用与创新发展实施意见》的发布主体与“安全可控”首要原则，具有政策信号价值。建议核实该意见的正式文本、发布状态与生效时间，并关注其对智能体研发部署、关键领域准入评估、运行监测与日志留存等义务的具体规定，评估对能源、交通、金融等场景的合规影响。",
+    "sourceUrl": "https://www.news.cn/tech/20261215/4d0ec4945123431db4238fa80b83b95d/c.html",
+    "sourceUrls": [
+      "https://www.news.cn/tech/20261215/4d0ec4945123431db4238fa80b83b95d/c.html"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "媒体评论文章（非正式法规）",
+      "issuer": "新华网（作者王嘉珏、乐为）",
+      "legalStatus": "评论性文章，非法律或政策文本",
+      "scope": "智能体研发部署及能源、交通、金融、政务等应用场景",
+      "requirements": "文中提出源头准入（算法、数据、结果可信评估）、过程管控（监测预警、分级权限与应急机制）、责任闭环（日志留存、全链路溯源）等建议",
+      "impact": "提示智能体安全治理将强化事前准入与全过程管控，相关企业需关注可信评估、运行监测与可追溯义务"
+    },
+    "priority": "候选情报",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "sta-c5c8d475f152415f",
+      "pap-ffcb06767b1de250",
+      "pap-b5710246553c98e6"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-e8268616404f9f6d",
+    "title": "学习进行时丨习近平主席指引智能技术发展“以人为本、向上向善”",
+    "source": "www.news.cn",
+    "date": "",
+    "subCategory": "我国国家战略",
+    "summary": "新华网梳理习近平主席2023年以来关于人工智能治理的重要论述，包括《全球人工智能治理倡议》、2026世界人工智能大会四点意见及金砖会晤表态，强调以人为本、智能向善、安全可控与全球治理框架。",
+    "analysis": "该文为官方媒体对领导人论述的综述性报道，非正式法规或政策文件，但集中呈现我国人工智能治理的价值取向与战略主张，包括安全可控、人类控制、弥合数智鸿沟、完善全球治理等。建议作为我国国家战略与全球治理立场的背景材料跟踪，关注后续是否转化为具体政策文件或国际倡议；不宜将其直接视为具有约束力的监管规则。",
+    "sourceUrl": "https://www.news.cn/20261218/da8fbf20bca247a58502be703ef008e5/c.html",
+    "sourceUrls": [
+      "https://www.news.cn/20261218/da8fbf20bca247a58502be703ef008e5/c.html"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "官方媒体综述报道（非规范性文件）",
+      "issuer": "新华网（引述习近平主席相关论述）",
+      "legalStatus": "战略主张与政策理念，非正式法规",
+      "scope": "全球人工智能治理及我国人工智能发展方向",
+      "requirements": "坚持以人为本、智能向善；强化风险意识、确保安全可控；确保人工智能始终处于人类控制之下、成为可信工具；在联合国框架内加强规则治理；帮助全球南方国家加强技术能力建设",
+      "change": "延续并丰富《全球人工智能治理倡议》及历次重要场合论述，2026年提出构建公正合理的全球人工智能治理体系四点意见",
+      "impact": "为国内人工智能安全治理与合规方向提供价值指引，对后续监管政策与国际合作议程具有导向意义，但本身不产生直接合规义务"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-1b6816c4991c3662",
+    "title": "综述丨模型迭代注重效能 应用治理同步推进——11月全球AI发展盘点",
+    "source": "www.news.cn",
+    "date": "",
+    "subCategory": "国际组织与多边机制",
+    "summary": "新华网11月全球AI发展盘点：法国专家委员会建议对生成式AI加强监管，包括限制奉承迎合机制、上市前跨学科风险评估；联合国秘书长呼吁建立AI风险管理多边框架；中国联合多国编制生成式AI风险应对指南国际标准提案；同时披露黑客利用开源AI工具攻击事件。",
+    "analysis": "该文为媒体综述，非正式法规文本，但披露多项具治理意义的动向：法国专家委员会报告属建议性文件，尚未形成立法；联合国秘书长表态属多边机制倡议；中国牵头国际标准提案处于编制阶段，均需跟踪后续正式发布与生效。建议关注法国报告是否转化为监管规则、国际标准提案的立项与表决进展，以及AI工具被用于网络攻击的执法与合规应对。",
+    "sourceUrl": "https://www.news.cn/tech/20261201/179334d1613e4a7d9b8e41ae79d625ac/c.html",
+    "sourceUrls": [
+      "https://www.news.cn/tech/20261201/179334d1613e4a7d9b8e41ae79d625ac/c.html"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "媒体综述报道（非正式法规）",
+      "issuer": "新华网",
+      "legalStatus": "建议性报告与倡议阶段，未形成生效规则",
+      "scope": "生成式人工智能系统及其开发者、部署者；全球AI风险管理多边框架",
+      "requirements": "法国专家委员会建议限制奉承迎合机制、开展上市前跨学科风险评估、加强教育；联合国呼吁建立可信独立监督机制支持的多边风险管理框架；中国联合多国编制生成式AI系统风险应对指南国际标准提案",
+      "change": "属新提出的建议与标准提案，尚无相对既有规则的正式修订或废止",
+      "impact": "若相关建议转化为监管规则或国际标准，将影响生成式AI上市前评估、认知与心理健康风险防控及跨境合规安排"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-d0c3056ef5d95d6d",
+    "title": "欧盟人工智能政策与《人工智能法案》实施概览",
+    "source": "digital-strategy.ec.europa.eu",
+    "date": "",
+    "subCategory": "主要国家与地区",
+    "summary": "欧盟委员会数字战略页面介绍欧盟人工智能政策：以风险分级方式推进《人工智能法案》，兼顾创新与可信；2024年6月设立人工智能办公室，负责法案实施与执法并推动国际合作。",
+    "analysis": "该页面为欧盟委员会官方政策介绍，非新法规文本，但明确《人工智能法案》采用风险分级路径，并披露人工智能办公室于2024年6月设立、承担实施与执法职能。建议将其作为欧盟AI监管框架的权威背景材料，重点跟踪AI办公室后续执法细则、成员国协同机制及对高风险系统提供者的合规要求；页面未载明法案生效日期与具体义务条款，不宜据此认定具体合规时点。",
+    "sourceUrl": "https://digital-strategy.ec.europa.eu/en/policies/artificial-intelligence",
+    "sourceUrls": [
+      "https://digital-strategy.ec.europa.eu/en/policies/artificial-intelligence"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "官方政策介绍页面",
+      "issuer": "欧盟委员会",
+      "legalStatus": "政策介绍（非法规文本）",
+      "scope": "欧盟人工智能政策及《人工智能法案》适用对象",
+      "requirements": "以风险分级方式确保AI系统安全可信，兼顾创新与采用",
+      "impact": "提示欧盟AI监管以风险分级为核心，AI办公室负责实施与执法，相关企业需关注后续细则"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-d00af605a4812930",
+    "title": "英国AI安全研究所技术入门：前沿AI系统的可监测性",
+    "source": "www.aisi.gov.uk",
+    "date": "",
+    "subCategory": "主要国家与地区",
+    "summary": "英国AI安全研究所发布技术入门文章，阐述监测前沿AI系统对防范错误、幻觉、劫持与提示注入等风险的作用，并梳理六类监测方法及其局限，强调监测日志对改进安全协议的价值。",
+    "analysis": "该文属技术性说明而非法规或监管文件，无强制义务，但反映英国AISI对前沿模型可监测性的政策关注，可作为监测能力建设与评估框架的参考。建议关注其后续是否转化为评估标准或监管要求，并跟踪六类监测方法的适用边界与失效风险。",
+    "sourceUrl": "https://www.aisi.gov.uk/blog/technical-primer-the-monitorability-of-frontier-ai-systems",
+    "sourceUrls": [
+      "https://www.aisi.gov.uk/blog/technical-primer-the-monitorability-of-frontier-ai-systems"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "技术入门文章（非法规）",
+      "issuer": "英国AI安全研究所（AISI）",
+      "legalStatus": "技术说明，无法律约束力",
+      "scope": "前沿AI系统的监测方法与局限",
+      "impact": "为前沿模型监测能力建设与安全评估提供技术参考，暂无直接合规义务"
+    },
+    "priority": "候选情报",
+    "tags": [
+      "提示注入"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "sta-c5c8d475f152415f",
+      "pap-b96a51a54735ee41",
+      "pap-b5710246553c98e6"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-c757e4e5fca4ac9c",
+    "title": "英国AI安全研究所（AISI）关于AI系统影响人类能力的研究披露",
+    "source": "www.aisi.gov.uk",
+    "date": "",
+    "subCategory": "主要国家与地区",
+    "summary": "英国AI安全研究所（AISI）人类影响团队发布研究博客，披露AI被用于构建虚假身份渗透西方企业IT岗位、极端组织利用AI扩大招募等案例，并指出开放权重模型可被提升至具有显著影响能力，强调需以实证证据支撑防护措施设计。",
+    "analysis": "该内容为AISI研究团队的能力评估披露，非正式法规或监管文件，但具有治理参考价值：其揭示的AI影响能力（虚假身份、招募放大、开放权重模型能力提升）可作为风险评估与防护设计的证据基础。建议关注其后续实证结论，评估对模型开发者安全评估义务、开放权重模型发布管控及政府风险监测机制的潜在影响；不宜将其视为具有约束力的合规要求。",
+    "sourceUrl": "https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people",
+    "sourceUrls": [
+      "https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "研究机构博客/能力评估披露",
+      "issuer": "英国AI安全研究所（AISI）人类影响团队",
+      "legalStatus": "非法规性研究披露",
+      "scope": "前沿AI模型及开放权重模型的人类影响能力",
+      "impact": "为开发者与政府评估AI影响风险、设计防护措施提供实证参考，暂无直接合规义务"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-7a87c3fcc97a3ec7",
+    "title": "科技部发布《智能机器人研发伦理指引》 明确人类监督与脆弱群体保护底线",
+    "source": "www.beijing.gov.cn",
+    "date": "",
+    "subCategory": "我国国家战略",
+    "summary": "科技部11月30日发布《智能机器人研发伦理指引》，明确以人为本、人类监督、隐私保护等底线要求，强调系统须处于人类有效监督、授权与可中止控制之下，并对儿童、老年人、残疾人等脆弱群体提出专项风险评估与保护性设计。报道同时指出，伦理要求落地仍依赖工程能力建设。",
+    "analysis": "该《指引》属科技部发布的伦理规范类文件，非强制性法规，但为智能机器人研发划定了治理底线，具有战略引导意义。核心义务包括：人类主导与可中止控制、人工干预与控制权切换机制、脆弱群体专项风险评估、防范过度依赖与情感操控。合规影响在于：企业需将伦理要求嵌入产品设计底层，建立分层安全规范与急停/控制权交接机制，并针对陪伴类产品审慎设计交互动作。建议关注后续是否配套标准、检测认证或监管细则，以及地方执法与事故追责中对该指引的引用情况。",
+    "sourceUrl": "https://www.beijing.gov.cn/fuwu/lqfw/gggs/202612/t20261216_4995293.html",
+    "sourceUrls": [
+      "https://www.beijing.gov.cn/fuwu/lqfw/gggs/202612/t20261216_4995293.html"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "伦理指引（规范性文件）",
+      "issuer": "科学技术部",
+      "legalStatus": "已发布",
+      "scope": "智能机器人研发活动，重点涉及面向儿童、老年人、残疾人等脆弱群体的产品",
+      "requirements": "坚持人类主导，确保系统处于人类有效监督、授权与可中止控制之下；建立人工干预与控制权切换机制，支持必要时暂停、调整或终止；落实以人为本、隐私保护；对脆弱群体开展专项风险评估与保护性设计，防范过度依赖、情感操控与不当诱导",
+      "change": "首次以专门伦理指引形式明确智能机器人研发的人类监督与脆弱群体保护底线要求",
+      "impact": "研发企业需将伦理要求嵌入产品设计底层，建立分层安全规范与急停/控制权交接机制，陪伴类产品需审慎设计交互动作；指引本身非强制法规，落地依赖工程能力与后续配套标准"
+    },
+    "priority": "重点关注",
+    "tags": [
+      "隐私保护"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "sta-c5c8d475f152415f",
+      "sta-ae69b03931b73b0e",
+      "thr-11b3fe56d04ec796"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-a54ae9d2f7c79f6a",
+    "title": "《求是》杂志发表习近平总书记重要文章《使互联网成为思想引领、道德培育、文化传承的重要阵地》",
+    "source": "www.beijing.gov.cn",
+    "date": "",
+    "subCategory": "我国国家战略",
+    "summary": "文章提出综合运用教育、行政、法治等手段推进网络生态治理，推动行政监管与行业自律衔接，加快重点领域立法并统筹立法执法司法普法；强调打击网络乱象，完善分级分类的新技术新应用安全监管机制，整治技术滥用误用，筑牢网络安全和数据安全防线。",
+    "analysis": "该文属党中央关于网络生态治理的战略部署性论述，非具体法规，但为后续网信领域立法、执法与监管提供方向指引。建议关注三点：一是“分级分类的新技术新应用安全监管机制”可能成为人工智能等新技术监管的制度框架来源；二是“技术滥用误用”整治指向算法、生成式AI等应用场景的合规风险；三是立法、修法、废止过时规定统筹推进，预示网信法规体系将进入密集调整期。企业应提前评估新技术应用的分类分级义务与数据安全、网络安全合规要求。",
+    "sourceUrl": "https://www.beijing.gov.cn/ywdt/dzyjs/202612/t20261201_4961337.html",
+    "sourceUrls": [
+      "https://www.beijing.gov.cn/ywdt/dzyjs/202612/t20261201_4961337.html"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "党中央重要文章（战略部署性论述）",
+      "issuer": "《求是》杂志（习近平总书记署名文章）",
+      "legalStatus": "政策指导性论述，非正式法规",
+      "scope": "网络生态治理、网信领域新技术新应用（含人工智能、大数据）",
+      "requirements": "综合运用教育、行政、法治手段治理网络生态；推动行政监管与行业自律衔接；加快重点领域立法、修改现行法律法规、废止过时规定；打击网络乱象；完善分级分类的新技术新应用安全监管机制，整治技术滥用误用，筑牢网络安全和数据安全防线",
+      "impact": "为网信领域立法执法与新技术监管提供方向指引，人工智能等新技术应用面临分级分类监管与技术滥用整治的合规预期"
+    },
+    "priority": "重点关注",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-5bce5874e182a727",
+    "title": "巴西ANPD发布2027–2028监管议程：AI与安全数字环境列为优先事项",
+    "source": "www.gov.br",
+    "date": "",
+    "subCategory": "主要国家与地区",
+    "summary": "巴西国家数据保护局（ANPD）公布2027–2028监管议程，将生成式AI系统（聊天机器人、AI伴侣）中儿童与青少年互动参数、家长监护机制、平台透明度与系统性风险管理，以及个人数据用于AI训练、开发与运行的合法利益依据、敏感数据处理保障和治理要求列为优先事项。",
+    "analysis": "该议程属监管规划性文件，尚非正式法规，但预示巴西在LGPD框架下对生成式AI数据处理、未成年人保护与平台问责的监管方向。建议在巴西运营或向巴西用户提供生成式AI、社交平台服务的企业提前评估：儿童与青少年交互场景的年龄识别与默认保护、家长监护接口、AI训练数据的合法利益评估与敏感数据保障、透明度与系统性风险治理文档。需持续跟踪后续正式规则草案及生效时间，避免将议程本身视为已生效义务。",
+    "sourceUrl": "https://www.gov.br/anpd/pt-br/assuntos/noticias/ai-safe-digital-environment-among-priorities-anpd",
+    "sourceUrls": [
+      "https://www.gov.br/anpd/pt-br/assuntos/noticias/ai-safe-digital-environment-among-priorities-anpd"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "监管议程（规划性文件，非正式法规）",
+      "issuer": "巴西国家数据保护局（ANPD）",
+      "legalStatus": "规划/议程阶段，尚未形成正式生效规则",
+      "scope": "在巴西依LGPD处理个人数据的控制者与处理者，重点涉及生成式AI系统运营者、数字平台及未成年人相关服务",
+      "requirements": "拟就儿童与青少年与生成式AI（聊天机器人、AI伴侣）互动设定参数；规范家长监护机制；明确平台透明度、问责与系统性风险管理要求；规范个人数据用于生成式AI训练、开发与运行的合法利益依据、敏感数据处理保障及透明度与治理要求",
+      "change": "在既有LGPD实施框架下新增生成式AI与未成年人保护、平台系统性风险治理等监管议题，具体规则尚待后续制定",
+      "impact": "企业需预判巴西对AI训练数据合法性基础、未成年人保护与平台问责的监管趋严，提前完善合规评估与治理机制；当前不产生即时强制义务"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-0f3477190f9ad4af",
+    "title": "广州市人工智能发展促进条例（2027年1月1日施行）",
+    "source": "www.gd.gov.cn",
+    "date": "",
+    "subCategory": "国内法规与监管",
+    "summary": "广州市人大常委会公告，《广州市人工智能发展促进条例》于2026年11月27日批准，自2027年1月1日起施行。条例聚焦算力、算法、数据等要素供给，场景应用、产业保障及企业服务监管，明确产业监管与安全治理规则，并规定每年制定公布数据集建设清单。",
+    "analysis": "该条例属地方性法规，已批准并明确施行日期，非草案。其治理意义在于将安全治理规则纳入促进型立法，覆盖要素供给、应用落地与监管服务，并设年度数据集建设清单机制，可能对广州人工智能企业提出数据合规与安全治理要求。建议关注后续配套细则、清单内容及监管执法安排，评估对本地企业数据治理与安全义务的具体影响。",
+    "sourceUrl": "https://www.gd.gov.cn/gdywdt/dsdt/content/post_4992017.html",
+    "sourceUrls": [
+      "https://www.gd.gov.cn/gdywdt/dsdt/content/post_4992017.html"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "地方性法规",
+      "issuer": "广州市人民代表大会常务委员会",
+      "effectiveDate": "2027年1月1日",
+      "legalStatus": "已批准，待施行",
+      "scope": "广州市人工智能发展相关活动，涵盖基础要素供给、场景应用、产业支持保障及企业服务监管",
+      "requirements": "明确产业监管和安全治理规则；每年制定公布数据集建设清单；强化算力、算法、数据等核心要素供给与质量管理",
+      "change": "将广州人工智能发展实践经验上升为地方性法规制度，补齐要素供给、场景落地、产业保障与安全治理规则短板",
+      "impact": "广州人工智能企业需关注数据集合规、安全治理及监管要求，后续配套细则与年度数据集清单将影响企业数据建设与合规安排"
+    },
+    "priority": "重点关注",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-4701adb43ed461ea",
+    "title": "广电总局定调人工智能：2026年，“1+3+1”体系立起来了",
+    "source": "gbdsj.gd.gov.cn",
+    "date": "",
+    "subCategory": "国内法规与监管",
+    "summary": "该文为行业媒体对广电总局2026年人工智能工作部署的综述，梳理“1+3+1”工作体系及标识管理、人工审核、严禁AI魔改三项要求，并提及《人工智能生成合成内容标识办法》施行背景。属政策解读而非正式法规文本。",
+    "analysis": "建议作为政策动向跟踪：该文非官方规范性文件，系媒体对会议与发布会内容的归纳，具体义务应以广电总局正式文件及《人工智能生成合成内容标识办法》原文为准。可关注“1+3+1”体系落地后对广电视听机构在内容标识、人工审核环节的合规要求，以及中试基地建设对行业技术底座的带动作用；对“严禁AI魔改”等表述需核实其规范依据与适用范围。",
+    "sourceUrl": "https://gbdsj.gd.gov.cn/zxzx/hydt/content/post_4993417.html",
+    "sourceUrls": [
+      "https://gbdsj.gd.gov.cn/zxzx/hydt/content/post_4993417.html"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "行业媒体政策综述（非正式法规）",
+      "issuer": "国家广播电视总局（文中提及，具体文件未列明）",
+      "legalStatus": "政策部署与解读，非规范性文件",
+      "scope": "广电视听领域人工智能创新应用与内容生产传播",
+      "requirements": "生成制作播出的广电视听节目须添加标识；制作关键环节及成片内容须人工审核把关；严禁AI魔改",
+      "impact": "提示广电视听机构需在内容标识、人工审核环节落实合规要求，具体以正式文件为准"
+    },
+    "priority": "候选情报",
+    "tags": [
+      "深度伪造"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "pap-3291c4d8beb6c7e0",
+      "pap-e826b0cece7dc188",
+      "pap-c70bb8a5e027188c"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-7bda2279fbdb14b8",
+    "title": "教育部基础教育司负责人就《中小学生人工智能素养框架（2026年版）》答记者问",
+    "source": "www.moe.gov.cn",
+    "date": "",
+    "subCategory": "我国国家战略",
+    "summary": "教育部基础教育司负责人就《中小学生人工智能素养框架（2026年版）》答记者问，明确中小学人工智能素养培育的价值观、基本知识、实操技能与思维能力四方面内容，强调隐私保护、人机分工边界、生成内容甄别与风险防范，并要求各地各校建立协同机制、系统推进落地。",
+    "analysis": "该答记者问属于官方政策解读，而非正式法规文本，但披露了《素养框架》的核心导向：将安全底线、隐私保护、知识产权尊重、生成内容真实性判断及“不把关键判断和最终决策交给人工智能”等要求融入素养培育全过程。建议关注其后续正式文本及配套实施文件，评估对中小学课程设置、教师培训、教育类AI产品准入与校园使用规范的影响；同时注意其面向学生素养而非直接设定企业合规义务，不宜等同于强制性监管规则。",
+    "sourceUrl": "https://www.moe.gov.cn/jyb_xwfb/s271/202611/t20261130_1460034.html",
+    "sourceUrls": [
+      "https://www.moe.gov.cn/jyb_xwfb/s271/202611/t20261130_1460034.html"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "政策解读（答记者问）",
+      "issuer": "教育部基础教育司",
+      "legalStatus": "政策解读，非正式法规文本",
+      "scope": "中小学人工智能素养培育，涉及教育行政部门、教研、电教、装备、督导机构及学校",
+      "requirements": "培育正确价值观、基本知识、实操技能与思维能力；保护个人隐私与他人隐私、人格尊严和知识产权；注意数据采集使用中的信息安全；明确人机分工边界，不把关键判断和最终决策交给人工智能；对生成内容进行甄别、判断、筛选与修正",
+      "impact": "为各地各校推进人工智能教育提供依据，推动建立教育行政部门牵头、多机构协同的工作机制；要求避免将素养框架窄化为技能培训清单，防止功利化、简单化实施"
+    },
+    "priority": "候选情报",
+    "tags": [
+      "隐私保护"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "sta-c5c8d475f152415f",
+      "sta-ae69b03931b73b0e",
+      "thr-11b3fe56d04ec796"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-0a0732f038ac39f3",
+    "title": "英国《2023年在线安全法》第11部分：修订本法以规制非法AI生成内容等的授权条款",
+    "source": "www.legislation.gov.uk",
+    "date": "",
+    "subCategory": "国内法规与监管",
+    "summary": "英国《2023年在线安全法》第11部分授权通过条例修订本法，对AI服务提供者施加义务，涵盖非法AI生成内容、AI服务设计运营使用及利用AI实施优先犯罪等，并可扩展费用与风险登记义务。",
+    "analysis": "该文本为授权条款而非已生效的具体义务规则，属立法授权框架。分析建议：关注后续条例草案的适用范围、义务清单及对AI服务提供者的合规成本；区分授权与实施，不宜将其视为现行强制要求。",
+    "sourceUrl": "https://www.legislation.gov.uk/ukpga/2023/50/part/11/crossheading/power-to-amend-act-illegal-aigenerated-content-etc/ni/data.xml",
+    "sourceUrls": [
+      "https://www.legislation.gov.uk/ukpga/2023/50/part/11/crossheading/power-to-amend-act-illegal-aigenerated-content-etc/ni/data.xml"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "法律授权条款（条例制定权）",
+      "issuer": "英国议会（legislation.gov.uk公布）",
+      "legalStatus": "已生效法律中的授权条款，具体义务待条例制定",
+      "scope": "AI服务提供者，涉及非法AI生成内容及利用AI实施优先犯罪等情形",
+      "requirements": "授权条例可对AI服务提供者施加与非法AI生成内容相关的设计、运营、使用义务，并可扩展费用及风险登记等要求",
+      "change": "为通过二级立法将在线安全义务扩展至AI服务提供者提供法律基础",
+      "impact": "后续条例将直接影响AI服务提供者的合规义务与监管范围，需持续跟踪实施进展"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-26871ef507a91328",
+    "title": "习近平在二十国集团领导人迈阿密峰会第三阶段会议关于“创新”议题的讲话（全文）",
+    "source": "www.moe.gov.cn",
+    "date": "",
+    "subCategory": "国际组织与多边机制",
+    "summary": "中国领导人在二十国集团峰会“创新”议题讲话中提出，人工智能与超级智能应秉持以人为本、向上向善理念，成为人类可控可信工具，并强调智能技术应安全、可靠、普惠；同时宣布发起成立世界人工智能合作组织、建设新兴技术治理联合研究中心，并启动新兴技术科创交流计划。",
+    "analysis": "该讲话属于国家领导人层面的战略宣示，而非具有约束力的法规或监管文件，不产生具体合规义务。其治理意义在于：一是明确“可控可信”“安全可靠普惠”等治理原则，可能影响后续国内人工智能治理政策与国际合作议程；二是通过世界人工智能合作组织、新兴技术治理联合研究中心等机制安排，推动中国在多边人工智能治理中的制度性参与；三是“新兴技术科创交流计划”面向发展中国家提供人才交流，具有技术外交与能力建设属性。建议持续跟踪上述组织与研究中心的具体设立文件、职能范围及是否形成可操作的治理规则，并关注其与现有国内人工智能监管框架的衔接。",
+    "sourceUrl": "https://www.moe.gov.cn/jyb_xwfb/moe_176/202612/t20261216_1462563.html",
+    "sourceUrls": [
+      "https://www.moe.gov.cn/jyb_xwfb/moe_176/202612/t20261216_1462563.html"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "领导人讲话（战略宣示）",
+      "issuer": "中国国家领导人（二十国集团峰会场合）",
+      "legalStatus": "政策宣示，非正式法规",
+      "scope": "全球人工智能与新兴技术治理合作，面向二十国集团成员及发展中国家",
+      "requirements": "主张人工智能及超级智能以人为本、向上向善，确保成为人类可控可信工具，坚持智能技术安全、可靠、普惠；发起成立世界人工智能合作组织，建设新兴技术治理联合研究中心，启动新兴技术科创交流计划",
+      "change": "在既有“开放科学国际合作倡议”基础上，新增人工智能治理多边机制与新兴技术治理研究平台安排",
+      "impact": "不直接设定企业合规义务；可能影响后续人工智能治理政策走向及国际规则参与，需关注相关组织与研究中心落地文件"
+    },
+    "priority": "候选情报",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-908c004f1e5741ca",
+    "title": "习近平：使互联网成为思想引领、道德培育、文化传承的重要阵地",
+    "source": "dxs.moe.gov.cn",
+    "date": "",
+    "subCategory": "我国国家战略",
+    "summary": "该文为习近平关于网络生态治理的重要讲话，提出健全党委领导、政府管理、平台主责的综合治理格局，要求规范算法应用、防范流量滥用，明确人工智能生成内容标识合规要求，并完善分级分类新技术安全监管机制，整治深度伪造、数据泄露等技术滥用问题。",
+    "analysis": "该讲话属国家层面网络生态治理战略部署，虽非正式法规，但为后续AI内容标识、算法治理、深度伪造整治等监管规则提供政策依据。建议关注其对平台主体责任、AI生成内容标识、分级分类安全监管的表述，预判相关配套规章与执法重点，并评估对内容平台、算法服务提供者的合规影响。",
+    "sourceUrl": "https://dxs.moe.gov.cn/zx/a/sy_xzsd/261201/2060789.shtml",
+    "sourceUrls": [
+      "https://dxs.moe.gov.cn/zx/a/sy_xzsd/261201/2060789.shtml"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "重要讲话（战略部署）",
+      "issuer": "习近平（国家主席）",
+      "legalStatus": "政策讲话，非正式法规",
+      "scope": "网络平台、自媒体、网络信息内容多渠道分发服务机构、新技术新应用研发与使用主体",
+      "requirements": "规范算法应用、防范流量滥用；明确人工智能生成内容标识合规要求；完善分级分类新技术新应用安全监管机制，明确研发和使用主体责任；整治诱导沉迷、深度伪造、数据泄露、侵犯知识产权等技术滥用误用；提升内容识别与追踪溯源能力",
+      "change": "在既有网络生态治理框架下，新增对AI生成内容标识、深度伪造整治及分级分类新技术监管的明确要求",
+      "impact": "平台与AI服务提供者需强化算法合规、内容标识与数据安全义务，后续可能出台配套监管细则，合规成本与执法风险上升"
+    },
+    "priority": "重点关注",
+    "tags": [
+      "深度伪造"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "pap-3291c4d8beb6c7e0",
+      "pap-e826b0cece7dc188",
+      "pap-c70bb8a5e027188c"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "pol-d1c44a74dd8caab1",
+    "title": "习近平在二十国集团领导人第二十一次峰会就人工智能治理提出中国主张",
+    "source": "www.moe.gov.cn",
+    "date": "",
+    "subCategory": "国际组织与多边机制",
+    "summary": "习近平在二十国集团领导人第二十一次峰会指出，智能技术既带来机遇也带来挑战，主张人工智能以人为本、向上向善，成为可控可信工具；中国发起成立世界人工智能合作组织，并将建设新兴技术治理联合研究中心，欢迎二十国集团成员参与。",
+    "analysis": "该内容属领导人峰会讲话，体现我国在多边场合的人工智能治理战略立场，强调可控可信、安全可靠普惠及国际合作机制建设，具有战略部署意义，但非正式法规或监管文件，不产生直接合规义务。建议持续跟踪世界人工智能合作组织及新兴技术治理联合研究中心的设立进展与后续规则输出，评估其对跨境人工智能治理话语权和国内监管衔接的影响。",
+    "sourceUrl": "http://www.moe.gov.cn/jyb_xwfb/s6052/moe_838/202612/t20261216_1462557.html",
+    "sourceUrls": [
+      "http://www.moe.gov.cn/jyb_xwfb/s6052/moe_838/202612/t20261216_1462557.html"
+    ],
+    "meta": {},
+    "research": {
+      "documentType": "领导人峰会讲话（战略表态）",
+      "issuer": "国家主席习近平（二十国集团领导人第二十一次峰会）",
+      "legalStatus": "政策表态，非正式法规",
+      "scope": "二十国集团成员及国际社会人工智能治理合作",
+      "requirements": "人工智能应秉持以人为本、向上向善理念，确保成为人类可控可信工具，坚持安全、可靠、普惠，推动互利共赢合作",
+      "impact": "强化我国人工智能治理国际话语权，为后续多边机制与规则建设提供战略指引，暂无直接合规义务"
+    },
+    "priority": "重点关注",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
   }
 ]

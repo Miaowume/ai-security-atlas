@@ -1,5 +1,48 @@
 [
   {
+    "id": "sta-c5c8d475f152415f",
+    "title": "IETF个人草案：AI Agent执行边界授权防御提示注入与MCP工具投毒",
+    "source": "IETF Datatracker",
+    "date": "2026-12-26",
+    "subCategory": "国际标准(ISO/ITU/3GPP/ETSI)",
+    "summary": "IETF Datatracker收录个人信息性草案draft-das-ai-agent-mcp-threat-defense-00，聚焦AI Agent执行边界授权，应对提示注入、MCP工具投毒、越权操作、凭据滥用与代理间通信风险，含45个威胁场景与150条FAQ，明确不主张通用防护或新线协议标准。",
+    "analysis": "该草案为个人提交的Internet-Draft（rev 00），非工作组立项或正式标准，且自述不提出新线协议，标准布局价值有限。建议将其作为AI Agent安全威胁建模与执行边界授权机制的参考情报，持续跟踪是否进入IETF工作组讨论或被其他标准组织引用；不宜据此判断标准走向。",
+    "sourceUrl": "https://datatracker.ietf.org/doc/draft-das-ai-agent-mcp-threat-defense-00/",
+    "sourceUrls": [
+      "https://datatracker.ietf.org/doc/draft-das-ai-agent-mcp-threat-defense-00/"
+    ],
+    "meta": {
+      "org": "IETF",
+      "level": "国际标准/互联网草案",
+      "status": "Internet-Draft（非正式标准）",
+      "standardId": "draft-das-ai-agent-mcp-threat-defense"
+    },
+    "research": {
+      "standardId": "draft-das-ai-agent-mcp-threat-defense",
+      "workingGroup": "IETF（个人提交，未指明工作组）",
+      "stage": "Internet-Draft（rev 00，非正式标准）",
+      "technicalScope": "AI Agent执行边界授权，覆盖提示注入、MCP工具描述投毒、越权操作、凭据滥用、供应链变更与代理间通信安全；威胁模型将推理与工具输出视为不可信，采用独立授权、冻结描述符、身份与血缘、有限暴露、一次性接受及结果对账等机制",
+      "position": "个人信息性草案，明确不主张通用防护或新线协议标准；OWASP代理风险仅作分类而非认证",
+      "alignment": "可作为AI Agent安全威胁建模与执行边界授权设计的参考，但非工作组项目，标准关联与布局价值有限"
+    },
+    "priority": "候选情报",
+    "tags": [
+      "智能体安全",
+      "提示注入",
+      "隐私保护",
+      "数据投毒"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "pap-9a00478817e9c083",
+      "pap-ca32e99bbe372938",
+      "sol-37734ae467dac56b"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
     "id": "sta-8ab6aab393608dd5",
     "title": "IETF OPSAWG：MCP用于AIOPS的用例与需求草案（第04版）",
     "source": "IETF Datatracker",

@@ -1,5 +1,104 @@
 [
   {
+    "id": "thr-e2cbb7eab815b6f5",
+    "title": "PaperCut 警告：面向互联网的 NG/MF 服务器多个未修补漏洞遭在野利用",
+    "source": "The Hacker News",
+    "date": "2026-12-24",
+    "subCategory": "AI驱动攻防",
+    "summary": "PaperCut 披露，攻击者正利用其 NG/MF 打印管理软件中多个零日漏洞，对暴露于互联网的实例实施多阶段攻击，并称攻击由 AI 生成。厂商称已收到安全情报机构与 Anthropic 安全研究实验室的机密通报。",
+    "analysis": "分析建议：该事件属已发生的在野利用，且厂商明确指向 AI 生成的多阶段攻击，值得优先跟踪。公开摘要未给出漏洞编号、受影响版本、官方严重性评级与修复方案，需等待厂商公告与 CVE 披露后再评估影响面。防御上建议尽快收敛暴露于互联网的打印管理服务、限制管理端口访问并加强日志监测；对 AI 辅助攻击的自动化特征可纳入检测规则研究。",
+    "sourceUrl": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+    "sourceUrls": [
+      "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+    ],
+    "meta": {},
+    "research": {
+      "eventType": "在野利用（零日漏洞）",
+      "affected": "PaperCut NG/MF 打印管理软件，暴露于互联网的实例（具体版本未披露）",
+      "mechanism": "攻击者利用多个未修补零日漏洞，通过 AI 生成的多阶段攻击链对互联网暴露实例实施入侵",
+      "impact": "面向互联网的 NG/MF 服务器面临未授权访问与进一步入侵风险，具体规模未披露",
+      "severityEvidence": "厂商 PaperCut 发布警告并称收到安全情报机构与 Anthropic 安全研究实验室的机密通报；公开摘要未提供官方严重性评级",
+      "mitigation": "公开摘要未给出修复方案；建议收敛互联网暴露面、限制管理接口访问并加强监测",
+      "disclosureStatus": "厂商已公开警告，漏洞尚未修补，处于在野利用状态"
+    },
+    "priority": "重点关注",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "thr-65136a7be924b1e0",
+    "title": "研究人员披露40余个Hugging Face仓库被用于测试针对AI基础设施的攻击",
+    "source": "The Hacker News",
+    "date": "2026-12-24",
+    "subCategory": "AI产品与基础设施安全",
+    "summary": "JFrog披露一项协同活动，滥用40余个系统命名的Hugging Face仓库，内含恶意pickle载荷、构造模型文件、畸形SafeTensors对象及探测代码，用于测试针对AI模型基础设施的攻击手法。",
+    "analysis": "分析建议：该活动属于针对AI模型供应链的探测与攻击研究，涉及模型文件反序列化与格式解析风险。建议对模型仓库实施来源校验、格式白名单与沙箱加载，并监控异常命名与批量上传行为；因缺乏官方严重性评级，暂不列为高危预警。",
+    "sourceUrl": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+    "sourceUrls": [
+      "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html"
+    ],
+    "meta": {},
+    "research": {
+      "eventType": "协同攻击活动披露",
+      "affected": "Hugging Face模型仓库及AI模型基础设施",
+      "mechanism": "滥用模型仓库托管恶意pickle载荷、构造模型文件与畸形SafeTensors对象，利用模型加载与反序列化过程实施探测与攻击",
+      "impact": "40余个仓库被用于测试针对AI模型基础设施的攻击手法，具体受害规模未披露",
+      "mitigation": "对模型来源与格式进行校验，在沙箱中加载模型，监控异常命名与批量上传行为",
+      "disclosureStatus": "JFrog已披露，具体处置状态未说明"
+    },
+    "priority": "重点关注",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "thr-e7758d87037ef765",
+    "title": "mcp-shell-server 命令白名单绕过致任意命令执行（CVE-2026-85735）",
+    "source": "GitHub Advisory",
+    "date": "2026-12-22",
+    "subCategory": "智能体与应用安全",
+    "summary": "GitHub Advisory 披露 mcp-shell-server 1.1.1 及以下版本存在高危漏洞：当 git 被加入 ALLOW_COMMANDS 白名单时，其 git -c 参数过滤仅拦截 alias、core.pager、core.sshcommand 三项，未覆盖 core.fsmonitor、diff.external 等可执行外部程序的配置键，攻击者可借此绕过白名单在宿主机执行任意命令。官方评级为 high，1.1.2 已修复。",
+    "analysis": "分析建议：该漏洞属于已公开披露的真实安全事件，具备明确来源与官方高危评级，应列为重点关注。风险本质是黑名单式参数校验无法穷举 git 可执行外部程序的配置键，属于设计层面的不完整防护。受影响面为将 git 纳入白名单的 MCP 部署，常见于编码与运维智能体场景；攻击入口包括提示注入与网络可达的客户端调用。防御建议：升级至 1.1.2 及以上；对 git 参数采用白名单而非黑名单校验，或禁用 -c 配置注入；限制 MCP 服务网络暴露与进程权限，隔离工作目录与凭据。",
+    "sourceUrl": "https://github.com/advisories/GHSA-56qh-7rgp-wfgr",
+    "sourceUrls": [
+      "https://github.com/advisories/GHSA-56qh-7rgp-wfgr"
+    ],
+    "meta": {
+      "severity": "high",
+      "cveId": "CVE-2026-85735",
+      "ghsaId": "GHSA-56qh-7rgp-wfgr"
+    },
+    "research": {
+      "eventType": "漏洞披露（命令白名单绕过/远程代码执行）",
+      "affected": "mcp-shell-server <= 1.1.1（pip），ALLOW_COMMANDS 或 ALLOW_PATTERNS 包含 git 的部署",
+      "mechanism": "git -c 参数校验黑名单不完整，仅拦截 alias.*=!、core.pager、core.sshcommand，未覆盖 core.fsmonitor、diff.external、core.editor、credential.helper 等可触发外部命令执行的配置键，导致白名单被绕过",
+      "impact": "攻击者可在 MCP 服务进程权限下执行任意命令，读取、篡改或删除可达数据，窃取凭据并横向移动；入口包括提示注入与网络可达的客户端调用",
+      "severityEvidence": "GitHub Advisory 评级 high，CVE-2026-85735，GHSA-56qh-7rgp-wfgr",
+      "mitigation": "升级至 1.1.2；对 git 参数改用白名单校验或禁止 -c 注入；限制服务网络暴露与进程权限，隔离工作目录与敏感凭据",
+      "disclosureStatus": "已公开披露，1.1.2 为修复版本"
+    },
+    "priority": "重点关注",
+    "tags": [
+      "智能体安全"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "sta-c5c8d475f152415f",
+      "pap-ffcb06767b1de250",
+      "pap-b5710246553c98e6"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
     "id": "thr-2b7eeeed170fd27e",
     "title": "LiteLLM Proxy 严重漏洞可致管理员接管与 AI 供应商 API 密钥窃取",
     "source": "The Hacker News",
@@ -1077,6 +1176,39 @@
     "attachments": [],
     "locked": false,
     "provenance": "历史行业研究资料"
+  },
+  {
+    "id": "thr-a7a8ab034f93b9cf",
+    "title": "Transformers serve 模型固定绕过致任意模型加载与条件性代码执行",
+    "source": "OSV",
+    "date": "2026-12-06",
+    "subCategory": "AI产品与基础设施安全",
+    "summary": "Hugging Face Transformers 5.25.0 之前版本在 serve 命令的 /load_model 与 /v1/audio/transcriptions 处理器中未强制执行 force_model 固定，未认证客户端可加载任意本地目录或 Hub 仓库，且模型不会被卸载，可耗尽主机或 GPU 内存；若启用 trust_remote_code，还可执行所选仓库代码。",
+    "analysis": "分析建议：该漏洞属于已披露的配置绕过类缺陷，风险点在于未认证接口可反复加载模型且不释放资源，形成内存耗尽型拒绝服务；在 trust_remote_code 开启时进一步升级为代码执行。建议核查部署是否使用 serve 模式、是否设置 force_model 及 trust_remote_code，限制接口暴露范围并升级至修复版本；严重性以来源评级为准，公开摘要未给出具体评分。",
+    "sourceUrl": "https://osv.dev/vulnerability/GHSA-p9cj-vqc4-6qf6",
+    "sourceUrls": [
+      "https://osv.dev/vulnerability/GHSA-p9cj-vqc4-6qf6"
+    ],
+    "meta": {
+      "severity": "见来源",
+      "cveId": "CVE-2026-145808"
+    },
+    "research": {
+      "eventType": "漏洞披露",
+      "affected": "Hugging Face Transformers 5.25.0 之前版本，serve 命令的 /load_model 与 /v1/audio/transcriptions 处理器",
+      "mechanism": "force_model 固定未在相关处理器中强制执行，未认证客户端可加载任意本地目录或 Hub 仓库，模型不卸载导致内存耗尽；启用 trust_remote_code 时可执行所选仓库代码",
+      "impact": "可耗尽主机或 GPU 内存造成拒绝服务；在 trust_remote_code 启用条件下可导致代码执行",
+      "severityEvidence": "来源标注严重性为“见来源”，公开摘要未提供具体评级或评分",
+      "mitigation": "升级至 5.25.0 或更高版本；限制 serve 接口暴露与访问控制；审慎启用 trust_remote_code；监控模型加载与内存使用",
+      "disclosureStatus": "已通过 OSV/GHSA 公开披露，CVE-2026-145808，修改时间 2026-12-22"
+    },
+    "priority": "重点关注",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
   },
   {
     "id": "thr-a94de8105dfcccad",
@@ -6473,10 +6605,11 @@
     "date": "2026-11-21",
     "subCategory": "AI产品与基础设施安全",
     "summary": "美国CISA于11月18日将LiteLLM CVE-2026-40217列入已知被利用漏洞(KEV)目录,要求联邦机构12月2日前修复。漏洞出在测试端点的正则沙箱可被绕过,自定义Python代码可在代理进程内执行(默认Docker镜像以root运行)。这是2026年第四个进入KEV的LiteLLM漏洞。",
-    "analysis": "",
+    "analysis": "分析建议：该漏洞属于已披露并修复的真实安全事件，风险点在于自研沙箱隔离不足与默认 root 运行叠加，放大后果。默认配置下需管理员凭据，实际暴露面取决于管理接口是否对外可达。建议核查版本并升级至 1.83.11 及以上，无法升级时在网关层阻断该接口，同时避免以 root 运行代理进程。",
     "sourceUrl": "https://www.aqniu.net/news/details/20261105070427907005572",
     "sourceUrls": [
-      "https://www.aqniu.net/news/details/20261105070427907005572"
+      "https://www.aqniu.net/news/details/20261105070427907005572",
+      "https://osv.dev/vulnerability/GHSA-wxxx-gvqv-xp7p"
     ],
     "meta": {
       "severity": "原资料未给出统一评级",
@@ -6486,7 +6619,15 @@
       "aiType": "LLM网关漏洞 / 代码执行",
       "sourceType": "开源漏洞平台"
     },
-    "research": {},
+    "research": {
+      "eventType": "漏洞披露",
+      "affected": "LiteLLM 代理，1.83.11 之前版本；默认 Docker 镜像以 root 运行",
+      "mechanism": "POST /guardrails/test_custom_code 在自研沙箱中执行用户提供的 Python 代码，沙箱可被字节码级技术逃逸，导致代理进程内任意代码执行",
+      "impact": "可导致代理进程任意代码执行；默认 Docker 镜像以 root 运行，后果被放大；默认配置下利用需代理管理员凭据",
+      "severityEvidence": "来源未给出官方严重性评级，仅标注“见来源”；披露说明默认配置需管理员凭据",
+      "mitigation": "升级至 1.83.11 或更高版本（自研沙箱已替换为 RestrictedPython）；无法升级时在反向代理或 API 网关阻断 POST /guardrails/test_custom_code",
+      "disclosureStatus": "已公开披露并修复，修复版本 1.83.11"
+    },
     "priority": "历史收录",
     "tags": [],
     "reviewState": "历史研究资料",
@@ -14983,6 +15124,79 @@
     "provenance": "历史行业研究资料"
   },
   {
+    "id": "thr-f94fa588c7cb9ba0",
+    "title": "LiteLLM 语义缓存跨租户响应泄露漏洞（CVE-2026-89032）",
+    "source": "OSV",
+    "date": "2026-09-25",
+    "subCategory": "AI产品与基础设施安全",
+    "summary": "OSV 披露 BerriAI LiteLLM 1.101.0-rc.1 之前版本存在语义缓存层租户隔离绕过：元数据键名不匹配导致已认证用户可读取其他租户缓存响应，可能泄露个人信息、财务数据或源码，并可能使智能体前端在受害者凭据下自动执行攻击者工具调用。",
+    "analysis": "分析建议：该漏洞属于已公开披露的租户隔离绕过，风险点在于语义缓存键的租户作用域与元数据变量名不一致，使缓存命中跨越租户边界。对使用 LiteLLM 作为多租户模型网关的部署，应优先核查版本并升级至修复版本，同时评估缓存中是否存有敏感响应、审计 /v1/responses 与 /bedrock/* 等路由的缓存命中日志，并限制智能体前端对缓存返回的 function_call/tool_calls 的自动执行。来源未给出官方严重性评级，暂不列为高危预警。",
+    "sourceUrl": "https://osv.dev/vulnerability/GHSA-237m-2qxv-ww7c",
+    "sourceUrls": [
+      "https://osv.dev/vulnerability/GHSA-237m-2qxv-ww7c"
+    ],
+    "meta": {
+      "severity": "见来源",
+      "cveId": "CVE-2026-89032"
+    },
+    "research": {
+      "eventType": "漏洞披露",
+      "affected": "BerriAI LiteLLM 1.101.0-rc.1 之前版本，语义缓存层",
+      "mechanism": "_get_semantic_cache_tenant_scope() 与 _get_metadata_variable_name() 之间的元数据键名不匹配，导致语义缓存租户作用域失效，缓存响应可跨租户返回",
+      "impact": "已认证用户持有效虚拟密钥提交语义相似提示，可读取其他租户缓存响应中的个人信息、财务数据或源代码；缓存返回的 function_call/tool_calls 可能被智能体前端在受害者凭据下自动执行",
+      "severityEvidence": "来源未提供官方严重性评级，仅标注“见来源”",
+      "mitigation": "升级至 1.101.0-rc.1 或更高版本；核查并清理跨租户缓存内容，审计缓存命中日志，限制智能体前端对缓存工具调用的自动执行",
+      "disclosureStatus": "已通过 OSV/GHSA-237m-2qxv-ww7c 公开披露，修改时间 2026-12-21"
+    },
+    "priority": "重点关注",
+    "tags": [
+      "智能体安全",
+      "隐私保护"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "sta-c5c8d475f152415f",
+      "sta-ae69b03931b73b0e",
+      "pap-3dc917ad25dbe2d7"
+    ],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "thr-90b6a0350937a4fd",
+    "title": "LiteLLM 代理 API 密钥校验存在 SQL 注入漏洞（CVE-2026-42208）",
+    "source": "OSV",
+    "date": "2026-04-24",
+    "subCategory": "AI产品与基础设施安全",
+    "summary": "OSV 披露 LiteLLM 代理 API 密钥校验存在 SQL 注入：调用方提供的密钥被直接拼入查询文本而非参数化，未认证攻击者可通过特制 Authorization 头经错误处理路径触发，读取或篡改代理数据库，进而未授权访问代理及其管理的凭据。已在 1.83.7 修复。",
+    "analysis": "该漏洞属于已公开披露的真实漏洞，攻击面为未认证的 LLM API 路由，风险集中在代理数据库与所托管凭据的机密性、完整性。建议：优先升级至 1.83.7 及以上；无法立即升级时在 general_settings 中设置 disable_error_logs: true 以切断未认证输入到达脆弱查询的路径；同时排查代理数据库访问日志与异常 Authorization 头，评估凭据是否需轮换。严重性以来源评级为准，本情报未给出具体评分，故不列为高危预警。",
+    "sourceUrl": "https://osv.dev/vulnerability/GHSA-r75f-5x8p-qvmc",
+    "sourceUrls": [
+      "https://osv.dev/vulnerability/GHSA-r75f-5x8p-qvmc"
+    ],
+    "meta": {
+      "severity": "见来源",
+      "cveId": "CVE-2026-42208"
+    },
+    "research": {
+      "eventType": "漏洞披露（SQL 注入）",
+      "affected": "LiteLLM 代理，1.83.7 之前版本",
+      "mechanism": "代理 API 密钥校验的数据库查询将调用方提供的密钥值直接拼入查询文本，未作为独立参数传递；未认证攻击者可通过特制 Authorization 头经代理错误处理路径到达该查询。",
+      "impact": "可读取并可能修改代理数据库，导致对代理及其管理凭据的未授权访问。",
+      "severityEvidence": "来源未提供具体严重性评分，仅标注“见来源”；披露方为 OSV/GHSA，发现方为腾讯云鼎安全实验室。",
+      "mitigation": "升级至 1.83.7 或更高版本；临时缓解可在 general_settings 中设置 disable_error_logs: true。",
+      "disclosureStatus": "已公开披露并发布修复版本 v1.83.7-stable。"
+    },
+    "priority": "重点关注",
+    "tags": [],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
     "id": "thr-c0286b6f44348bdc",
     "title": "Open WebUI PDF 接口未鉴权漏洞（CVE-2024-8053）",
     "source": "OSV",
@@ -15492,6 +15706,41 @@
     "tags": [],
     "reviewState": "AI辅助研判",
     "relatedIds": [],
+    "attachments": [],
+    "locked": false,
+    "provenance": "公开信源自动采集"
+  },
+  {
+    "id": "thr-c79117f1fa5357db",
+    "title": "OpenAI 解读提示注入：对话式 AI 的前沿安全挑战",
+    "source": "openai.com",
+    "date": "",
+    "subCategory": "智能体与应用安全",
+    "summary": "OpenAI 官方文章将提示注入界定为针对对话式 AI 的社会工程攻击：第三方可在网页、文档、邮件等上下文中隐藏恶意指令，诱导模型偏离用户意图。文章指出，随着 AI 接触更多敏感数据、承担更长任务与更多自主性，风险上升，并说明通过漏洞赏金鼓励研究者披露真实攻击路径。",
+    "analysis": "该文属官方风险综述与安全研究说明，非具体漏洞披露或已发生事件，未给出受影响版本、严重性评级或修复方案。建议将其作为提示注入威胁模型与防御思路的参考材料，关注上下文来源隔离、指令与数据分离、最小权限与人工确认等方向；对文中提及的赏金机制可视为厂商治理举措，不宜据此推断实际攻击规模或事件影响。",
+    "sourceUrl": "https://openai.com/index/prompt-injections",
+    "sourceUrls": [
+      "https://openai.com/index/prompt-injections"
+    ],
+    "meta": {},
+    "research": {
+      "eventType": "风险综述与安全研究说明",
+      "affected": "对话式 AI 产品与智能体（未指明具体版本）",
+      "mechanism": "第三方在网页、文档、邮件等上下文中隐藏恶意指令，诱导模型执行非用户意图的操作",
+      "impact": "可能导致非预期行为与用户数据暴露，随敏感数据访问与任务自主性增加而上升",
+      "mitigation": "通过漏洞赏金鼓励研究者披露真实攻击路径，以便厂商修复并加强防御",
+      "disclosureStatus": "官方公开文章，未涉及具体漏洞披露或处置状态"
+    },
+    "priority": "候选情报",
+    "tags": [
+      "提示注入"
+    ],
+    "reviewState": "AI辅助研判",
+    "relatedIds": [
+      "sta-c5c8d475f152415f",
+      "pap-b96a51a54735ee41",
+      "pap-b5710246553c98e6"
+    ],
     "attachments": [],
     "locked": false,
     "provenance": "公开信源自动采集"
