@@ -28,7 +28,7 @@ export function openDrawer(dimId,tab='industry',cat='全部'){
  const dim=DIMENSIONS.find(d=>d.id===dimId);if(!dim)return;
  activeDimId=dimId;activeTab=tab in tabNames?tab:'industry';activeSubCategory=categories(dim).includes(cat)?cat:'全部';drawerSearchQuery='';limit=30;activeFacetFilters={};activePeer='all';activeStage='';activeUnit='all';activeNodeCategory=activeTab!=='industry'&&dim.operatorCategories&&dim.subCategories.includes(cat)?cat:'';
  document.getElementById('drawer-banner-svg').innerHTML=CARD_BANNERS[dim.id]||'';document.getElementById('drawer-code').textContent=dim.name+' · '+dim.enName;document.getElementById('drawer-title').textContent=dim.name;document.getElementById('drawer-desc').textContent=dim.desc;document.getElementById('drawer-search').value='';document.getElementById('drawer-search').placeholder=dim.id==='policy'?'搜索标题、发布主体、国家及地区或关键词…':'在当前专题中搜索标题、机构、标准号或关键词...';
- document.getElementById('drawer-footer').innerHTML='<span>产业数据：'+esc(dim.syncMode)+'</span><span>运营商：已核验公开成果 · 专项定时采集待启用</span>';
+ document.getElementById('drawer-footer').innerHTML='<span>产业数据：'+esc(dim.syncMode)+'</span><span>运营商：已核验公开成果 · 自动采集动态独立展示</span>';
  refresh();
  document.getElementById('drawer-body').scrollTop=0;
  const overlay=document.getElementById('drawer-overlay'),backdrop=document.getElementById('drawer-backdrop'),panel=document.getElementById('drawer-panel');
