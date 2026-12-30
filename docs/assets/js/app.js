@@ -1,9 +1,9 @@
 import {DIMENSIONS,LIVE_FEED,META,loadState,esc} from './state.js';
 import {CARD_BANNERS} from './banners.js';
 import {initHeroTechCanvas} from './hero-canvas.js';
-import {initAtlasChart,switchAtlasView,zoomAtlas,resetAtlasView} from './atlas-chart.js';
-import {openDrawer,closeDrawer,selectDrawerFilter,selectDrawerFilterIndex,handleDrawerSearch} from './drawer.js';
-import {openDetailModal,closeDetailModal,backToDrawerFromDetail,closeAllOverlays} from './modal-detail.js';
+import {initAtlasChart,switchAtlasView,zoomAtlas,resetAtlasView,setAtlasSpotlight} from './atlas-chart.js';
+import {openDrawer,closeDrawer,selectDrawerFilter,selectDrawerFilterIndex,handleDrawerSearch,activeDimId} from './drawer.js';
+import {openDetailModal,closeDetailModal,backToDrawerFromDetail,closeAllOverlays,activeDetailItemId} from './modal-detail.js';
 function renderLiveFeed() {
       const container = document.getElementById('live-feed-list');
       container.innerHTML = LIVE_FEED.map(item => {
@@ -124,6 +124,6 @@ function renderLiveFeed() {
     // 4.7 顶部 3D 粒子波浪矩阵 + 流光丝绸光带 Canvas 渲染引擎
     // -----------------------------------------------------------------------
     
-Object.assign(window,{switchAtlasView,zoomAtlas,resetAtlasView,openDrawer,closeDrawer,selectDrawerFilter,selectDrawerFilterIndex,handleDrawerSearch,openDetailModal,closeDetailModal,backToDrawerFromDetail,closeAllOverlays,showToast});
+Object.assign(window,{switchAtlasView,zoomAtlas,resetAtlasView,setAtlasSpotlight,openDrawer,closeDrawer,selectDrawerFilter,selectDrawerFilterIndex,handleDrawerSearch,openDetailModal,closeDetailModal,backToDrawerFromDetail,closeAllOverlays,showToast});
 async function boot(){try{initHeroTechCanvas();await loadState();for(const k of ['dimensionCount','totalAssets','recent30Days','focusItems']){document.getElementById('kpi-'+k).textContent=META[k]??'—'}document.getElementById('sync-status').textContent=META.lastSyncTime?'上次同步已完成':'历史资料已导入 · 待首次采集';document.getElementById('sync-time').textContent=META.lastSyncTime||'';const feedStatus=document.getElementById('feed-sync-status');if(feedStatus)feedStatus.textContent=META.lastSyncTime?'每周更新 · 已同步':'每周更新 · 待运行';document.getElementById('source-count').textContent=`${META.sourceCount||0} 个配置来源 · ${META.enabledSourceCount||0} 个已启用`;document.getElementById('sync-caption').textContent=META.lastSyncTime?'同步 '+META.lastSyncTime:'尚未运行自动更新';renderLiveFeed();renderDimensionCards();initAtlasChart();document.getElementById('health-info').textContent=META.health?.length?` · 最近采集 ${META.health.length} 项信源结果（详见 data/meta.json）`:'';}catch(e){document.getElementById('data-notice').textContent='数据加载失败：请用 start_local 启动本地网页服务。';console.error(e);}}
 boot();

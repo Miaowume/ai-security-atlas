@@ -2,10 +2,10 @@
   {
     "id": "policy",
     "code": "DIM-01",
-    "name": "国内外政策及执法",
-    "enName": "Policy & Enforcement",
+    "name": "政策法规与治理动态",
+    "enName": "Policy, Regulation & Governance",
     "syncMode": "历史资料导入 · 每周增量更新",
-    "desc": "跟踪 UNESCO/OECD/GPAI 多边机制、美欧英新日韩等主要国家战略法规，以及我国网信办、工信部、科技部等监管动态。",
+    "desc": "持续跟踪国际多边治理机制、主要国家及地区治理动态、我国国家战略及政策法规与监管进展。",
     "sourcePills": [
       "UNESCO/OECD",
       "欧美英新日韩",
@@ -13,16 +13,16 @@
       "GPAI"
     ],
     "subCategories": [
-      "国际组织与多边机制",
-      "主要国家与地区",
+      "国际组织及多边治理机制",
+      "主要国家及地区治理动态",
       "我国国家战略",
-      "国内法规与监管"
+      "我国政策法规及监管动态"
     ],
     "subNodes": [
-      "国际组织/UNESCO/OECD",
-      "欧美英新日韩政策",
-      "我国国家战略导向",
-      "网信办/工信部/科技部"
+      "国际组织及多边治理机制",
+      "主要国家及地区治理动态",
+      "我国国家战略",
+      "我国政策法规及监管动态"
     ],
     "drawerFields": [
       "source",
@@ -30,14 +30,314 @@
       "subCategory"
     ],
     "detailSchema": {
-      "documentType": "文件性质",
+      "countryOrRegion": "国家 / 地区",
       "issuer": "发布主体",
+      "documentType": "文件性质",
       "effectiveDate": "生效时间",
-      "legalStatus": "法律或政策状态",
-      "scope": "适用对象及范围",
-      "requirements": "核心安全要求",
-      "change": "相对既有规则的变化",
-      "impact": "合规影响"
+      "legalStatus": "实施状态",
+      "background": "政策背景与目标",
+      "scope": "适用对象与范围",
+      "requirements": "核心内容及要求",
+      "change": "主要变化",
+      "impact": "影响分析",
+      "roadmapStage": "治理演进阶段",
+      "mechanism": "国际组织及机制",
+      "publicationDate": "发布日期",
+      "subject": "相关主体"
+    },
+    "atlasNodes": [
+      {
+        "id": "multilateral",
+        "label": "国际治理",
+        "category": "国际组织及多边治理机制"
+      },
+      {
+        "id": "regions",
+        "label": "国家和地区",
+        "category": "主要国家及地区治理动态"
+      },
+      {
+        "id": "strategy",
+        "label": "国家战略",
+        "category": "我国国家战略"
+      },
+      {
+        "id": "regulation",
+        "label": "国内法规监管",
+        "category": "我国政策法规及监管动态"
+      }
+    ],
+    "roadmap": {
+      "title": "治理演进路线图",
+      "stages": [
+        {
+          "id": "planning",
+          "label": "战略规划"
+        },
+        {
+          "id": "rulemaking",
+          "label": "规则制定"
+        },
+        {
+          "id": "implementation",
+          "label": "落地实施"
+        },
+        {
+          "id": "oversight",
+          "label": "监督完善"
+        }
+      ],
+      "status": "confirmed"
+    },
+    "drawerLayout": "timeline",
+    "categoryAliases": {
+      "国际组织与多边机制": "国际组织及多边治理机制",
+      "主要国家与地区": "主要国家及地区治理动态",
+      "国内法规与监管": "我国政策法规及监管动态"
+    },
+    "policySummaryFields": [
+      "background",
+      "scope",
+      "requirements",
+      "change",
+      "impact"
+    ],
+    "facetFilters": [
+      {
+        "key": "countryOrRegion",
+        "label": "国家 / 地区",
+        "field": "policyInfo.regions",
+        "whenSubCategories": [
+          "全部",
+          "主要国家及地区治理动态"
+        ]
+      },
+      {
+        "key": "mechanism",
+        "label": "国际组织及机制",
+        "field": "policyInfo.mechanism",
+        "whenSubCategories": [
+          "国际组织及多边治理机制"
+        ]
+      },
+      {
+        "key": "issuer",
+        "label": "发布机构",
+        "field": "policyInfo.issuerOptions",
+        "whenSubCategories": [
+          "主要国家及地区治理动态",
+          "我国国家战略",
+          "我国政策法规及监管动态"
+        ]
+      },
+      {
+        "key": "documentType",
+        "label": "文件类型",
+        "field": "policyInfo.documentType",
+        "whenSubCategories": [
+          "全部",
+          "国际组织及多边治理机制",
+          "主要国家及地区治理动态",
+          "我国国家战略",
+          "我国政策法规及监管动态"
+        ]
+      },
+      {
+        "key": "legalStatus",
+        "label": "实施状态",
+        "field": "policyInfo.legalStatus",
+        "whenSubCategories": [
+          "主要国家及地区治理动态",
+          "我国政策法规及监管动态"
+        ]
+      },
+      {
+        "key": "year",
+        "label": "时间（年份）",
+        "field": "policyInfo.year",
+        "whenSubCategories": [
+          "全部",
+          "国际组织及多边治理机制",
+          "主要国家及地区治理动态",
+          "我国国家战略",
+          "我国政策法规及监管动态"
+        ]
+      },
+      {
+        "key": "sourceReview",
+        "label": "来源核验",
+        "field": "policyInfo.sourceReview",
+        "whenSubCategories": [
+          "全部",
+          "国际组织及多边治理机制",
+          "主要国家及地区治理动态",
+          "我国国家战略",
+          "我国政策法规及监管动态"
+        ]
+      }
+    ],
+    "operatorCategories": [
+      "治理理念与研究成果",
+      "政策研究与编制",
+      "治理体系与制度建设",
+      "治理实践与生态协同"
+    ],
+    "operatorDetailSchema": {
+      "participants": "参与单位",
+      "work": "主要工作",
+      "progress": "成果及进展",
+      "value": "治理价值"
+    },
+    "policyTaxonomy": {
+      "regions": [
+        "中国",
+        "加拿大",
+        "印度",
+        "国际/多边",
+        "巴西",
+        "意大利",
+        "新加坡",
+        "日本",
+        "欧盟",
+        "沙特阿拉伯",
+        "法国",
+        "澳大利亚",
+        "美国",
+        "英国",
+        "西班牙",
+        "阿联酋",
+        "韩国",
+        "待核验"
+      ],
+      "issuers": [
+        "Scale AI",
+        "上海合作组织成员国元首理事会",
+        "东南亚国家联盟（ASEAN）",
+        "中共中央",
+        "中国人民银行",
+        "中国工程院",
+        "中国社会科学院",
+        "中国科学技术协会",
+        "中国科学院",
+        "中央军委科技委",
+        "中央网信办（国家网信办）",
+        "交通运输部",
+        "人工智能问题独立国际科学小组",
+        "住房和城乡建设部",
+        "全国人民代表大会常务委员会",
+        "全国网络安全标准化技术委员会",
+        "公安部",
+        "农业农村部",
+        "列支敦士登代表团",
+        "加利福尼亚州州长",
+        "加拿大人工智能安全研究所（CAISI）",
+        "商务部",
+        "国务院",
+        "国务院国资委",
+        "国家卫生健康委",
+        "国家发展改革委",
+        "国家市场监督管理总局",
+        "国家广播电视总局",
+        "国家数据局",
+        "国家新一代人工智能治理专业委员会",
+        "国家新闻出版署",
+        "国家电影局",
+        "国家能源局",
+        "外交部",
+        "工业和信息化部",
+        "工业和信息化部人工智能标准化技术委员会",
+        "巴西国家数据保护局（ANPD）",
+        "广州市人民代表大会常务委员会",
+        "应急管理部",
+        "教育部",
+        "教育部基础教育司",
+        "文化和旅游部",
+        "新加坡资讯通信媒体发展局（IMDA）",
+        "日本内阁府",
+        "欧洲委员会（CoE）",
+        "欧洲议会",
+        "欧盟委员会",
+        "欧盟理事会",
+        "水利部",
+        "科学技术部",
+        "纽约州州长",
+        "纽约州总检察长办公室",
+        "经济合作与发展组织（OECD）",
+        "美国国会",
+        "美国国会参议院",
+        "美国国会研究服务处（CRS）",
+        "美国国家标准与技术研究院（NIST）",
+        "美国总统",
+        "联合国教科文组织",
+        "英国人工智能安全研究所（AISI）",
+        "英国地方政府协会（LGA）",
+        "英国天然气和电力市场办公室（Ofgem）",
+        "英国政府",
+        "英国议会",
+        "财政部",
+        "阿联酋国家Agentic AI委员会"
+      ],
+      "mechanisms": [
+        "七国集团（G7）",
+        "上海合作组织（SCO）",
+        "世界人工智能合作组织",
+        "世界人工智能大会",
+        "东南亚国家联盟（ASEAN）",
+        "二十国集团（G20）",
+        "亚太经济合作组织（APEC）",
+        "人工智能安全峰会",
+        "人工智能行动峰会",
+        "先进人工智能测量、评估与科学国际网络",
+        "全球人工智能伙伴关系（GPAI）",
+        "国际标准化合作",
+        "国际电信联盟（ITU）",
+        "多边及区域合作平台",
+        "政府间国际组织",
+        "欧洲委员会（CoE）",
+        "经济合作与发展组织（OECD）",
+        "联合国",
+        "联合国教科文组织",
+        "金砖国家（BRICS）",
+        "待核验"
+      ],
+      "documentTypes": [
+        "国际倡议与声明",
+        "国际协定",
+        "地方性法规",
+        "官方工作动态",
+        "征求意见及法案草案",
+        "战略规划",
+        "技术指南及治理框架",
+        "政策及指导性文件",
+        "政策解读",
+        "标准动态（参考）",
+        "治理机制与实施动态",
+        "法律",
+        "监管执法动态",
+        "研究报告与背景资料",
+        "部门规章",
+        "领导讲话及会议部署",
+        "待核验"
+      ],
+      "legalStatuses": [
+        "不适用",
+        "实施或运行中",
+        "已发布",
+        "已发布待施行",
+        "已施行",
+        "已签署或批准",
+        "征求意见或草案",
+        "待核验"
+      ],
+      "sourceReviewStatuses": [
+        "已定位发布原文",
+        "已定位相关来源",
+        "本轮暂未读取",
+        "缺少独立链接",
+        "链接待修正",
+        "页面内容待复核",
+        "待核验"
+      ]
     }
   },
   {
@@ -78,7 +378,47 @@
       "position": "已公开立场",
       "nextStep": "后续节点",
       "alignment": "标准关联与布局价值"
-    }
+    },
+    "atlasNodes": [
+      {
+        "id": "international",
+        "label": "国际标准",
+        "category": "国际标准(ISO/ITU/3GPP/ETSI)"
+      },
+      {
+        "id": "national",
+        "label": "国家标准",
+        "category": "国家标准(TC260/TC28)"
+      },
+      {
+        "id": "industry",
+        "label": "行业标准",
+        "category": "行业标准(CCSA/MIIT)"
+      }
+    ],
+    "roadmap": {
+      "title": "专题演进与运营商布局",
+      "stages": [
+        {
+          "id": "research",
+          "label": "预研与提案"
+        },
+        {
+          "id": "initiation",
+          "label": "项目立项"
+        },
+        {
+          "id": "draft",
+          "label": "研制与征询"
+        },
+        {
+          "id": "publication",
+          "label": "发布与应用"
+        }
+      ],
+      "status": "draft"
+    },
+    "drawerLayout": "standards"
   },
   {
     "id": "papers",
@@ -132,7 +472,72 @@
         "label": "收录类型",
         "field": "priority"
       }
-    ]
+    ],
+    "atlasNodes": [
+      {
+        "id": "ethics",
+        "label": "伦理与对齐",
+        "category": "价值与伦理"
+      },
+      {
+        "id": "explainability",
+        "label": "可解释性",
+        "category": "可解释性与透明度"
+      },
+      {
+        "id": "evaluation",
+        "label": "评测与度量",
+        "category": "评测与度量"
+      },
+      {
+        "id": "privacy",
+        "label": "隐私与可信计算",
+        "category": "隐私与可信计算"
+      },
+      {
+        "id": "agent",
+        "label": "智能体安全",
+        "category": "智能体与多智能体安全"
+      },
+      {
+        "id": "aigc",
+        "label": "AIGC安全",
+        "category": "AIGC安全"
+      },
+      {
+        "id": "cyber",
+        "label": "AI赋能攻防",
+        "category": "AI赋能网络攻防"
+      },
+      {
+        "id": "other",
+        "label": "其他研究",
+        "category": "其他研究"
+      }
+    ],
+    "roadmap": {
+      "title": "专题演进与运营商布局",
+      "stages": [
+        {
+          "id": "question",
+          "label": "问题识别"
+        },
+        {
+          "id": "method",
+          "label": "方法创新"
+        },
+        {
+          "id": "evaluation",
+          "label": "实验验证"
+        },
+        {
+          "id": "publication",
+          "label": "论文发表"
+        }
+      ],
+      "status": "draft"
+    },
+    "drawerLayout": "papers"
   },
   {
     "id": "solutions",
@@ -237,7 +642,77 @@
         "domestic": "绿盟NSFGPT、奇安信QAX-GPT",
         "maturity": "快速成长期"
       }
-    ]
+    ],
+    "atlasNodes": [
+      {
+        "id": "governance",
+        "label": "AI治理平台",
+        "category": "AI治理平台"
+      },
+      {
+        "id": "runtime",
+        "label": "运行时防护",
+        "category": "AI运行时安全"
+      },
+      {
+        "id": "agent",
+        "label": "智能体安全",
+        "category": "Agent/Agentic AI安全"
+      },
+      {
+        "id": "evaluation",
+        "label": "安全评测",
+        "category": "AI安全评估/红队"
+      },
+      {
+        "id": "data",
+        "label": "数据安全",
+        "category": "数据安全治理"
+      },
+      {
+        "id": "infra",
+        "label": "基础设施安全",
+        "category": "AI基础设施安全"
+      },
+      {
+        "id": "operations",
+        "label": "AI赋能安全运营",
+        "category": "AI赋能安全运营"
+      },
+      {
+        "id": "timeline",
+        "label": "方案动态",
+        "category": "方案发展时间线"
+      },
+      {
+        "id": "other",
+        "label": "其他方案",
+        "category": "其他"
+      }
+    ],
+    "roadmap": {
+      "title": "专题演进与运营商布局",
+      "stages": [
+        {
+          "id": "research",
+          "label": "技术研究"
+        },
+        {
+          "id": "prototype",
+          "label": "能力研发"
+        },
+        {
+          "id": "validation",
+          "label": "场景验证"
+        },
+        {
+          "id": "deployment",
+          "label": "产品与应用"
+        }
+      ],
+      "status": "draft"
+    },
+    "drawerLayout": "matrix"
   },
   {
     "id": "opensource",
@@ -277,7 +752,52 @@
       "limits": "使用限制与风险",
       "maintenance": "维护动态",
       "securityEvents": "安全事件与已知风险"
-    }
+    },
+    "atlasNodes": [
+      {
+        "id": "development",
+        "label": "智能体开发",
+        "category": "AI开发与智能体工具"
+      },
+      {
+        "id": "evaluation",
+        "label": "评测与护栏",
+        "category": "安全评测与护栏工具"
+      },
+      {
+        "id": "privacy",
+        "label": "隐私与脱敏",
+        "category": "数据隐私与脱敏工具"
+      },
+      {
+        "id": "ecosystem",
+        "label": "开源社区与模型",
+        "category": "开源社区与模型平台"
+      }
+    ],
+    "roadmap": {
+      "title": "专题演进与运营商布局",
+      "stages": [
+        {
+          "id": "design",
+          "label": "工具研发"
+        },
+        {
+          "id": "release",
+          "label": "开源发布"
+        },
+        {
+          "id": "validation",
+          "label": "应用验证"
+        },
+        {
+          "id": "ecosystem",
+          "label": "社区协作"
+        }
+      ],
+      "status": "draft"
+    },
+    "drawerLayout": "tools"
   },
   {
     "id": "threats",
@@ -338,7 +858,77 @@
         "label": "原表AI类型",
         "field": "meta.aiType"
       }
-    ]
+    ],
+    "atlasNodes": [
+      {
+        "id": "infra",
+        "label": "产品与基础设施",
+        "category": "AI产品与基础设施安全"
+      },
+      {
+        "id": "agent",
+        "label": "智能体与应用",
+        "category": "智能体与应用安全"
+      },
+      {
+        "id": "model",
+        "label": "模型安全",
+        "category": "模型安全与评测"
+      },
+      {
+        "id": "offense",
+        "label": "AI驱动攻防",
+        "category": "AI驱动攻防"
+      },
+      {
+        "id": "privacy",
+        "label": "数据与隐私",
+        "category": "数据与隐私安全"
+      },
+      {
+        "id": "abuse",
+        "label": "滥用与社会风险",
+        "category": "AI滥用与社会风险"
+      },
+      {
+        "id": "compliance",
+        "label": "治理与合规",
+        "category": "AI治理与合规"
+      },
+      {
+        "id": "capacity",
+        "label": "AI赋能防护",
+        "category": "AI赋能安全能力建设"
+      },
+      {
+        "id": "uncategorized",
+        "label": "待分类",
+        "category": "待分类（原表未标注AI类型）"
+      }
+    ],
+    "roadmap": {
+      "title": "专题演进与运营商布局",
+      "stages": [
+        {
+          "id": "discovery",
+          "label": "风险发现"
+        },
+        {
+          "id": "analysis",
+          "label": "机理研判"
+        },
+        {
+          "id": "mitigation",
+          "label": "防护处置"
+        },
+        {
+          "id": "sharing",
+          "label": "情报共享"
+        }
+      ],
+      "status": "draft"
+    },
+    "drawerLayout": "alerts"
   },
   {
     "id": "orgs",
@@ -356,7 +946,8 @@
     "subCategories": [
       "国内核心联盟(AIIA/AII)",
       "学术与安全协会(CCF)",
-      "开源社区与活动"
+      "开源社区与活动",
+      "国际组织与合作"
     ],
     "subNodes": [
       "AIIA / AII 产业联盟",
@@ -378,6 +969,51 @@
       "participants": "已公开参与机构",
       "deadline": "申报或报名截止时间",
       "opportunity": "合作或参与机会"
-    }
+    },
+    "atlasNodes": [
+      {
+        "id": "domestic",
+        "label": "国内产业联盟",
+        "category": "国内核心联盟(AIIA/AII)"
+      },
+      {
+        "id": "academic",
+        "label": "学术与安全协会",
+        "category": "学术与安全协会(CCF)"
+      },
+      {
+        "id": "community",
+        "label": "开源社区与活动",
+        "category": "开源社区与活动"
+      },
+      {
+        "id": "international",
+        "label": "国际组织与合作",
+        "category": "国际组织与合作"
+      }
+    ],
+    "roadmap": {
+      "title": "专题演进与运营商布局",
+      "stages": [
+        {
+          "id": "participation",
+          "label": "活动参与"
+        },
+        {
+          "id": "cooperation",
+          "label": "联合研究"
+        },
+        {
+          "id": "output",
+          "label": "联合成果"
+        },
+        {
+          "id": "ecosystem",
+          "label": "生态协同"
+        }
+      ],
+      "status": "draft"
+    },
+    "drawerLayout": "events"
   }
 ]

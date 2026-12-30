@@ -1,8 +1,9 @@
 import {esc} from '../state.js';
-export function card(i,label,field){
- const value=esc(i.meta?.[field]||i.research?.[field]||i[field]||i.subject||'');
- const sourceType=i.meta?.sourceType?'<p class="text-xs text-slate-500 line-clamp-1">信息来源类型：'+esc(i.meta.sourceType)+'</p>':'';
- const mustRead=i.priority==='必读推荐'?'<span class="text-[10px] px-2 py-0.5 rounded-md bg-amber-50 text-amber-700 border border-amber-200">必读推荐</span>':'';
- const click='onclick="openDetailModal(\''+i.id+'\')"';
- return '<article '+click+' class="p-4 rounded-xl bg-white border border-lineblue hover:border-cobalt/60 hover:shadow-md transition-all shadow-sm cursor-pointer group"><div class="flex flex-wrap items-center gap-2 mb-2"><span class="text-xs text-cobalt font-semibold">'+esc(i.subCategory)+'</span>'+mustRead+'<span class="text-xs text-slate-500">'+esc(i.source)+'</span><span class="font-mono text-xs text-slate-400 ml-auto">'+esc(i.date||i.originalPeriod||'日期未注明')+'</span></div><h4 class="text-sm sm:text-[15px] font-bold text-navy group-hover:text-cobalt leading-snug mb-2">'+esc(i.title)+'</h4><p class="text-xs sm:text-[13px] text-slate-600 leading-relaxed line-clamp-3 mb-2">'+esc(i.summary)+'</p>'+(value?'<p class="text-xs text-slate-500 line-clamp-1">'+esc(label)+'：'+value+'</p>':'')+sourceType+'<div class="pt-2 mt-2 border-t border-slate-100 flex justify-between text-xs"><span class="text-slate-400">'+esc(i.reviewState||i.priority)+'</span><span class="text-cobalt font-semibold">查看详情 →</span></div></article>';
+export const value=(i,...keys)=>keys.map(k=>i.meta?.[k]??i.research?.[k]??i[k]).find(v=>v!==undefined&&v!==null&&String(v).trim())||'';
+export const pill=(v,kind='blue')=>v?'<span class="record-pill '+kind+'">'+esc(v)+'</span>':'';
+export const datum=(label,text,kind='')=>text?'<div class="record-datum '+kind+'"><strong>'+esc(label)+'</strong><p>'+esc(text)+'</p></div>':'';
+export function record(i,{kind='default',badges=[],extra='',footer='查看详情',dateTile=false}={}){
+ const high=i.priority==='高危预警';
+ const date=String(i.date||i.originalPeriod||'日期未注明'),valid=/^\d{4}-\d{2}-\d{2}$/.test(date);
+ return '<article class="external-card '+kind+(high?' high':'')+'" onclick="openDetailModal(\''+esc(i.id)+'\')">'+(dateTile?'<div class="record-date-tile"><small>'+(valid?esc(date.slice(0,7).replace('-','.')):'日期')+'</small><strong>'+(valid?esc(date.slice(8)):'—')+'</strong></div>':'')+'<div class="record-content"><div class="record-meta">'+badges.join('')+(i.priority==='必读推荐'?pill(i.priority,'gold'):'')+'<time>'+esc(date)+'</time></div><h4>'+esc(i.title)+'</h4><p class="record-summary">'+esc(i.summary)+'</p>'+extra+'<div class="record-footer"><span>'+esc(i.source||'')+'</span><b>'+footer+' →</b></div></div></article>';
 }

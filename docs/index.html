@@ -66,7 +66,7 @@
             全景洞察 &nbsp;持续跟踪
           </h2>
           <p class="text-sm text-blue-100/85 leading-relaxed">
-            围绕国内外政策执法、技术标准、前沿论文、解决方案、开源工具、威胁情报与产业组织七大核心维度，构建可交互、可下钻、持续演进的 AI 安全治理知识库。
+            围绕政策法规与治理动态、技术标准、前沿论文、解决方案、开源工具、威胁情报与产业组织七大核心维度，构建可交互、可下钻、持续演进的 AI 安全治理知识库。
           </p>
         </div>
 
@@ -148,7 +148,7 @@
               <span class="w-1.5 h-4 rounded-full bg-cobalt"></span>
               <h2 class="text-base font-bold text-navy">AI安全治理全景图谱</h2>
             </div>
-            <p class="text-xs text-slate-500 mt-0.5">悬停节点高亮关联分支 · 支持滚轮缩放与拖拽 · 点击节点直达专题详情</p>
+            <p class="text-xs text-slate-500 mt-0.5">点击专题或细分节点下钻 · 金色标识中国移动布局</p>
           </div>
 
           <!-- 三视图分段切换器 -->
@@ -221,24 +221,17 @@
             </g>
           </svg>
 
-          <!-- 顶部微距态势标尺浮层 -->
-          <div class="absolute top-3 left-4 z-20 pointer-events-none hidden sm:flex items-center gap-2 text-[10px] font-mono text-slate-400">
-            <span class="px-2 py-0.5 rounded bg-white/90 border border-lineblue text-navy/80 font-semibold shadow-sm">TOPOLOGY // 07-DIM</span>
-            <span class="px-2 py-0.5 rounded bg-white/75 border border-lineblue/70 text-slate-500">跨维度协同关系网络</span>
+          <div id="atlas-spotlights" class="atlas-spotlights" role="group" aria-label="图谱观察视角">
+            <button id="spotlight-all" aria-pressed="true" onclick="setAtlasSpotlight('all')">全景视角</button>
+            <button id="spotlight-mobile" aria-pressed="false" onclick="setAtlasSpotlight('mobile')"><span class="atlas-gold-dot"></span>中国移动布局</button>
           </div>
-
           <div id="atlas-chart" class="relative z-10 w-full h-[460px] sm:h-[520px]"></div>
-
-          <!-- 左下角图例提示浮层 -->
-          <div id="chart-hint" class="absolute bottom-3 left-4 z-20 pointer-events-none hidden sm:flex items-center gap-3.5 px-3 py-1.5 rounded-lg bg-white/92 border border-lineblue text-[11px] text-slate-500 backdrop-blur-sm shadow-sm">
-            <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-[#0B1F3A] ring-2 ring-sky-300/70"></span>核心枢纽</span>
-            <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-[#1D5BFF]"></span>7大治理维度</span>
-            <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-[#E0F2FE] border border-[#0284C7]"></span>28个细分方向</span>
-            <span class="flex items-center gap-1.5"><span class="w-4 border-t border-dashed border-[#60A5FA]"></span>跨维关联</span>
+          <div id="chart-hint" class="atlas-legend">
+            <span><i class="atlas-blue-dot"></i>治理方向</span><span><i class="atlas-gold-dot"></i>中国移动布局</span>
           </div>
 
           <!-- 右下角快捷缩放与重置控制坞 -->
-          <div class="absolute bottom-3 right-4 z-20 inline-flex items-center rounded-xl bg-white/92 border border-lineblue backdrop-blur-sm shadow-sm overflow-hidden divide-x divide-lineblue">
+          <div id="atlas-zoom-dock" class="absolute bottom-3 right-4 z-20 inline-flex items-center rounded-xl bg-white/92 border border-lineblue backdrop-blur-sm shadow-sm overflow-hidden divide-x divide-lineblue">
             <button
               onclick="zoomAtlas(1.18)"
               title="放大图谱"
@@ -331,7 +324,7 @@
     <div id="drawer-backdrop" onclick="closeDrawer()" class="drawer-backdrop absolute inset-0 bg-[#07162B]/45 backdrop-blur-[2px] opacity-0"></div>
 
     <!-- 右侧抽屉面板 -->
-    <aside id="drawer-panel" class="drawer-panel absolute top-0 right-0 h-full w-full max-w-2xl bg-white shadow-2xl border-l border-lineblue flex flex-col translate-x-full">
+    <aside id="drawer-panel" class="drawer-panel absolute top-0 right-0 h-full w-full atlas-drawer-wide bg-white shadow-2xl border-l border-lineblue flex flex-col translate-x-full">
       <!-- 抽屉顶部专题横幅 -->
       <div class="relative h-32 shrink-0 overflow-hidden bg-navy text-white border-b border-lineblue">
         <div id="drawer-banner-svg" class="absolute inset-0 w-full h-full opacity-90"></div>
@@ -350,8 +343,11 @@
         </div>
       </div>
 
+      <nav id="drawer-tabs" class="atlas-drawer-tabs" aria-label="专题视角"></nav>
+      <div id="drawer-body" class="atlas-drawer-body">
+        
       <!-- 搜索与子类筛选工具栏 -->
-      <div class="px-6 py-4 bg-[#F8FBFF] border-b border-lineblue space-y-3 shrink-0">
+      <div id="drawer-searchbar" class="px-6 py-4 bg-[#F8FBFF] border-b border-lineblue space-y-3">
         <!-- 搜索框 -->
         <div class="relative">
           <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
@@ -373,11 +369,13 @@
         </div>
       </div>
 
+      <div id="drawer-roadmap" class="atlas-roadmap-wrap"></div>
       <!-- 详情列表内容区 -->
-      <div id="drawer-items" class="flex-1 overflow-y-auto px-6 py-5 space-y-3.5 bg-[#FCFDFE]">
+      <div id="drawer-items" class="px-6 py-5 bg-[#FCFDFE]">
         <!-- JS 动态渲染 -->
       </div>
 
+      </div>
       <!-- 抽屉底部采集状态 -->
       <div id="drawer-footer" class="px-6 py-3 border-t border-lineblue bg-white text-xs text-slate-500 flex flex-wrap items-center justify-between gap-2 shrink-0">
         <!-- JS 动态渲染 -->

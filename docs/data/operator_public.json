@@ -1,0 +1,1405 @@
+[
+  {
+    "id": "op-cmcc-agent-standard",
+    "operator": "mobile",
+    "dimension": "standards",
+    "nodeIds": [
+      "national"
+    ],
+    "stageIds": [
+      "initiation"
+    ],
+    "title": "智能体应用安全基本要求（强制性国家标准计划）",
+    "source": "全国标准信息公共服务平台",
+    "date": "2026-06-27",
+    "sourceUrl": "https://std.samr.gov.cn/gb/search/gbDetailedCNF?id=558A5B599E7FC47DE06397BE0A0AB03C",
+    "summary": "国家标准计划20263116-Q-252已下达，中国移动通信集团有限公司列为主要起草单位之一，TC260归口及执行。",
+    "subCategory": "国家标准(TC260/TC28)",
+    "evidenceType": "官方标准计划",
+    "role": "主要起草单位",
+    "research": {
+      "standardId": "20263116-Q-252",
+      "workingGroup": "TC260",
+      "stage": "项目计划下达",
+      "lead": "中国移动通信集团有限公司等"
+    },
+    "attribution": {
+      "unitGroup": "center",
+      "basis": "project-review",
+      "workGroup": "external"
+    }
+  },
+  {
+    "id": "op-cmcc-gti",
+    "operator": "mobile",
+    "dimension": "orgs",
+    "nodeIds": [
+      "international"
+    ],
+    "stageIds": [
+      "output"
+    ],
+    "title": "中国移动联合GTI发布人工智能安全治理倡议",
+    "source": "中国移动集团新闻",
+    "date": "2026-07-09",
+    "sourceUrl": "https://www1.10086.cn/aboutus/news/groupnews/index_detail_55417.html",
+    "summary": "在GTI国际论坛共同发起AI安全治理倡议，围绕统筹谋划、固本强基、内生治理和开放协同提出合作方向。",
+    "subCategory": "国际组织与合作",
+    "evidenceType": "企业官方发布",
+    "role": "联合发起",
+    "research": {},
+    "attribution": {
+      "unitGroup": "center",
+      "basis": "project-review",
+      "workGroup": "external"
+    },
+    "additionalMappings": [
+      {
+        "dimension": "policy",
+        "subCategory": "治理实践与生态协同",
+        "nodeIds": [],
+        "stageIds": [
+          "implementation"
+        ],
+        "research": {
+          "participants": "中国移动、GTI及合作伙伴",
+          "work": "共同倡议跨产业人工智能安全治理合作。",
+          "progress": "2026年7月9日公开发布。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "op-cmcc-sim-gateway",
+    "operator": "mobile",
+    "dimension": "solutions",
+    "nodeIds": [
+      "runtime"
+    ],
+    "stageIds": [
+      "validation"
+    ],
+    "title": "超级SIM大模型安全网关通过产品认证",
+    "source": "中国通信企业协会（来源：人民邮电报）",
+    "date": "2026-02-05",
+    "sourceUrl": "https://www.cace.org.cn/News/Ncontent?key=add5802e18120cd85a27e8e5831d2547",
+    "summary": "公开报道显示，中移互联网研发的网关获得网络安全产品认证，涵盖身份权限、模型交互防护与密态计算，并披露广东、四川落地案例。",
+    "subCategory": "AI运行时安全",
+    "evidenceType": "行业媒体报道",
+    "role": "产品研发与应用",
+    "research": {
+      "vendor": "中移互联网",
+      "product": "超级SIM大模型安全网关",
+      "evidence": "据公开报道，获得网络安全产品认证；相关应用案例亦由报道披露。"
+    },
+    "attribution": {
+      "unitGroup": "other",
+      "basis": "public-source",
+      "workGroup": "external"
+    }
+  },
+  {
+    "id": "op-ct-aigc-evaluation",
+    "operator": "telecom",
+    "dimension": "solutions",
+    "nodeIds": [
+      "evaluation"
+    ],
+    "stageIds": [
+      "deployment"
+    ],
+    "title": "AIGC安全测评平台",
+    "source": "天翼AI开放平台",
+    "date": "",
+    "sourceUrl": "https://www.teleai.com.cn/product/SecurityEvaluation",
+    "summary": "官方产品页面介绍了面向生成式AI的自动化安全测评能力，覆盖文本、图像、语音等模态及多类风险。页面未注明发布日期。",
+    "subCategory": "AI安全评估/红队",
+    "evidenceType": "企业官方产品页",
+    "role": "能力提供方",
+    "research": {
+      "product": "AIGC安全测评平台",
+      "capabilities": "多模态安全测评、风险挖掘、自动化评估"
+    }
+  },
+  {
+    "id": "op-ct-teleai-paper",
+    "operator": "telecom",
+    "dimension": "papers",
+    "nodeIds": [
+      "evaluation"
+    ],
+    "stageIds": [
+      "evaluation"
+    ],
+    "title": "TeleAI-Safety：大模型安全评测框架与基准",
+    "source": "arXiv",
+    "date": "2025-12-05",
+    "sourceUrl": "https://arxiv.org/abs/2512.05485",
+    "summary": "研究提出模块化、可复现的大模型安全评测框架及基准，分析安全干预与任务效用之间的关系。按预印本记录，不视为已正式发表。",
+    "subCategory": "评测与度量",
+    "evidenceType": "学术预印本",
+    "role": "研究成果",
+    "research": {
+      "question": "大模型安全评测方法的标准化与复现性",
+      "contribution": "统一化安全评测框架与基准",
+      "evaluation": "公开论文报告多模型实验结果。"
+    },
+    "additionalMappings": [
+      {
+        "dimension": "opensource",
+        "subCategory": "安全评测与护栏工具",
+        "nodeIds": [
+          "evaluation"
+        ],
+        "stageIds": [
+          "release"
+        ],
+        "research": {
+          "purpose": "大模型安全评测研究工具；仓库README注明Apache-2.0许可。",
+          "maintenance": "项目公开仓库见来源2。"
+        }
+      }
+    ],
+    "sourceUrls": [
+      "https://github.com/Tele-EVOL/TeleAI-Safety"
+    ]
+  },
+  {
+    "id": "op-cu-intrinsic",
+    "operator": "unicom",
+    "dimension": "solutions",
+    "nodeIds": [
+      "governance"
+    ],
+    "stageIds": [
+      "prototype"
+    ],
+    "title": "联通研究院人工智能内生安全一体化解决方案",
+    "source": "通信世界网（来源：中国联通研究院）",
+    "date": "2024-11-21",
+    "sourceUrl": "https://www.cww.net.cn/article?id=595531",
+    "summary": "公开展示的可信增强服务平台包含训练数据合规检测、模型可信增强与生成内容安全评测。现有来源表明成果已展出，未据此推断大规模商用。 2025年联通研究院另公开发布人工智能安全治理服务平台；暂按同一治理能力线跟踪，版本对应关系待核验。",
+    "subCategory": "AI治理平台",
+    "evidenceType": "行业媒体报道",
+    "role": "方案研发",
+    "research": {
+      "vendor": "中国联通研究院",
+      "product": "人工智能内生安全一体化解决方案"
+    },
+    "sourceUrls": [
+      "https://www.secrss.com/articles/81208"
+    ]
+  },
+  {
+    "id": "op-cu-c114-ai-security",
+    "operator": "unicom",
+    "dimension": "solutions",
+    "nodeIds": [
+      "operations"
+    ],
+    "stageIds": [
+      "prototype"
+    ],
+    "title": "“墨攻”安全运营服务平台",
+    "source": "C114通信网",
+    "date": "2025-04-28",
+    "sourceUrl": "https://www.c114.com.cn/news/119/a1288311.html",
+    "summary": "2025年C114报道联通AI安全方案及墨攻智能体；2026年集团新闻进一步披露墨攻基于AI智能体开展安全运营协同、资产管理、风险识别和处置。 中国联通2026年第三季度报告进一步披露开放联通墨攻安全平台。",
+    "subCategory": "AI赋能安全运营",
+    "evidenceType": "行业媒体报道",
+    "role": "公开介绍",
+    "research": {
+      "product": "墨攻安全运营服务平台",
+      "capabilities": "AI智能体辅助安全运营与协同处置。",
+      "evidence": "2025年C114与2026年集团公开报道。；2026年第三季度报告补充披露平台开放。"
+    },
+    "sourceUrls": [
+      "https://www.chinaunicom.com.cn/43/menu01/1/news?id=75cda344-77d8-4f95-849d-4a27a931d225",
+      "https://static.cninfo.com.cn/finalpage/2026-10-30/1225641798.PDF"
+    ]
+  },
+  {
+    "id": "op-cmcc-governance-center",
+    "operator": "mobile",
+    "dimension": "policy",
+    "nodeIds": [],
+    "stageIds": [
+      "implementation"
+    ],
+    "title": "中国移动人工智能安全治理研究中心成立",
+    "source": "C114通信网",
+    "date": "2025-07-27",
+    "sourceUrl": "https://www.c114.com.cn/news/118/a1293739.html",
+    "summary": "2025世界人工智能大会期间，中国移动举办大模型产业创新论坛，公布人工智能安全治理研究中心成立。",
+    "subCategory": "治理体系与制度建设",
+    "evidenceType": "公开发布报道",
+    "role": "组织建设",
+    "research": {
+      "participants": "中国移动",
+      "work": "设立专业研究中心，作为人工智能安全治理研究的组织载体。",
+      "progress": "2025年7月27日公开宣布成立。",
+      "value": "研判：有助于集中专业力量开展治理研究和安全能力建设。"
+    },
+    "attribution": {
+      "unitGroup": "center",
+      "basis": "public-source",
+      "workGroup": "internal"
+    },
+    "sourceUrls": [
+      "https://m.c114.com.cn/w118-1296235.html"
+    ]
+  },
+  {
+    "id": "op-cmcc-gti-governance-whitepaper",
+    "operator": "mobile",
+    "dimension": "policy",
+    "nodeIds": [],
+    "stageIds": [
+      "planning"
+    ],
+    "title": "联合发布《GTI人工智能安全治理技术白皮书》",
+    "source": "C114通信网",
+    "date": "2026-09-08",
+    "sourceUrl": "https://www.c114.com.cn/news/16/a1317258.html",
+    "summary": "第三届GTI数智香江国际论坛上，GTI联合中国移动与20余家全球合作伙伴发布人工智能安全治理技术白皮书及安全能力体系，推动治理协同实践。",
+    "subCategory": "治理理念与研究成果",
+    "evidenceType": "公开发布报道",
+    "role": "联合发布",
+    "research": {
+      "participants": "GTI、中国移动及20余家全球伙伴（报道未逐一列示）",
+      "work": "面向人工智能全链条安全挑战，组织产业伙伴开展治理体系研究。",
+      "progress": "白皮书及安全能力体系已公开发布。",
+      "value": "研判：为产业安全治理技术路径及协同建设提供参考。"
+    },
+    "attribution": {
+      "unitGroup": "center",
+      "basis": "project-review",
+      "workGroup": "external"
+    },
+    "additionalMappings": [
+      {
+        "dimension": "orgs",
+        "subCategory": "国际组织与合作",
+        "nodeIds": [
+          "international"
+        ],
+        "stageIds": [
+          "output"
+        ],
+        "research": {
+          "organization": "GTI",
+          "outcomes": "联合发布人工智能安全治理技术白皮书及安全能力体系。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "op-ct-agent-governance-whitepaper",
+    "operator": "telecom",
+    "dimension": "policy",
+    "nodeIds": [],
+    "stageIds": [
+      "planning"
+    ],
+    "title": "联合发布《AI智能体安全治理白皮书》",
+    "source": "上海交通大学新闻网",
+    "date": "2025-09-16",
+    "sourceUrl": "https://news.sjtu.edu.cn/jdyw/20250925/214679.html",
+    "summary": "中国电信联合研究机构、高校和企业发布白皮书，梳理智能体感知、决策、记忆与执行风险，提出全层级、全生命周期防护框架和33项安全防治措施与建议。",
+    "subCategory": "治理理念与研究成果",
+    "evidenceType": "公开发布报道",
+    "role": "联合发布",
+    "research": {
+      "participants": "中国电信、公安部第三研究所、华为、信息安全研究杂志社、蚂蚁集团、清华大学、上海交通大学等",
+      "work": "研究智能体关键环节安全风险与全生命周期治理方法。",
+      "progress": "2025年9月16日发布白皮书。",
+      "value": "研判：为行业智能体风险识别和安全治理提供研究参考。"
+    }
+  },
+  {
+    "id": "op-cu-intrinsic-governance-whitepaper",
+    "operator": "unicom",
+    "dimension": "policy",
+    "nodeIds": [],
+    "stageIds": [
+      "planning"
+    ],
+    "title": "牵头发布《人工智能内生安全白皮书（2024）》",
+    "source": "通信世界网",
+    "date": "2024-05-09",
+    "sourceUrl": "https://www.cww.net.cn/article?id=589859",
+    "summary": "中国联通牵头发布人工智能内生安全白皮书，联合行业研究机构、技术企业开展编制工作，面向人工智能内生安全技术发展提供研究参考。",
+    "subCategory": "治理理念与研究成果",
+    "evidenceType": "公开发布报道",
+    "role": "牵头发布",
+    "research": {
+      "participants": "中国联通，国家计算机网络应急技术处理协调中心、中国软件评测中心、中国信通院、华为、百度网讯等支持单位",
+      "work": "组织产业共同研究人工智能内生安全。",
+      "progress": "2024年5月9日公开发布白皮书。",
+      "value": "研判：有助于行业形成内生安全治理的共识和技术参考。"
+    }
+  },
+  {
+    "id": "op-cmcc-ai-safety-whitepaper-2024",
+    "operator": "mobile",
+    "title": "发布《中国移动人工智能安全白皮书》",
+    "date": "2024-06-27",
+    "source": "C114通信网",
+    "sourceUrl": "https://www.c114.com.cn/other/241/a1266714.html",
+    "summary": "在MWC上海网络发展与安全技术论坛发布白皮书，分别研究AI自身风险防控与AI赋能网信安全，梳理相关建设举措和应用方向。",
+    "evidenceType": "行业媒体报道",
+    "role": "发布方",
+    "dimension": "policy",
+    "subCategory": "治理理念与研究成果",
+    "nodeIds": [],
+    "stageIds": [
+      "planning"
+    ],
+    "research": {
+      "work": "研究AI安全风险防控和AI赋能网信安全。",
+      "progress": "2024年6月27日公开发布。"
+    }
+  },
+  {
+    "id": "op-cmcc-agent-whitepaper-2025",
+    "operator": "mobile",
+    "title": "发布《智能体安全技术白皮书》",
+    "date": "",
+    "source": "C114通信网",
+    "sourceUrl": "https://m.c114.com.cn/w118-1296235.html",
+    "summary": "2025年9月2日C114专访明确研究中心已发布智能体安全技术白皮书；具体发布日尚待独立原文确认。",
+    "evidenceType": "行业媒体报道",
+    "role": "成果发布",
+    "dimension": "policy",
+    "subCategory": "治理理念与研究成果",
+    "nodeIds": [],
+    "stageIds": [
+      "planning"
+    ],
+    "research": {
+      "participants": "中国移动人工智能安全治理研究中心",
+      "work": "开展智能体安全治理技术研究。",
+      "progress": "截至2025年9月2日公开报道已发布。"
+    },
+    "attribution": {
+      "unitGroup": "center",
+      "basis": "public-source",
+      "workGroup": "external"
+    }
+  },
+  {
+    "id": "op-cmcc-ethics-review",
+    "operator": "mobile",
+    "title": "AI算法科技伦理审查机制",
+    "date": "2026-03-26",
+    "source": "中国移动有限公司2025年可持续发展报告",
+    "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0326/2026032602036_c.pdf",
+    "summary": "2025年度报告披露公司制定AI算法科技伦理审查要求，研发过程中开展审查并宣贯管理细则。日期为公开报告披露日，制度制定日未披露。",
+    "evidenceType": "公开年度报告",
+    "role": "制度建设",
+    "dimension": "policy",
+    "subCategory": "治理体系与制度建设",
+    "nodeIds": [],
+    "stageIds": [
+      "oversight"
+    ],
+    "research": {
+      "participants": "中国移动有限公司",
+      "work": "落实算法研发科技伦理审查及相关制度宣贯。",
+      "progress": "2025年度公开报告披露已有审查机制。"
+    },
+    "attribution": {
+      "unitGroup": "unknown",
+      "basis": "unverified",
+      "workGroup": "internal"
+    }
+  },
+  {
+    "id": "op-cmcc-standard-practice",
+    "operator": "mobile",
+    "title": "人工智能安全国家标准贯穿应用实践交流",
+    "date": "2025-07-03",
+    "source": "通信世界网",
+    "sourceUrl": "https://www.cww.net.cn/article?id=602035",
+    "summary": "在TC260主办的活动中，中国移动研究院分享人工智能安全研究与实践，介绍模型研发、训练数据、安全测评等环节的管控工作。",
+    "evidenceType": "行业媒体报道",
+    "role": "实践交流",
+    "dimension": "policy",
+    "subCategory": "治理实践与生态协同",
+    "nodeIds": [],
+    "stageIds": [
+      "implementation"
+    ],
+    "research": {
+      "participants": "中国移动研究院、TC260",
+      "work": "分享模型安全生产与标准应用实践。",
+      "progress": "在国家标准贯穿应用活动公开交流。"
+    }
+  },
+  {
+    "id": "op-cmcc-ai-evaluation-platform",
+    "operator": "mobile",
+    "title": "中国移动人工智能安全评测平台",
+    "date": "2025-10-11",
+    "source": "中国移动研究院（新浪财经转载）",
+    "sourceUrl": "https://finance.sina.com.cn/stock/relnews/cn/2025-10-13/doc-inftucqh5059454.shtml",
+    "summary": "研究中心研发并发布AI安全评测平台。发布时披露四类安全维度、37项指标，已在五地大模型产业创新基地试点，通过国家标准应用实践案例入库；此为当时公开口径。",
+    "evidenceType": "机构公开发布",
+    "role": "研发与试点",
+    "dimension": "solutions",
+    "subCategory": "AI安全评估/红队",
+    "nodeIds": [
+      "evaluation"
+    ],
+    "stageIds": [
+      "validation"
+    ],
+    "research": {
+      "vendor": "中国移动人工智能安全治理研究中心",
+      "product": "人工智能安全评测平台",
+      "capabilities": "模型算法、数据、环境与伦理合规评测",
+      "evidence": "2025年发布时披露5地试点及标准应用实践案例入库。"
+    },
+    "additionalMappings": [
+      {
+        "dimension": "policy",
+        "subCategory": "治理实践与生态协同",
+        "nodeIds": [],
+        "stageIds": [
+          "implementation"
+        ],
+        "research": {
+          "participants": "中国移动人工智能安全治理研究中心",
+          "work": "将国际标准与GB/T 45654-2025转化为评测能力。",
+          "progress": "公开披露已入选国家标准应用实践案例库。"
+        }
+      }
+    ],
+    "attribution": {
+      "unitGroup": "center",
+      "basis": "public-source",
+      "workGroup": "external"
+    }
+  },
+  {
+    "id": "op-cmcc-x-s-aia",
+    "operator": "mobile",
+    "title": "ITU-T X.S-AIA：智能体安全要求与指南",
+    "date": "2025-04-17",
+    "source": "ITU-T 工作计划",
+    "sourceUrl": "https://www.itu.int/ITU-T/workprog/wp_item.aspx?isn=22272",
+    "summary": "ITU-T SG17在研建议书，覆盖智能体感知认知、规划、记忆和行动的安全要求。中国移动研究院公开宣布牵头立项；ITU工作计划显示仍在研究中。",
+    "evidenceType": "国际标准在研项目",
+    "role": "牵头推动立项、支持成员",
+    "dimension": "standards",
+    "subCategory": "国际标准(ISO/ITU/3GPP/ETSI)",
+    "nodeIds": [
+      "international"
+    ],
+    "stageIds": [
+      "draft"
+    ],
+    "research": {
+      "standardId": "X.S-AIA",
+      "workingGroup": "ITU-T SG17",
+      "stage": "Under study（在研）",
+      "technicalScope": "智能体关键能力的安全要求及防护指南。",
+      "position": "中国移动为支持成员；研究院公开披露牵头立项。",
+      "nextStep": "ITU工作计划预计2027年9月，非已发布。"
+    },
+    "sourceUrls": [
+      "https://finance.sina.com.cn/roll/2025-04-24/doc-ineuhpwt2762200.shtml",
+      "https://www.cww.net.cn/article?id=599900"
+    ],
+    "attribution": {
+      "unitGroup": "center",
+      "basis": "public-source",
+      "workGroup": "external"
+    }
+  },
+  {
+    "id": "op-cmcc-x-s-aiai",
+    "operator": "mobile",
+    "title": "ITU-T X.S-AIAI：智能体调用安全框架与要求",
+    "date": "",
+    "source": "ITU-T 工作计划",
+    "sourceUrl": "https://www.itu.int/ITU-T/workprog/wp_item.aspx?isn=23941",
+    "summary": "ITU-T SG17在研项目，研究智能体调用其他智能体、工具和模块化能力单元时的安全问题及全流程保护框架。官方记录列中国移动为支持成员。",
+    "evidenceType": "国际标准在研项目",
+    "role": "支持成员、编辑参与",
+    "dimension": "standards",
+    "subCategory": "国际标准(ISO/ITU/3GPP/ETSI)",
+    "nodeIds": [
+      "international"
+    ],
+    "stageIds": [
+      "draft"
+    ],
+    "research": {
+      "standardId": "X.S-AIAI",
+      "workingGroup": "ITU-T SG17 Q16/17",
+      "stage": "Under study（在研）",
+      "technicalScope": "面向智能体能力调用的安全框架",
+      "nextStep": "ITU工作计划预计2028年3月，非已发布。"
+    }
+  },
+  {
+    "id": "op-cmcc-yd7173",
+    "operator": "mobile",
+    "title": "YD/T 7173—2026 人工智能 安全治理 系统风险管理能力要求",
+    "date": "2026-07-15",
+    "source": "全国标准信息公共服务平台",
+    "sourceUrl": "https://std.samr.gov.cn/hb/search/stdHBDetailed?id=5A166B0E8BF72BDAE06397BE0A0A0423",
+    "summary": "通信行业标准关注AI系统组织、流程和风险防护能力。中国移动通信集团有限公司列为主要起草单位，2026年11月1日实施。",
+    "evidenceType": "官方标准信息",
+    "role": "主要起草单位",
+    "dimension": "standards",
+    "subCategory": "行业标准(CCSA/MIIT)",
+    "nodeIds": [
+      "industry"
+    ],
+    "stageIds": [
+      "publication"
+    ],
+    "research": {
+      "standardId": "YD/T 7173—2026",
+      "workingGroup": "CCSA",
+      "stage": "发布并实施",
+      "technicalScope": "人工智能系统风险管理能力。"
+    }
+  },
+  {
+    "id": "op-cmcc-anqi",
+    "operator": "mobile",
+    "title": "“安麒”专家型数字员工",
+    "date": "2024-10-12",
+    "source": "中国移动集团新闻",
+    "sourceUrl": "https://www.10086.cn/aboutus/news/groupnews/index_detail_50810.html",
+    "summary": "中国移动发布AI驱动的安全数字员工，面向安全知识查询、风险检测与合规审查等业务，公开报道已用于网站和软件组件检测。",
+    "evidenceType": "企业官方发布",
+    "role": "研发与应用",
+    "dimension": "solutions",
+    "subCategory": "AI赋能安全运营",
+    "nodeIds": [
+      "operations"
+    ],
+    "stageIds": [
+      "deployment"
+    ],
+    "research": {
+      "product": "安麒",
+      "capabilities": "安全知识查询、风险检测与安全运营辅助。",
+      "evidence": "集团新闻披露实际检测应用。"
+    },
+    "sourceUrls": [
+      "https://m.c114.com.cn/w118-1312334.html"
+    ]
+  },
+  {
+    "id": "op-cmcc-idaas-agent",
+    "operator": "mobile",
+    "title": "IDaaS·可信云网智能体安全中心",
+    "date": "",
+    "source": "C114通信网",
+    "sourceUrl": "https://m.c114.com.cn/w118-1312334.html",
+    "summary": "公开报道介绍依托号卡资源和IDaaS平台，将用户级权限控制与智能体凭证管理结合，面向智能体身份和权限风险。",
+    "evidenceType": "行业媒体报道",
+    "role": "公开产品介绍",
+    "dimension": "solutions",
+    "subCategory": "Agent/Agentic AI安全",
+    "nodeIds": [
+      "agent"
+    ],
+    "stageIds": [
+      "prototype"
+    ],
+    "research": {
+      "product": "IDaaS·可信云网智能体安全中心",
+      "capabilities": "智能体身份认证、权限控制、凭证管理。"
+    }
+  },
+  {
+    "id": "op-cmcc-aigc-telecom-content",
+    "operator": "mobile",
+    "title": "通信网AIGC识别处理模型",
+    "date": "",
+    "source": "C114通信网",
+    "sourceUrl": "https://m.c114.com.cn/w118-1312334.html",
+    "summary": "集团公开报道披露通信网合成内容识别模型应用于短彩信治理，面向违规合成音视频开展甄别研判。",
+    "evidenceType": "行业媒体报道",
+    "role": "研发与应用",
+    "dimension": "solutions",
+    "subCategory": "AI运行时安全",
+    "nodeIds": [
+      "runtime"
+    ],
+    "stageIds": [
+      "deployment"
+    ],
+    "research": {
+      "product": "通信网AIGC识别处理模型",
+      "scenarios": "短彩信内容治理",
+      "evidence": "公开报道披露已用于日常治理。"
+    }
+  },
+  {
+    "id": "op-cmcc-anlin",
+    "operator": "mobile",
+    "title": "“安麟”数字智库",
+    "date": "",
+    "source": "C114通信网",
+    "sourceUrl": "https://m.c114.com.cn/w118-1312334.html",
+    "summary": "公开报道介绍面向网信安全工作的数字智库，汇聚规范、技术方案、安全情报和实践案例等知识，用于安全专业知识支撑。",
+    "evidenceType": "行业媒体报道",
+    "role": "研发成果",
+    "dimension": "solutions",
+    "subCategory": "AI赋能安全运营",
+    "nodeIds": [
+      "operations"
+    ],
+    "stageIds": [
+      "prototype"
+    ],
+    "research": {
+      "product": "安麟数字智库",
+      "positioning": "网信安全专业知识底座。"
+    }
+  },
+  {
+    "id": "op-cmcc-ai-range",
+    "operator": "mobile",
+    "title": "AI+安全数智靶场与技能竞赛应用",
+    "date": "2025-12-23",
+    "source": "中国移动集团新闻",
+    "sourceUrl": "https://www.10086.cn/aboutus/news/groupnews/index_detail_54182.html",
+    "summary": "集团新闻披露2025年网络安全技能竞赛采用AI+安全数智靶场及自主研发的自动化安全测试智能体，开展人才培养与能力验证。日期为报道日。",
+    "evidenceType": "企业官方发布",
+    "role": "实战验证",
+    "dimension": "solutions",
+    "subCategory": "AI安全评估/红队",
+    "nodeIds": [
+      "evaluation"
+    ],
+    "stageIds": [
+      "validation"
+    ],
+    "research": {
+      "product": "AI+安全数智靶场",
+      "scenarios": "网络安全竞技与能力验证。"
+    }
+  },
+  {
+    "id": "op-cmcc-watermark-paper",
+    "operator": "mobile",
+    "title": "基于生成式因果语言模型的水印嵌入与检测",
+    "date": "",
+    "source": "电信科学",
+    "sourceUrl": "https://www.telecomsci.com/zh/article/doi/10.11959/j.issn.1000-0801.2023179/",
+    "summary": "中国移动研究院的2023年研究提出在文本生成环节嵌入水印，并验证一定程度文本编辑后的检出能力。",
+    "evidenceType": "期刊论文",
+    "role": "研究成果",
+    "dimension": "papers",
+    "subCategory": "AIGC安全",
+    "nodeIds": [
+      "aigc"
+    ],
+    "stageIds": [
+      "publication"
+    ],
+    "research": {
+      "question": "生成文本来源识别与版权保护",
+      "contribution": "低耦合文本水印嵌入和检测方法",
+      "evaluation": "论文报告编辑扰动下的水印检出实验。"
+    },
+    "attribution": {
+      "unitGroup": "other",
+      "basis": "public-source",
+      "workGroup": "external"
+    }
+  },
+  {
+    "id": "op-cmcc-safedialbench",
+    "operator": "mobile",
+    "title": "SafeDialBench：多轮对话大模型安全评测基准",
+    "date": "2025-02-16",
+    "source": "arXiv / 项目公开仓库",
+    "sourceUrl": "https://arxiv.org/abs/2502.11090",
+    "summary": "南京大学等机构与中国移动研究院、中移（苏州）软件合作研究面向多轮对话的安全评测基准，提供公开数据集与评估资源。以预印本记录。",
+    "evidenceType": "合作研究与公开仓库",
+    "role": "联合研究参与",
+    "dimension": "papers",
+    "subCategory": "评测与度量",
+    "nodeIds": [
+      "evaluation"
+    ],
+    "stageIds": [
+      "evaluation"
+    ],
+    "research": {
+      "question": "多轮对话安全测评",
+      "contribution": "细粒度多轮安全评测基准",
+      "evaluation": "预印本报告多模型比较实验。"
+    },
+    "additionalMappings": [
+      {
+        "dimension": "opensource",
+        "subCategory": "安全评测与护栏工具",
+        "nodeIds": [
+          "evaluation"
+        ],
+        "stageIds": [
+          "release"
+        ],
+        "research": {
+          "purpose": "用于多轮对话模型安全评估的研究数据集。",
+          "limits": "仅索引公开研究来源，不收录具体测试内容。"
+        }
+      }
+    ],
+    "sourceUrls": [
+      "https://safedialbench.github.io/",
+      "https://github.com/drivetosouth/SafeDialBench-Dataset"
+    ]
+  },
+  {
+    "id": "op-joint-gbt45958",
+    "operator": "mobile",
+    "title": "GB/T 45958-2025 网络安全技术 人工智能计算平台安全框架",
+    "date": "2025-08-01",
+    "source": "全国标准信息公共服务平台",
+    "sourceUrl": "https://std.samr.gov.cn/gb/search/gbDetailedCNF?id=3B46A026CC68469CE06397BE0A0AEEB8",
+    "summary": "国家标准平台列明中国移动通信集团有限公司、中国电信股份有限公司、中国联合网络通信有限公司广东省分公司均为主要起草单位；2026年2月1日实施。",
+    "evidenceType": "官方标准信息",
+    "role": "主要起草单位（中国移动通信集团有限公司）",
+    "dimension": "standards",
+    "subCategory": "国家标准(TC260/TC28)",
+    "nodeIds": [
+      "national"
+    ],
+    "stageIds": [
+      "publication"
+    ],
+    "research": {
+      "standardId": "GB/T 45958-2025",
+      "workingGroup": "TC260",
+      "stage": "已发布并实施",
+      "technicalScope": "人工智能计算平台安全框架。"
+    },
+    "coOperators": [
+      {
+        "operator": "telecom",
+        "role": "主要起草单位（中国电信股份有限公司）"
+      },
+      {
+        "operator": "unicom",
+        "role": "主要起草单位（中国联通广东省分公司）"
+      }
+    ]
+  },
+  {
+    "id": "op-joint-yd7351",
+    "operator": "mobile",
+    "title": "YD/T 7351—2026 面向机器学习的电信数据规范 数据安全能力成熟度评估方法",
+    "date": "2026-08-17",
+    "source": "全国标准信息公共服务平台",
+    "sourceUrl": "https://std.samr.gov.cn/hb/search/stdHBDetailed?id=60607FBFA6C21E09E06397BE0A0ACF94",
+    "summary": "标准平台列出三家运营商集团为主要起草单位，标准2026年12月1日实施。适用范围为机器学习电信数据安全能力评价的分级、方法与流程。",
+    "evidenceType": "官方标准信息",
+    "role": "主要起草单位（中国移动通信集团有限公司）",
+    "dimension": "standards",
+    "subCategory": "行业标准(CCSA/MIIT)",
+    "nodeIds": [
+      "industry"
+    ],
+    "stageIds": [
+      "publication"
+    ],
+    "research": {
+      "standardId": "YD/T 7351—2026",
+      "workingGroup": "CCSA",
+      "stage": "已发布并实施",
+      "technicalScope": "机器学习电信数据安全能力评价的分级、方法与流程。"
+    },
+    "coOperators": [
+      {
+        "operator": "telecom",
+        "role": "主要起草单位（中国电信集团有限公司）"
+      },
+      {
+        "operator": "unicom",
+        "role": "主要起草单位（中国联合网络通信集团有限公司）"
+      }
+    ]
+  },
+  {
+    "id": "op-joint-yd7352",
+    "operator": "mobile",
+    "title": "YD/T 7352—2026 面向机器学习的电信数据规范 数据安全能力成熟度",
+    "date": "2026-08-17",
+    "source": "全国标准信息公共服务平台",
+    "sourceUrl": "https://std.samr.gov.cn/hb/search/stdHBDetailed?id=60607FBFA6C31E09E06397BE0A0ACF94",
+    "summary": "标准平台列出三家运营商集团为主要起草单位，标准2026年12月1日实施。适用范围为机器学习场景电信数据全生命周期安全管理、能力分级及个人信息保护。",
+    "evidenceType": "官方标准信息",
+    "role": "主要起草单位（中国移动通信集团有限公司）",
+    "dimension": "standards",
+    "subCategory": "行业标准(CCSA/MIIT)",
+    "nodeIds": [
+      "industry"
+    ],
+    "stageIds": [
+      "publication"
+    ],
+    "research": {
+      "standardId": "YD/T 7352—2026",
+      "workingGroup": "CCSA",
+      "stage": "已发布并实施",
+      "technicalScope": "机器学习场景电信数据全生命周期安全管理、能力分级及个人信息保护。"
+    },
+    "coOperators": [
+      {
+        "operator": "telecom",
+        "role": "主要起草单位（中国电信集团有限公司）"
+      },
+      {
+        "operator": "unicom",
+        "role": "主要起草单位（中国联合网络通信集团有限公司）"
+      }
+    ]
+  },
+  {
+    "id": "op-ct-ai-ethics",
+    "operator": "telecom",
+    "title": "生成式AI内容审核及科技伦理治理机制",
+    "date": "",
+    "source": "中国电信集团2024年可持续发展（社会责任）报告",
+    "sourceUrl": "https://www.chinatelecom.com.cn/ct/shzr/2024SHZR/202506/P020250627514917852180.pdf",
+    "summary": "2024年报告披露公司建立AIGC内容审核和验证机制，明确业务责任，并在内容生成过程中开展伦理风险评估与持续监控。报告期为2024年。",
+    "evidenceType": "公开年度报告",
+    "role": "制度与治理实践",
+    "dimension": "policy",
+    "subCategory": "治理体系与制度建设",
+    "nodeIds": [],
+    "stageIds": [
+      "oversight"
+    ],
+    "research": {
+      "participants": "中国电信集团",
+      "work": "建立AIGC内容审核验证及伦理风险评估机制。",
+      "progress": "2024年度报告公开披露。"
+    }
+  },
+  {
+    "id": "op-ct-llm-protection-platform",
+    "operator": "telecom",
+    "title": "一站式大模型安全能力平台",
+    "date": "2025-05-14",
+    "source": "C114通信网",
+    "sourceUrl": "https://www.c114.com.cn/news/117/a1288965.html",
+    "summary": "公开报道介绍中国电信一站式大模型安全能力平台，将风险评测、纵深防护和持续运营进行整合；日期为报道日。",
+    "evidenceType": "行业媒体报道",
+    "role": "平台发布",
+    "dimension": "solutions",
+    "subCategory": "AI治理平台",
+    "nodeIds": [
+      "governance"
+    ],
+    "stageIds": [
+      "prototype"
+    ],
+    "research": {
+      "vendor": "天翼安全",
+      "product": "一站式大模型安全能力平台",
+      "capabilities": "风险评测、纵深防护、持续运营。"
+    }
+  },
+  {
+    "id": "op-ct-jianwei",
+    "operator": "telecom",
+    "title": "“见微”安全大模型2.0",
+    "date": "2024-05-25",
+    "source": "C114通信网",
+    "sourceUrl": "https://www.c114.com.cn/news/117/a1263857.html",
+    "summary": "中国电信在数字中国建设峰会期间发布见微安全大模型2.0，面向网络安全运营提供人工智能赋能；后续公开报道披露模型继续用于AI安全防护体系。",
+    "evidenceType": "行业媒体报道",
+    "role": "研发与发布",
+    "dimension": "solutions",
+    "subCategory": "AI赋能安全运营",
+    "nodeIds": [
+      "operations"
+    ],
+    "stageIds": [
+      "prototype"
+    ],
+    "research": {
+      "product": "见微安全大模型2.0",
+      "positioning": "AI赋能网络安全运营。"
+    },
+    "sourceUrls": [
+      "https://www.chinatelecom.com.cn/ct/news/jtxw/160800.html"
+    ]
+  },
+  {
+    "id": "op-ct-yunxi",
+    "operator": "telecom",
+    "title": "云悉·AI一体化安全防护平台",
+    "date": "",
+    "source": "C114通信网",
+    "sourceUrl": "https://www.c114.com.cn/news/117/a1317477.html",
+    "summary": "公开报道披露以见微安全模型和阡陌数据集支撑云、网、边、端一体化安全能力，形成AI应用全生命周期防护服务。",
+    "evidenceType": "行业媒体报道",
+    "role": "平台研发与应用",
+    "dimension": "solutions",
+    "subCategory": "AI治理平台",
+    "nodeIds": [
+      "governance"
+    ],
+    "stageIds": [
+      "deployment"
+    ],
+    "research": {
+      "product": "云悉·AI一体化安全防护平台",
+      "capabilities": "安全检测、防护与智能运营",
+      "evidence": "报道披露已有政企客户接入。"
+    }
+  },
+  {
+    "id": "op-ct-token-router",
+    "operator": "telecom",
+    "title": "Token安全路由器",
+    "date": "",
+    "source": "C114通信网",
+    "sourceUrl": "https://www.c114.com.cn/news/117/a1317477.html",
+    "summary": "中国电信公开介绍该安全能力，主要涉及多模型统一接入、调用审计与Token集中治理。当前来源为产品介绍，不据此推定规模商用。",
+    "evidenceType": "行业媒体报道",
+    "role": "能力公开介绍",
+    "dimension": "solutions",
+    "subCategory": "AI运行时安全",
+    "nodeIds": [
+      "runtime"
+    ],
+    "stageIds": [
+      "prototype"
+    ],
+    "research": {
+      "product": "Token安全路由器",
+      "capabilities": "多模型统一接入、调用审计与Token集中治理。"
+    }
+  },
+  {
+    "id": "op-ct-yunmai-agent",
+    "operator": "telecom",
+    "title": "云脉·智能体护栏",
+    "date": "",
+    "source": "C114通信网",
+    "sourceUrl": "https://www.c114.com.cn/news/117/a1317477.html",
+    "summary": "中国电信公开介绍该安全能力，主要涉及身份管理、AI工具使用管理和风险识别。当前来源为产品介绍，不据此推定规模商用。",
+    "evidenceType": "行业媒体报道",
+    "role": "能力公开介绍",
+    "dimension": "solutions",
+    "subCategory": "Agent/Agentic AI安全",
+    "nodeIds": [
+      "agent"
+    ],
+    "stageIds": [
+      "prototype"
+    ],
+    "research": {
+      "product": "云脉·智能体护栏",
+      "capabilities": "身份管理、AI工具使用管理和风险识别。"
+    }
+  },
+  {
+    "id": "op-ct-aigc-fence",
+    "operator": "telecom",
+    "title": "AIGC安全围栏",
+    "date": "",
+    "source": "C114通信网",
+    "sourceUrl": "https://www.c114.com.cn/news/117/a1317477.html",
+    "summary": "中国电信公开介绍该安全能力，主要涉及模型输入输出双向实时检测。当前来源为产品介绍，不据此推定规模商用。",
+    "evidenceType": "行业媒体报道",
+    "role": "能力公开介绍",
+    "dimension": "solutions",
+    "subCategory": "AI运行时安全",
+    "nodeIds": [
+      "runtime"
+    ],
+    "stageIds": [
+      "prototype"
+    ],
+    "research": {
+      "product": "AIGC安全围栏",
+      "capabilities": "模型输入输出双向实时检测。"
+    }
+  },
+  {
+    "id": "op-ct-aibom-paper",
+    "operator": "telecom",
+    "title": "AIBOM在运营商大模型软件安全治理中的应用与发展研究",
+    "date": "2026-07-21",
+    "source": "电信科学",
+    "sourceUrl": "https://www.telecomsci.com/cn/article/doi/10.11959/j.issn.1000-0801.DXKX250538",
+    "summary": "中国电信集团网信安全管理部门和研究院研究人员探讨人工智能物料清单对运营商大模型软件安全治理的作用及发展方向。日期采用期刊页面更新日。",
+    "evidenceType": "期刊论文",
+    "role": "研究成果",
+    "dimension": "papers",
+    "subCategory": "其他研究",
+    "nodeIds": [
+      "other"
+    ],
+    "stageIds": [
+      "publication"
+    ],
+    "research": {
+      "question": "大模型软件供应链可视化和安全治理",
+      "contribution": "探讨AIBOM应用及发展路径。"
+    }
+  },
+  {
+    "id": "op-cu-governance-whitepaper-2025",
+    "operator": "unicom",
+    "title": "发布《人工智能安全治理白皮书（2025）》",
+    "date": "2025-07-18",
+    "source": "安全内参（中国联通研究院供稿）",
+    "sourceUrl": "https://www.secrss.com/articles/81208",
+    "summary": "中国联通研究院在合作伙伴大会发布新版白皮书，分析AI安全风险、治理框架，从基础设施、数据、模型和应用研究安全措施与典型案例。",
+    "evidenceType": "机构公开发布报道",
+    "role": "联合编制与发布",
+    "dimension": "policy",
+    "subCategory": "治理理念与研究成果",
+    "nodeIds": [],
+    "stageIds": [
+      "planning"
+    ],
+    "research": {
+      "participants": "中国联通研究院及产业合作单位",
+      "work": "形成AI安全治理风险分析与技术体系研究。",
+      "progress": "2025年7月18日发布。"
+    }
+  },
+  {
+    "id": "op-cu-zhidun-compute",
+    "operator": "unicom",
+    "title": "智盾智算内生安全防护平台",
+    "date": "2025-07-18",
+    "source": "中国联通集团新闻",
+    "sourceUrl": "https://www.chinaunicom.com.cn/43/menu01/1/news?id=75cda344-77d8-4f95-849d-4a27a931d225",
+    "summary": "集团新闻介绍智盾智算内生安全防护平台，面向智算服务风险识别与端到端安全防护；2025年合作伙伴大会公开发布。",
+    "evidenceType": "企业官方发布",
+    "role": "产品发布",
+    "dimension": "solutions",
+    "subCategory": "AI基础设施安全",
+    "nodeIds": [
+      "infra"
+    ],
+    "stageIds": [
+      "prototype"
+    ],
+    "research": {
+      "product": "智盾智算内生安全防护平台",
+      "scenarios": "智算服务与基础设施安全。"
+    },
+    "sourceUrls": [
+      "https://finance.sina.com.cn/jjxw/2025-07-22/doc-infhiiyu2267719.shtml"
+    ]
+  },
+  {
+    "id": "op-cu-yuanjing-security-model",
+    "operator": "unicom",
+    "title": "元景网络安全大模型",
+    "date": "2026-04-23",
+    "source": "中国联通集团新闻",
+    "sourceUrl": "https://www.chinaunicom.com.cn/43/menu01/1/news?id=75cda344-77d8-4f95-849d-4a27a931d225",
+    "summary": "集团新闻介绍元景网络安全大模型，汇集安全语料与运营实践，用于安全告警研判、威胁情报分析等专业场景。日期为披露日。",
+    "evidenceType": "企业官方发布",
+    "role": "研发成果",
+    "dimension": "solutions",
+    "subCategory": "AI赋能安全运营",
+    "nodeIds": [
+      "operations"
+    ],
+    "stageIds": [
+      "prototype"
+    ],
+    "research": {
+      "product": "元景网络安全大模型",
+      "capabilities": "安全研判与情报分析。"
+    }
+  },
+  {
+    "id": "op-cu-yuanjing-zhidun",
+    "operator": "unicom",
+    "title": "“元景·智盾”数智安全治理平台",
+    "date": "",
+    "source": "C114通信网",
+    "sourceUrl": "https://www.c114.com.cn/expo/13/a1293714.html",
+    "summary": "C114在2025世界人工智能大会报道联通推出元景·智盾数智安全治理平台，面向数据治理、模型及算法应用安全构建技术能力。",
+    "evidenceType": "行业媒体报道",
+    "role": "平台公开展示",
+    "dimension": "solutions",
+    "subCategory": "AI治理平台",
+    "nodeIds": [
+      "governance"
+    ],
+    "stageIds": [
+      "prototype"
+    ],
+    "research": {
+      "product": "元景·智盾",
+      "positioning": "数智安全治理平台。"
+    }
+  },
+  {
+    "id": "op-cu-deepseek-safe",
+    "operator": "unicom",
+    "title": "DeepSeek-R1-Safe 中文安全增强模型研究与发布",
+    "date": "2025-03-18",
+    "source": "arXiv / UnicomAI公开仓库",
+    "sourceUrl": "https://arxiv.org/abs/2503.16529",
+    "summary": "中国联通AI创新中心公开中文安全增强模型系列及配套研究，研究中文场景中的安全评测与模型增强；论文按预印本记录，仓库提供模型链接。",
+    "evidenceType": "公开预印本与模型仓库",
+    "role": "研究与模型开放",
+    "dimension": "papers",
+    "subCategory": "评测与度量",
+    "nodeIds": [
+      "evaluation"
+    ],
+    "stageIds": [
+      "evaluation"
+    ],
+    "research": {
+      "question": "DeepSeek模型在中文语境下的安全评价与增强",
+      "contribution": "公开安全评测研究与安全增强模型。"
+    },
+    "additionalMappings": [
+      {
+        "dimension": "opensource",
+        "subCategory": "安全评测与护栏工具",
+        "nodeIds": [
+          "evaluation"
+        ],
+        "stageIds": [
+          "release"
+        ],
+        "research": {
+          "purpose": "中文安全增强模型系列及公开模型链接。",
+          "securityDesign": "面向中文安全和价值观对齐的模型增强。"
+        }
+      }
+    ],
+    "sourceUrls": [
+      "https://github.com/UnicomAI/DeepSeek-R1-Safe"
+    ]
+  },
+  {
+    "id": "op-cu-agent-alert-paper",
+    "operator": "unicom",
+    "title": "人工智能网络安全告警研判的探索与实践",
+    "date": "2026-10-14",
+    "source": "邮电设计技术（C114转载）",
+    "sourceUrl": "https://www.c114.com.cn/topic/6767/a1319136.html",
+    "summary": "期刊文章介绍中国联通某分公司与合作方研发智能体安全防护平台，利用AI进行告警降噪并结合实际场景验证。未据此推断集团部署。",
+    "evidenceType": "期刊论文",
+    "role": "分公司实践研究",
+    "dimension": "papers",
+    "subCategory": "智能体与多智能体安全",
+    "nodeIds": [
+      "agent"
+    ],
+    "stageIds": [
+      "publication"
+    ],
+    "research": {
+      "question": "智能体应用安全与海量告警研判",
+      "contribution": "全生命周期防护及告警智能降噪。",
+      "evaluation": "论文披露真实场景验证。"
+    },
+    "additionalMappings": [
+      {
+        "dimension": "solutions",
+        "subCategory": "Agent/Agentic AI安全",
+        "nodeIds": [
+          "agent"
+        ],
+        "stageIds": [
+          "validation"
+        ],
+        "research": {
+          "vendor": "中国联通某分公司及合作单位",
+          "capabilities": "智能体防护和告警降噪。",
+          "evidence": "期刊披露场景验证。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "op-cu-guangdong-ai-security-collab",
+    "operator": "unicom",
+    "title": "广东联通AI基座安全及AI与数据可信空间合作",
+    "date": "2025-07-18",
+    "source": "人民网广东频道",
+    "sourceUrl": "https://gd.people.com.cn/n2/2025/0720/c123932-41296925.html",
+    "summary": "合作伙伴大会期间广东联通分别与腾讯云、格创东智签署AI基座与互联网应用安全、AI与企业数据可信空间安全项目合作协议；按签约进展记录。",
+    "evidenceType": "公开合作报道",
+    "role": "签署合作协议",
+    "dimension": "policy",
+    "subCategory": "治理实践与生态协同",
+    "nodeIds": [],
+    "stageIds": [
+      "implementation"
+    ],
+    "research": {
+      "participants": "广东联通、腾讯云、格创东智",
+      "work": "开展AI基础安全和数据可信空间合作。",
+      "progress": "2025年7月18日签约，实施成效待后续公开。"
+    }
+  },
+  {
+    "id": "op-cmcc-ai-governance-framework-3",
+    "operator": "mobile",
+    "dimension": "policy",
+    "nodeIds": [],
+    "stageIds": [
+      "rulemaking"
+    ],
+    "subCategory": "政策研究与编制",
+    "title": "《人工智能安全治理框架3.0》研究编制情况",
+    "source": "全国网安标委正式框架（网信办网站）及研究院公开报道",
+    "date": "2026-09-14",
+    "sourceUrl": "https://www.cac.gov.cn/rootimages/uploadimg/1791137114683961/1791137114683961.pdf",
+    "sourceUrls": [
+      "https://finance.sina.com.cn/stock/relnews/hk/2026-09-16/doc-inirzmyw2820221.shtml",
+      "https://www.tc260.org.cn/tc260/xwdt1/202609/d513a007d04347f58e483fabaefb34b8.shtml"
+    ],
+    "summary": "正式框架第48页致谢列有中国移动通信有限公司研究院、中国电信股份有限公司北京研究院。中国移动研究院另公开披露人工智能安全治理研究中心参与编制；中国电信的具体分工暂以正式框架致谢列名为限。",
+    "evidenceType": "机构公开发布与发布方交叉核验",
+    "role": "参与编制",
+    "research": {
+      "participants": "全国网安标委组织编制；中国移动人工智能安全治理研究中心公开披露参与，中国电信股份有限公司北京研究院在正式框架致谢中列名。",
+      "work": "参与人工智能安全治理框架3.0研究编制。",
+      "progress": "2026年9月14日发布；研究院9月16日公开披露参与情况。",
+      "value": "为人工智能风险分类、技术应对和综合治理提供研究支撑。"
+    },
+    "attribution": {
+      "unitGroup": "center",
+      "basis": "public-source",
+      "workGroup": "external"
+    },
+    "coOperators": [
+      {
+        "operator": "telecom",
+        "role": "框架致谢列名单位（中国电信北京研究院）"
+      }
+    ]
+  },
+  {
+    "id": "op-ct-agent-safety-posture",
+    "operator": "telecom",
+    "dimension": "solutions",
+    "nodeIds": [
+      "agent"
+    ],
+    "stageIds": [
+      "deployment"
+    ],
+    "subCategory": "Agent/Agentic AI安全",
+    "title": "智能体安全态势感知平台与可信Skill仓库",
+    "source": "中国电信股份有限公司2026年半年度报告摘要",
+    "date": "2026-08-21",
+    "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-08-21/1225484688.PDF",
+    "summary": "上市公司半年度报告披露，中国电信建设智能体安全态势感知平台及可信Skill仓库，为星辰超级智能体提供安全保障。日期为报告披露日。",
+    "evidenceType": "企业公开定期报告",
+    "role": "研发与应用",
+    "research": {
+      "vendor": "中国电信",
+      "product": "智能体安全态势感知平台与可信Skill仓库",
+      "capabilities": "智能体风险态势感知与可信技能管理",
+      "evidence": "2026年半年度报告披露已为星辰超级智能体提供安全保障；仓库是否对公众开放未获证实。"
+    }
+  },
+  {
+    "id": "op-ct-genai-evaluation-governance",
+    "operator": "telecom",
+    "dimension": "policy",
+    "nodeIds": [],
+    "stageIds": [
+      "implementation"
+    ],
+    "subCategory": "治理体系与制度建设",
+    "title": "制定《中国电信生成式人工智能安全评测标准》",
+    "source": "中国电信股份有限公司2025年可持续发展（ESG）报告",
+    "date": "2026-03-25",
+    "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-03-25/1225027277.PDF",
+    "summary": "报告披露制定生成式人工智能安全评测标准，用于规范大模型和智能体的安全评测工作。该记录反映企业治理制度建设，日期为报告披露日。",
+    "evidenceType": "企业公开定期报告",
+    "role": "制度建设",
+    "research": {
+      "participants": "中国电信",
+      "work": "制定生成式人工智能安全评测标准，规范安全评估。",
+      "progress": "2025年可持续发展（ESG）报告第27页披露制定情况，具体条文未从报告获得。"
+    }
+  },
+  {
+    "id": "op-joint-agent-interconnect-initiative",
+    "operator": "mobile",
+    "coOperators": [
+      {
+        "operator": "telecom",
+        "role": "联合发布（上海电信）"
+      },
+      {
+        "operator": "unicom",
+        "role": "联合发布（联通数智）"
+      }
+    ],
+    "dimension": "policy",
+    "nodeIds": [],
+    "stageIds": [
+      "planning"
+    ],
+    "subCategory": "治理实践与生态协同",
+    "title": "联合发布《智能体互联互通协同发展与治理倡议》",
+    "source": "中国证券报·中证网",
+    "date": "2026-07-21",
+    "sourceUrl": "https://www.cs.com.cn/ssgs/01/2026/07/21/detail_2026072110025978.html",
+    "summary": "上海移动、上海电信、联通数智等产业单位共同参与智能体互联互通协同发展与治理倡议，面向智能体互联及协同治理推动生态合作。现有证据为倡议报道，未据此认定实际部署。",
+    "role": "联合发布（上海移动）",
+    "evidenceType": "媒体公开报道",
+    "research": {
+      "participants": "上海移动、上海电信、联通数智等公开列名单位",
+      "work": "推动智能体互联互通的协同发展与治理合作。",
+      "progress": "2026年7月21日见公开报道。"
+    },
+    "attribution": {
+      "unitGroup": "other",
+      "basis": "public-source",
+      "workGroup": "external"
+    }
+  },
+  {
+    "id": "op-cmcc-openclaw-security-guide",
+    "operator": "mobile",
+    "dimension": "policy",
+    "nodeIds": [],
+    "stageIds": [
+      "implementation"
+    ],
+    "subCategory": "治理实践与生态协同",
+    "title": "联合发布《中国移动OpenClaw安全配置与防护指南》",
+    "source": "中国通信学会网站",
+    "date": "2026-04-16",
+    "sourceUrl": "https://px.china-cic.cn/detail/24/60/7310/",
+    "summary": "中国通信学会网络和数据安全专业委员会与中国移动通信集团网络与信息安全管理部联合发布指南，为智能体应用的安全配置与防护提供实践参考。",
+    "evidenceType": "机构公开活动报道",
+    "role": "联合发布",
+    "research": {
+      "participants": "中国通信学会网络和数据安全专业委员会、中国移动通信集团网络与信息安全管理部",
+      "work": "提供智能体安全使用的实践指导。",
+      "progress": "2026年4月16日活动发布，4月28日学会网站报道。"
+    },
+    "attribution": {
+      "unitGroup": "other",
+      "basis": "public-source",
+      "workGroup": "external"
+    }
+  }
+]
